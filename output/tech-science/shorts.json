@@ -3,7 +3,7 @@
   "slug": "tech-science",
   "source": "mostpopular_category",
   "category_id": "28",
-  "shorts_found": 37,
+  "shorts_found": 38,
   "target": 50,
   "max_video_duration": 180,
   "filter_version": 8,
@@ -11,7 +11,7 @@
     {
       "id": "Q2Pppwi-jdk",
       "title": "아빠들 핸드폰에는 수명이 없는걸까?",
-      "view_count": 7201788,
+      "view_count": 7212873,
       "duration": 10,
       "upload_date": "20261113",
       "category": "22",
@@ -22,7 +22,7 @@
     {
       "id": "byW7FdvKWh0",
       "title": "옛날폰에 충전기 꽂았더니 1초만에 완충 됨..ㄷㄷ",
-      "view_count": 6573036,
+      "view_count": 6744418,
       "duration": 17,
       "upload_date": "20261112",
       "category": "23",
@@ -33,7 +33,7 @@
     {
       "id": "poz5kn5lOQo",
       "title": "낯선 사람의 보조배터리를 함부로 연결하면 안 되는 이유",
-      "view_count": 5544095,
+      "view_count": 5961375,
       "duration": 49,
       "upload_date": "20261124",
       "category": "27",
@@ -44,7 +44,7 @@
     {
       "id": "excujpLBkko",
       "title": "How To Build A Shoebox Projector 🎬",
-      "view_count": 3614149,
+      "view_count": 3763480,
       "duration": 25,
       "upload_date": "20261110",
       "category": "24",
@@ -55,7 +55,7 @@
     {
       "id": "nZHKraeN9R8",
       "title": "아무도 모르는 헤드폰 숨은 기능",
-      "view_count": 2574909,
+      "view_count": 2576723,
       "duration": 33,
       "upload_date": "20261110",
       "category": "24",
@@ -64,9 +64,20 @@
       "url": "https://www.youtube.com/watch?v=nZHKraeN9R8"
     },
     {
+      "id": "toj2dZTwKsc",
+      "title": "천재들이 개발한 휴대폰 꿀템 4가지 ㄷㄷ",
+      "view_count": 2395929,
+      "duration": 40,
+      "upload_date": "20261128",
+      "category": "24",
+      "channel": "그래서리뷰",
+      "source_channel": "그래서리뷰",
+      "url": "https://www.youtube.com/watch?v=toj2dZTwKsc"
+    },
+    {
       "id": "5A4Bh5r3s6I",
       "title": "Ai안경으로 수능 문제 풀면 정답률은?!",
-      "view_count": 2103519,
+      "view_count": 2114684,
       "duration": 63,
       "upload_date": "20261117",
       "category": "24",
@@ -75,20 +86,9 @@
       "url": "https://www.youtube.com/watch?v=5A4Bh5r3s6I"
     },
     {
-      "id": "7XTX22cypsg",
-      "title": "모든세대 통합시킨 a70",
-      "view_count": 1586883,
-      "duration": 17,
-      "upload_date": "20261111",
-      "category": "24",
-      "channel": "아이돌스토링",
-      "source_channel": "아이돌스토링",
-      "url": "https://www.youtube.com/watch?v=7XTX22cypsg"
-    },
-    {
       "id": "JqVhCJPmX60",
       "title": "아이폰 키보드에 특별한 기술이 있다길래 갤럭시와 비교해본 결과 ㄷㄷ",
-      "view_count": 1508879,
+      "view_count": 1673536,
       "duration": 61,
       "upload_date": "20261125",
       "category": "23",
@@ -97,9 +97,20 @@
       "url": "https://www.youtube.com/watch?v=JqVhCJPmX60"
     },
     {
+      "id": "7XTX22cypsg",
+      "title": "모든세대 통합시킨 a70",
+      "view_count": 1635139,
+      "duration": 17,
+      "upload_date": "20261111",
+      "category": "24",
+      "channel": "아이돌스토링",
+      "source_channel": "아이돌스토링",
+      "url": "https://www.youtube.com/watch?v=7XTX22cypsg"
+    },
+    {
       "id": "n1DqB_L90K4",
       "title": "현재 갤럭시 팬들이 환호하는 이유",
-      "view_count": 1330564,
+      "view_count": 1473336,
       "duration": 42,
       "upload_date": "20261126",
       "category": "20",
@@ -108,31 +119,9 @@
       "url": "https://www.youtube.com/watch?v=n1DqB_L90K4"
     },
     {
-      "id": "hunKHxGbMWY",
-      "title": "삼성 그립톡이 4만원에 나왔는데도 난리 난 이유",
-      "view_count": 1144011,
-      "duration": 30,
-      "upload_date": "20261113",
-      "category": "24",
-      "channel": "만렙백수",
-      "source_channel": "만렙백수",
-      "url": "https://www.youtube.com/watch?v=hunKHxGbMWY"
-    },
-    {
-      "id": "DtTOlfNIo8U",
-      "title": "키캡 바꾸고 계속 들어오는 불량 문의",
-      "view_count": 1064198,
-      "duration": 49,
-      "upload_date": "20261122",
-      "category": "10",
-      "channel": "페블온",
-      "source_channel": "페블온",
-      "url": "https://www.youtube.com/watch?v=DtTOlfNIo8U"
-    },
-    {
       "id": "ei8mRVs0FGI",
       "title": "대박..지금 갤럭시 쓰면 이거 당장 누르세요! 드디어 삼성이 해냈습니다ㅋㅋㅋ",
-      "view_count": 1042059,
+      "view_count": 1242329,
       "duration": 97,
       "upload_date": "20261126",
       "category": "26",
@@ -141,20 +130,31 @@
       "url": "https://www.youtube.com/watch?v=ei8mRVs0FGI"
     },
     {
-      "id": "NTxwStjHZnI",
-      "title": "AI 안경에 대한 삼성 근황",
-      "view_count": 871342,
-      "duration": 39,
-      "upload_date": "20261120",
-      "category": "22",
-      "channel": "뇌전구",
-      "source_channel": "뇌전구",
-      "url": "https://www.youtube.com/watch?v=NTxwStjHZnI"
+      "id": "DtTOlfNIo8U",
+      "title": "키캡 바꾸고 계속 들어오는 불량 문의",
+      "view_count": 1195093,
+      "duration": 49,
+      "upload_date": "20261122",
+      "category": "10",
+      "channel": "페블온",
+      "source_channel": "페블온",
+      "url": "https://www.youtube.com/watch?v=DtTOlfNIo8U"
+    },
+    {
+      "id": "hunKHxGbMWY",
+      "title": "삼성 그립톡이 4만원에 나왔는데도 난리 난 이유",
+      "view_count": 1156363,
+      "duration": 30,
+      "upload_date": "20261113",
+      "category": "24",
+      "channel": "만렙백수",
+      "source_channel": "만렙백수",
+      "url": "https://www.youtube.com/watch?v=hunKHxGbMWY"
     },
     {
       "id": "v3SzF5tgDXQ",
       "title": "현재 유출된 삼성의 늘어나는 폰",
-      "view_count": 724697,
+      "view_count": 727057,
       "duration": 26,
       "upload_date": "20261118",
       "category": "23",
@@ -163,20 +163,20 @@
       "url": "https://www.youtube.com/watch?v=v3SzF5tgDXQ"
     },
     {
-      "id": "EOhb-WfPbm0",
-      "title": "봉인씰 구라여 머여 이거.. 고장난 이엠텍 RTX 3060Ti 그래픽 카드!",
-      "view_count": 457895,
-      "duration": 89,
-      "upload_date": "20261115",
-      "category": "28",
-      "channel": "낮에",
-      "source_channel": "낮에",
-      "url": "https://www.youtube.com/watch?v=EOhb-WfPbm0"
+      "id": "sTA1oGegE9w",
+      "title": "삼성 vs 아이폰 가장 큰 차이점",
+      "view_count": 499285,
+      "duration": 21,
+      "upload_date": "20261128",
+      "category": "22",
+      "channel": "고봉밥",
+      "source_channel": "고봉밥",
+      "url": "https://www.youtube.com/watch?v=sTA1oGegE9w"
     },
     {
       "id": "lhUH8ucOF2c",
       "title": "\"아니 이게 왜 됨?\" 팔수록 손해라던 한국 삼성, 폴더블 아이폰보다 먼저 떡밥 던지고 역대급 반전 찍어버린 소름 돋는 이유",
-      "view_count": 449578,
+      "view_count": 471721,
       "duration": 146,
       "upload_date": "20261119",
       "category": "22",
@@ -185,9 +185,20 @@
       "url": "https://www.youtube.com/watch?v=lhUH8ucOF2c"
     },
     {
+      "id": "EOhb-WfPbm0",
+      "title": "봉인씰 구라여 머여 이거.. 고장난 이엠텍 RTX 3060Ti 그래픽 카드!",
+      "view_count": 470357,
+      "duration": 89,
+      "upload_date": "20261115",
+      "category": "28",
+      "channel": "낮에",
+      "source_channel": "낮에",
+      "url": "https://www.youtube.com/watch?v=EOhb-WfPbm0"
+    },
+    {
       "id": "hm23m8biy10",
       "title": "AI안경은 내가 보는 걸 어떻게 알까요?",
-      "view_count": 442147,
+      "view_count": 444080,
       "duration": 104,
       "upload_date": "20261112",
       "category": "24",
@@ -198,7 +209,7 @@
     {
       "id": "mqltvLQQhgY",
       "title": "삼성폰이 가진 세계 최고의 기술 ㄷㄷ",
-      "view_count": 378541,
+      "view_count": 379061,
       "duration": 17,
       "upload_date": "20261116",
       "category": "22",
@@ -207,20 +218,20 @@
       "url": "https://www.youtube.com/watch?v=mqltvLQQhgY"
     },
     {
-      "id": "l6YfxJ-YWz4",
-      "title": "비디오랑 브라운관을 합쳐버린 1989년 파나소닉 TV 감성",
-      "view_count": 333734,
-      "duration": 11,
-      "upload_date": "20261119",
-      "category": "28",
-      "channel": "지식문",
-      "source_channel": "지식문",
-      "url": "https://www.youtube.com/watch?v=l6YfxJ-YWz4"
+      "id": "14JOVajn8AU",
+      "title": "99%가 모르는 스마트 리모컨ㅋㅋ",
+      "view_count": 281475,
+      "duration": 35,
+      "upload_date": "20261128",
+      "category": "24",
+      "channel": "리뷰띠",
+      "source_channel": "리뷰띠",
+      "url": "https://www.youtube.com/watch?v=14JOVajn8AU"
     },
     {
       "id": "AZ3nESxDeRc",
       "title": "수백만 원짜리 그래픽카드 밑에 왜 몇천 원짜리 기둥을 받칠까?",
-      "view_count": 210252,
+      "view_count": 226048,
       "duration": 101,
       "upload_date": "20261126",
       "category": "28",
@@ -229,20 +240,9 @@
       "url": "https://www.youtube.com/watch?v=AZ3nESxDeRc"
     },
     {
-      "id": "bNc99mxrRys",
-      "title": "중국 수능은 안경이 아니라 AI를 잠급니다. 1,290만 명이 시험 치는 시간, AI는 시험지를 읽지 않습니다.",
-      "view_count": 182416,
-      "duration": 180,
-      "upload_date": "20261118",
-      "category": "24",
-      "channel": "신비한 건축사전",
-      "source_channel": "신비한 건축사전",
-      "url": "https://www.youtube.com/watch?v=bNc99mxrRys"
-    },
-    {
       "id": "tqWgK68Kl-4",
       "title": "승무원 혼자 사는 집에 설치한 보안템 2가지",
-      "view_count": 178299,
+      "view_count": 204106,
       "duration": 32,
       "upload_date": "20261122",
       "category": "26",
@@ -251,53 +251,9 @@
       "url": "https://www.youtube.com/watch?v=tqWgK68Kl-4"
     },
     {
-      "id": "ti3D77sYghA",
-      "title": "완벽한 마우스패드의 치명적인 문제점",
-      "view_count": 144861,
-      "duration": 16,
-      "upload_date": "20261122",
-      "category": "22",
-      "channel": "י",
-      "source_channel": "י",
-      "url": "https://www.youtube.com/watch?v=ti3D77sYghA"
-    },
-    {
-      "id": "AgZ76CFz4iw",
-      "title": "배터리를 꼭 써야하는 이유",
-      "view_count": 135184,
-      "duration": 137,
-      "upload_date": "20261118",
-      "category": "26",
-      "channel": "맨즈철거",
-      "source_channel": "맨즈철거",
-      "url": "https://www.youtube.com/watch?v=AgZ76CFz4iw"
-    },
-    {
-      "id": "ozKavw0FF5o",
-      "title": "아이폰 듀오만 가능한게임? 해봤습니다ㅋㅋㅋ",
-      "view_count": 131895,
-      "duration": 22,
-      "upload_date": "20261123",
-      "category": "26",
-      "channel": "프로페셔널",
-      "source_channel": "프로페셔널",
-      "url": "https://www.youtube.com/watch?v=ozKavw0FF5o"
-    },
-    {
-      "id": "GZ78EpbRJQY",
-      "title": "미군이 찾고있다는 구형 메모리카드",
-      "view_count": 130999,
-      "duration": 21,
-      "upload_date": "20261123",
-      "category": "24",
-      "channel": "쉬는 시간",
-      "source_channel": "쉬는 시간",
-      "url": "https://www.youtube.com/watch?v=GZ78EpbRJQY"
-    },
-    {
       "id": "NhCu--ypDgI",
       "title": "아이폰 통화 종료, 손으로 누르면 하수ㅋㅋ",
-      "view_count": 122765,
+      "view_count": 151318,
       "duration": 31,
       "upload_date": "20261125",
       "category": "26",
@@ -306,9 +262,42 @@
       "url": "https://www.youtube.com/watch?v=NhCu--ypDgI"
     },
     {
+      "id": "ti3D77sYghA",
+      "title": "완벽한 마우스패드의 치명적인 문제점",
+      "view_count": 146451,
+      "duration": 16,
+      "upload_date": "20261122",
+      "category": "22",
+      "channel": "י",
+      "source_channel": "י",
+      "url": "https://www.youtube.com/watch?v=ti3D77sYghA"
+    },
+    {
+      "id": "ozKavw0FF5o",
+      "title": "아이폰 듀오만 가능한게임? 해봤습니다ㅋㅋㅋ",
+      "view_count": 142844,
+      "duration": 22,
+      "upload_date": "20261123",
+      "category": "26",
+      "channel": "프로페셔널",
+      "source_channel": "프로페셔널",
+      "url": "https://www.youtube.com/watch?v=ozKavw0FF5o"
+    },
+    {
+      "id": "PY2e1iwIiwk",
+      "title": "쇠 독거미 키보드가 조용한 이유",
+      "view_count": 122959,
+      "duration": 29,
+      "upload_date": "20261128",
+      "category": "22",
+      "channel": "썰피자",
+      "source_channel": "썰피자",
+      "url": "https://www.youtube.com/watch?v=PY2e1iwIiwk"
+    },
+    {
       "id": "wVJuhFc7RFU",
       "title": "옷을 넣기만 해도 계산해주는 유니클로 계산대",
-      "view_count": 121759,
+      "view_count": 122671,
       "duration": 103,
       "upload_date": "20261121",
       "category": "28",
@@ -317,20 +306,9 @@
       "url": "https://www.youtube.com/watch?v=wVJuhFc7RFU"
     },
     {
-      "id": "9DhdzsT6IwE",
-      "title": "숫자가 없으면 비밀번호 어떻게눌러?",
-      "view_count": 112255,
-      "duration": 43,
-      "upload_date": "20261122",
-      "category": "22",
-      "channel": "달하집",
-      "source_channel": "달하집",
-      "url": "https://www.youtube.com/watch?v=9DhdzsT6IwE"
-    },
-    {
       "id": "nqSXFYMULHM",
       "title": "2026년에 폴더폰을 쓸 수 없는 이유...",
-      "view_count": 98115,
+      "view_count": 121283,
       "duration": 97,
       "upload_date": "20261124",
       "category": "22",
@@ -339,9 +317,31 @@
       "url": "https://www.youtube.com/watch?v=nqSXFYMULHM"
     },
     {
+      "id": "9DhdzsT6IwE",
+      "title": "숫자가 없으면 비밀번호 어떻게눌러?",
+      "view_count": 115207,
+      "duration": 43,
+      "upload_date": "20261122",
+      "category": "22",
+      "channel": "달하집",
+      "source_channel": "달하집",
+      "url": "https://www.youtube.com/watch?v=9DhdzsT6IwE"
+    },
+    {
+      "id": "t0dikEVDQ1M",
+      "title": "유럽을 사로잡은 꽃무늬 2010년 삼성 보급 피처폰",
+      "view_count": 114475,
+      "duration": 10,
+      "upload_date": "20261127",
+      "category": "28",
+      "channel": "지식문",
+      "source_channel": "지식문",
+      "url": "https://www.youtube.com/watch?v=t0dikEVDQ1M"
+    },
+    {
       "id": "T5rtNrGZ43g",
       "title": "현미경 보면서 작업할 때 시선 안 뺏기는 신선한 아이템 등장! #현미경 #멀티미터 #전자기기수리",
-      "view_count": 87487,
+      "view_count": 94688,
       "duration": 64,
       "upload_date": "20261126",
       "category": "28",
@@ -352,7 +352,7 @@
     {
       "id": "PhBfl4Wj244",
       "title": "GV90.. 화면이 커서 무조건 좋을까…",
-      "view_count": 83634,
+      "view_count": 85695,
       "duration": 63,
       "upload_date": "20261125",
       "category": "2",
@@ -361,31 +361,9 @@
       "url": "https://www.youtube.com/watch?v=PhBfl4Wj244"
     },
     {
-      "id": "MzMGtTPB1YI",
-      "title": "폰 배터리가 5% 남았다면?",
-      "view_count": 61019,
-      "duration": 36,
-      "upload_date": "20261122",
-      "category": "24",
-      "channel": "들똑노 [들으면 똑똑해지는 노래]",
-      "source_channel": "들똑노 [들으면 똑똑해지는 노래]",
-      "url": "https://www.youtube.com/watch?v=MzMGtTPB1YI"
-    },
-    {
-      "id": "e7LEZA5NIB4",
-      "title": "멀티커터 배우다가 기술자 되기!!#shorts# #오늘의현장 #h7 #덴버 #인테리어 #밀워키코리아#멀티커터",
-      "view_count": 52929,
-      "duration": 62,
-      "upload_date": "20261126",
-      "category": "27",
-      "channel": "오늘의 현장",
-      "source_channel": "오늘의 현장",
-      "url": "https://www.youtube.com/watch?v=e7LEZA5NIB4"
-    },
-    {
       "id": "e06Gb1XEP1E",
       "title": "\"감히 한국이 애플을?\" 삼성이 시소 하나로 아이폰 듀오를 틈에 끼워 넣은 광고가 전 세계에서 난리 난 이유",
-      "view_count": 48169,
+      "view_count": 75909,
       "duration": 127,
       "upload_date": "20261126",
       "category": "1",
@@ -394,26 +372,59 @@
       "url": "https://www.youtube.com/watch?v=e06Gb1XEP1E"
     },
     {
-      "id": "ThjizbRo_jY",
-      "title": "캐드하고 딱 롤만 할거라, 그래픽 카드 들어가는 비싼 컴퓨터 사면되나요",
-      "view_count": 34006,
-      "duration": 95,
-      "upload_date": "20261127",
-      "category": "26",
-      "channel": "허수아비(scarecrow)",
-      "source_channel": "허수아비(scarecrow)",
-      "url": "https://www.youtube.com/watch?v=ThjizbRo_jY"
+      "id": "cJcGZ1i6RoU",
+      "title": "AI시대에서 촬영하는 법",
+      "view_count": 62572,
+      "duration": 38,
+      "upload_date": "20261128",
+      "category": "17",
+      "channel": "어랍숏",
+      "source_channel": "어랍숏",
+      "url": "https://www.youtube.com/watch?v=cJcGZ1i6RoU"
+    },
+    {
+      "id": "e7LEZA5NIB4",
+      "title": "멀티커터 배우다가 기술자 되기!!#shorts# #오늘의현장 #h7 #덴버 #인테리어 #밀워키코리아#멀티커터",
+      "view_count": 58256,
+      "duration": 62,
+      "upload_date": "20261126",
+      "category": "27",
+      "channel": "오늘의 현장",
+      "source_channel": "오늘의 현장",
+      "url": "https://www.youtube.com/watch?v=e7LEZA5NIB4"
+    },
+    {
+      "id": "p8R8ATYD5G8",
+      "title": "낯선 숙소에서 숨은 카메라가 걱정될 때 쓰는 카메라탐지기",
+      "view_count": 50761,
+      "duration": 17,
+      "upload_date": "20261128",
+      "category": "27",
+      "channel": "아하",
+      "source_channel": "아하",
+      "url": "https://www.youtube.com/watch?v=p8R8ATYD5G8"
     },
     {
       "id": "Zd-YAExZfzo",
       "title": "갤럭시 카메라 설정 3가지｜얼굴 어둡게 나올 때·촬영 구도 추천·내 필터 만들기",
-      "view_count": 26046,
+      "view_count": 40194,
       "duration": 159,
       "upload_date": "20261127",
       "category": "27",
       "channel": "중년 양교수 | 우리 다시 시작해요!",
       "source_channel": "중년 양교수 | 우리 다시 시작해요!",
       "url": "https://www.youtube.com/watch?v=Zd-YAExZfzo"
+    },
+    {
+      "id": "ThjizbRo_jY",
+      "title": "캐드하고 딱 롤만 할거라, 그래픽 카드 들어가는 비싼 컴퓨터 사면되나요",
+      "view_count": 39042,
+      "duration": 95,
+      "upload_date": "20261127",
+      "category": "26",
+      "channel": "허수아비(scarecrow)",
+      "source_channel": "허수아비(scarecrow)",
+      "url": "https://www.youtube.com/watch?v=ThjizbRo_jY"
     }
   ]
 }

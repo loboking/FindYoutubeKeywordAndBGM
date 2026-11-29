@@ -3,38 +3,38 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=37)에서 두드러진 소재/키워드: 이유, 아이폰, 갤럭시, 삼성, 현재, 난리",
+  "formula": "카테고리 인기 shorts(n=38)에서 두드러진 소재/키워드: 이유, 아이폰, 삼성, 갤럭시, 낯선, 모르는",
   "top_videos_summary": [
     {
-      "views": 7201788,
+      "views": 7212873,
       "title": "아빠들 핸드폰에는 수명이 없는걸까?",
       "upload_year": "2026",
       "channel": "대환장",
       "duration": 10
     },
     {
-      "views": 6573036,
+      "views": 6744418,
       "title": "옛날폰에 충전기 꽂았더니 1초만에 완충 됨..ㄷㄷ",
       "upload_year": "2026",
       "channel": "아아한잔",
       "duration": 17
     },
     {
-      "views": 5544095,
+      "views": 5961375,
       "title": "낯선 사람의 보조배터리를 함부로 연결하면 안 되는 이유",
       "upload_year": "2026",
       "channel": "지구촌픽",
       "duration": 49
     },
     {
-      "views": 3614149,
+      "views": 3763480,
       "title": "How To Build A Shoebox Projector 🎬",
       "upload_year": "2026",
       "channel": "Rarecut Films",
       "duration": 25
     },
     {
-      "views": 2574909,
+      "views": 2576723,
       "title": "아무도 모르는 헤드폰 숨은 기능",
       "upload_year": "2026",
       "channel": "핫템리포트",
@@ -43,19 +43,22 @@
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.18,
+    "top1_share": 0.16,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
     "아이폰",
-    "갤럭시",
     "삼성",
+    "갤럭시",
+    "낯선",
+    "모르는",
+    "숨은",
     "현재",
-    "난리",
     "이거",
     "삼성이",
+    "난리",
     "그래픽",
     "카드",
     "원짜리",
@@ -64,10 +67,7 @@
     "수명이",
     "없는걸까",
     "옛날폰에",
-    "충전기",
-    "꽂았더니",
-    "1초만에",
-    "완충"
+    "충전기"
   ],
   "channel_distribution": [
     {
@@ -91,11 +91,11 @@
       "count": 1
     },
     {
-      "channel": "허팝Heopop",
+      "channel": "그래서리뷰",
       "count": 1
     },
     {
-      "channel": "아이돌스토링",
+      "channel": "허팝Heopop",
       "count": 1
     },
     {
@@ -103,11 +103,11 @@
       "count": 1
     },
     {
-      "channel": "짧주",
+      "channel": "아이돌스토링",
       "count": 1
     },
     {
-      "channel": "만렙백수",
+      "channel": "짧주",
       "count": 1
     }
   ],
