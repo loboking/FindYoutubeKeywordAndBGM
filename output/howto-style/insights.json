@@ -3,83 +3,79 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 이유, 김치, 앞에서, 자전거, 아이는, 그림",
+  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 순간, 김치, 청년, 앞에서, 벌어진, 이유",
   "top_videos_summary": [
     {
-      "views": 7420501,
-      "title": "첫째의 서운함",
-      "upload_year": "2026",
-      "channel": "까까쥬떼요",
-      "duration": 22
-    },
-    {
-      "views": 7081506,
-      "title": "열어보기전엔 알수없는 랜덤 선물뽑기🎁🔥",
-      "upload_year": "2026",
-      "channel": "유유타이거",
-      "duration": 50
-    },
-    {
-      "views": 5849574,
+      "views": 9457013,
       "title": "집사 골탕 먹이는 댕댕이의 천재적인 공놀이",
       "upload_year": "2026",
       "channel": "지구리",
       "duration": 15
     },
     {
-      "views": 3702953,
+      "views": 7677987,
+      "title": "열어보기전엔 알수없는 랜덤 선물뽑기🎁🔥",
+      "upload_year": "2026",
+      "channel": "유유타이거",
+      "duration": 50
+    },
+    {
+      "views": 3797055,
       "title": "미국의 특수 네일 스티커",
       "upload_year": "2026",
       "channel": "로켓업",
       "duration": 15
     },
     {
-      "views": 2853184,
+      "views": 2952907,
       "title": "맥도날드 초코콘 재출시…?! 다시 먹어봤습니다🍦🍫",
       "upload_year": "2026",
       "channel": "강달달",
       "duration": 60
+    },
+    {
+      "views": 2881136,
+      "title": "한마바키 기준 별1개짜리 동장",
+      "upload_year": "2026",
+      "channel": "아기강아지 원두",
+      "duration": 19
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.1,
+    "top1_share": 0.13,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "이유",
+    "순간",
     "김치",
+    "청년",
     "앞에서",
-    "자전거",
-    "아이는",
+    "벌어진",
+    "이유",
     "그림",
-    "첫째의",
-    "서운함",
-    "열어보기전엔",
-    "알수없는",
-    "랜덤",
-    "선물뽑기",
+    "만드는",
+    "#shorts",
+    "#감동",
     "집사",
     "골탕",
     "먹이는",
     "댕댕이의",
     "천재적인",
     "공놀이",
-    "미국의",
-    "특수"
+    "열어보기전엔",
+    "알수없는",
+    "랜덤",
+    "선물뽑기"
   ],
   "channel_distribution": [
     {
-      "channel": "까까쥬떼요",
+      "channel": "지구리",
       "count": 1
     },
     {
       "channel": "유유타이거",
-      "count": 1
-    },
-    {
-      "channel": "지구리",
       "count": 1
     },
     {
@@ -103,11 +99,15 @@
       "count": 1
     },
     {
-      "channel": "민우주",
+      "channel": "소란도란",
       "count": 1
     },
     {
-      "channel": "뭔몽",
+      "channel": "한국의 창",
+      "count": 1
+    },
+    {
+      "channel": "골목극장",
       "count": 1
     }
   ],
