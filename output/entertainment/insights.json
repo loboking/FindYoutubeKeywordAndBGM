@@ -3,38 +3,38 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, 웃긴, #재혼황후, #디즈니플러스, #드라마, 다시",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, #드라마, 생기는, 웃긴, 목숨이, #예능",
   "top_videos_summary": [
     {
-      "views": 10349662,
+      "views": 10622515,
       "title": "진지한데 웃긴 아마존 소통 오류의 현장",
       "upload_year": "2026",
       "channel": "몽테라스",
       "duration": 23
     },
     {
-      "views": 8410878,
-      "title": "어떤 약속은 끝내 기적이 된다 #리센느 #RESCENE",
+      "views": 6505778,
+      "title": "하시모토 칸나 레전드 연기 ㅋㅋㅋㅋㅋ",
       "upload_year": "2026",
-      "channel": "K덕톡",
-      "duration": 26
+      "channel": "ˇ_ˇ",
+      "duration": 10
     },
     {
-      "views": 6664026,
-      "title": "다시 봐도 웃긴 궁 잘못 쓴 마술사 ㅋㅋ",
+      "views": 6480623,
+      "title": "신동엽·정호철을 KO시킨 이지영쌤의 주량",
       "upload_year": "2026",
-      "channel": "여부세요?",
-      "duration": 18
+      "channel": "아이돌캐치",
+      "duration": 60
     },
     {
-      "views": 6152847,
+      "views": 6434823,
       "title": "대만 야시장에서 군필 티 내버린 BTSㅋㅋ #방탄소년단",
       "upload_year": "2026",
       "channel": "팝픽",
       "duration": 16
     },
     {
-      "views": 6056169,
+      "views": 6206278,
       "title": "아들의 정학사유",
       "upload_year": "2026",
       "channel": "케슛슛",
@@ -49,45 +49,29 @@
   },
   "trend_keywords": [
     "이유",
+    "#드라마",
+    "생기는",
     "웃긴",
+    "목숨이",
+    "#예능",
+    "다시",
+    "이서진",
     "#재혼황후",
     "#디즈니플러스",
-    "#드라마",
-    "다시",
-    "#예능",
-    "목숨이",
-    "몰래",
-    "상황을",
+    "이혼",
+    "TOP5",
+    "남편",
     "놀란",
     "진지한데",
     "아마존",
     "소통",
     "오류의",
     "현장",
-    "#리센느",
-    "#RESCENE",
-    "어떤",
-    "약속은"
+    "하시모토"
   ],
   "channel_distribution": [
     {
       "channel": "몽테라스",
-      "count": 1
-    },
-    {
-      "channel": "K덕톡",
-      "count": 1
-    },
-    {
-      "channel": "여부세요?",
-      "count": 1
-    },
-    {
-      "channel": "팝픽",
-      "count": 1
-    },
-    {
-      "channel": "케슛슛",
       "count": 1
     },
     {
@@ -99,7 +83,15 @@
       "count": 1
     },
     {
-      "channel": "웃또또",
+      "channel": "팝픽",
+      "count": 1
+    },
+    {
+      "channel": "케슛슛",
+      "count": 1
+    },
+    {
+      "channel": "패션탐정냥",
       "count": 1
     },
     {
@@ -107,7 +99,15 @@
       "count": 1
     },
     {
-      "channel": "패션탐정냥",
+      "channel": "웃또또",
+      "count": 1
+    },
+    {
+      "channel": "명화관",
+      "count": 1
+    },
+    {
+      "channel": "B하인드S토리",
       "count": 1
     }
   ],
