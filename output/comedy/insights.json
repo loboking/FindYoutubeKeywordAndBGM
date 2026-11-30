@@ -3,95 +3,75 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #예능, 생기는, #shorts, 이유, 웃긴, #웃긴영상",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, 생기는, #예능, 없는, 다시, 웃긴",
   "top_videos_summary": [
     {
-      "views": 10349869,
-      "title": "경상도 사람이 누명을 벗는 방법",
-      "upload_year": "2026",
-      "channel": "복도끝",
-      "duration": 34
-    },
-    {
-      "views": 8776718,
-      "title": "환갑잔치에서 뺨 맞은 고아 며느리…5년간 친정엄마를 모신 사람은 며느리였다 #shorts",
-      "upload_year": "2026",
-      "channel": "드라마오락관",
-      "duration": 152
-    },
-    {
-      "views": 6880080,
+      "views": 7303179,
       "title": "다시 봐도 웃긴 궁 잘못 쓴 마술사 ㅋㅋ",
       "upload_year": "2026",
       "channel": "여부세요?",
       "duration": 18
     },
     {
-      "views": 6206278,
-      "title": "아들의 정학사유",
+      "views": 5951001,
+      "title": "분유 훔치다 잡혀온 아빠가 판사의 동창일 때 생기는 일",
       "upload_year": "2026",
-      "channel": "케슛슛",
-      "duration": 136
+      "channel": "땅땅땅",
+      "duration": 146
     },
     {
-      "views": 5553575,
+      "views": 5567705,
       "title": "김민 합기도 의심했다가 1초만에 납득 #예능 #김민",
       "upload_year": "2026",
       "channel": "웃또또",
       "duration": 35
+    },
+    {
+      "views": 5070478,
+      "title": "체육빼고 다 만점인 이지영쌤에게 부모님이 한 말..?",
+      "upload_year": "2026",
+      "channel": "오늘마셋(TODAY MINDSET)",
+      "duration": 41
+    },
+    {
+      "views": 4534437,
+      "title": "너를 만난 건 내 인생 최고의 기적이었어",
+      "upload_year": "2026",
+      "channel": "명화관",
+      "duration": 180
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.07,
+    "top1_share": 0.06,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "#예능",
-    "생기는",
-    "#shorts",
     "이유",
-    "웃긴",
-    "#웃긴영상",
+    "생기는",
+    "#예능",
+    "없는",
     "다시",
-    "안되는",
+    "웃긴",
+    "최후",
     "버린",
+    "방송",
     "TOP5",
     "먼저",
+    "일본",
+    "#shorts",
     "역대급",
-    "#랭킹",
-    "랭킹",
-    "#스케치코미디",
+    "레전드",
     "직접",
-    "허름한",
-    "경상도",
-    "사람이",
-    "누명을"
+    "어디",
+    "하는",
+    "되고",
+    "봐도"
   ],
   "channel_distribution": [
     {
-      "channel": "복도끝",
-      "count": 1
-    },
-    {
-      "channel": "드라마오락관",
-      "count": 1
-    },
-    {
       "channel": "여부세요?",
-      "count": 1
-    },
-    {
-      "channel": "케슛슛",
-      "count": 1
-    },
-    {
-      "channel": "웃또또",
-      "count": 1
-    },
-    {
-      "channel": "명화관",
       "count": 1
     },
     {
@@ -99,7 +79,27 @@
       "count": 1
     },
     {
+      "channel": "웃또또",
+      "count": 1
+    },
+    {
       "channel": "오늘마셋(TODAY MINDSET)",
+      "count": 1
+    },
+    {
+      "channel": "명화관",
+      "count": 1
+    },
+    {
+      "channel": "빠더너스 BDNS",
+      "count": 1
+    },
+    {
+      "channel": "슬기로운 사연 ",
+      "count": 1
+    },
+    {
+      "channel": "린박스",
       "count": 1
     },
     {
@@ -107,7 +107,7 @@
       "count": 1
     },
     {
-      "channel": "빠더너스 BDNS",
+      "channel": "반전시네마",
       "count": 1
     }
   ],
