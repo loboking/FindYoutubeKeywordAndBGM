@@ -3,38 +3,38 @@
   "niche": "영화/애니",
   "slug": "film",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, 웃긴, #드라마, #재혼황후, #디즈니플러스, 생기는",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, 생기는, 인생, #드라마, #재혼황후, #숏드라마",
   "top_videos_summary": [
     {
-      "views": 10623000,
+      "views": 11311330,
       "title": "진지한데 웃긴 아마존 소통 오류의 현장",
       "upload_year": "2026",
       "channel": "몽테라스",
       "duration": 23
     },
     {
-      "views": 6508573,
+      "views": 7244825,
       "title": "하시모토 칸나 레전드 연기 ㅋㅋㅋㅋㅋ",
       "upload_year": "2026",
       "channel": "ˇ_ˇ",
       "duration": 10
     },
     {
-      "views": 6206278,
-      "title": "아들의 정학사유",
-      "upload_year": "2026",
-      "channel": "케슛슛",
-      "duration": 136
-    },
-    {
-      "views": 5500742,
-      "title": "절망이라는 밭에 희망이라는 씨앗을 심어라",
+      "views": 4541384,
+      "title": "너를 만난 건 내 인생 최고의 기적이었어",
       "upload_year": "2026",
       "channel": "명화관",
       "duration": 180
     },
     {
-      "views": 4169398,
+      "views": 4366047,
+      "title": "이광수 웃겨죽는 신민아 ㅋㅋㅋ",
+      "upload_year": "2026",
+      "channel": "초미녀갤러리",
+      "duration": 21
+    },
+    {
+      "views": 4357035,
       "title": "최성곤이 여기서 왜 나와? 경악하는 배우들",
       "upload_year": "2026",
       "channel": "청룡영화상 · 청룡시리즈어워즈",
@@ -43,30 +43,30 @@
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.08,
+    "top1_share": 0.09,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
-    "웃긴",
+    "생기는",
+    "인생",
     "#드라마",
     "#재혼황후",
-    "#디즈니플러스",
-    "생기는",
-    "#시니어드라마",
+    "#숏드라마",
+    "웃긴",
+    "레전드",
+    "만난",
     "다시",
-    "방법",
     "버린",
-    "이혼",
-    "무릎",
+    "#디즈니플러스",
+    "방송",
     "TOP5",
+    "이혼",
     "되는",
     "정체",
-    "#숏드라마",
-    "#shorts",
-    "#웃긴영상",
-    "며느리를",
+    "하는",
+    "어디",
     "허름한"
   ],
   "channel_distribution": [
@@ -79,15 +79,7 @@
       "count": 1
     },
     {
-      "channel": "케슛슛",
-      "count": 1
-    },
-    {
       "channel": "명화관",
-      "count": 1
-    },
-    {
-      "channel": "청룡영화상 · 청룡시리즈어워즈",
       "count": 1
     },
     {
@@ -95,11 +87,11 @@
       "count": 1
     },
     {
-      "channel": "린박스",
+      "channel": "청룡영화상 · 청룡시리즈어워즈",
       "count": 1
     },
     {
-      "channel": "24시영화관",
+      "channel": "린박스",
       "count": 1
     },
     {
@@ -108,6 +100,14 @@
     },
     {
       "channel": "야그쟁이",
+      "count": 1
+    },
+    {
+      "channel": "무비픽스",
+      "count": 1
+    },
+    {
+      "channel": "몰입한방",
       "count": 1
     }
   ],
