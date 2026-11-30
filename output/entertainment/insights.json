@@ -3,79 +3,75 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, #드라마, 생기는, 웃긴, 목숨이, #예능",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, 인생, 이서진, 놀란, 이거, #재혼황후",
   "top_videos_summary": [
     {
-      "views": 10622515,
-      "title": "진지한데 웃긴 아마존 소통 오류의 현장",
-      "upload_year": "2026",
-      "channel": "몽테라스",
-      "duration": 23
-    },
-    {
-      "views": 6505778,
-      "title": "하시모토 칸나 레전드 연기 ㅋㅋㅋㅋㅋ",
-      "upload_year": "2026",
-      "channel": "ˇ_ˇ",
-      "duration": 10
-    },
-    {
-      "views": 6480623,
-      "title": "신동엽·정호철을 KO시킨 이지영쌤의 주량",
-      "upload_year": "2026",
-      "channel": "아이돌캐치",
-      "duration": 60
-    },
-    {
-      "views": 6434823,
+      "views": 7055663,
       "title": "대만 야시장에서 군필 티 내버린 BTSㅋㅋ #방탄소년단",
       "upload_year": "2026",
       "channel": "팝픽",
       "duration": 16
     },
     {
-      "views": 6206278,
-      "title": "아들의 정학사유",
+      "views": 7039825,
+      "title": "신동엽·정호철을 KO시킨 이지영쌤의 주량",
       "upload_year": "2026",
-      "channel": "케슛슛",
-      "duration": 136
+      "channel": "아이돌캐치",
+      "duration": 60
+    },
+    {
+      "views": 5695082,
+      "title": "3회 출연에서 마지막회까지 출연한 이유 #유재명",
+      "upload_year": "2026",
+      "channel": "B하인드S토리",
+      "duration": 34
+    },
+    {
+      "views": 5567705,
+      "title": "김민 합기도 의심했다가 1초만에 납득 #예능 #김민",
+      "upload_year": "2026",
+      "channel": "웃또또",
+      "duration": 35
+    },
+    {
+      "views": 4534437,
+      "title": "너를 만난 건 내 인생 최고의 기적이었어",
+      "upload_year": "2026",
+      "channel": "명화관",
+      "duration": 180
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.06,
+    "top1_share": 0.05,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
-    "#드라마",
-    "생기는",
-    "웃긴",
-    "목숨이",
-    "#예능",
-    "다시",
+    "인생",
     "이서진",
+    "놀란",
+    "이거",
     "#재혼황후",
-    "#디즈니플러스",
-    "이혼",
+    "만에",
+    "생기는",
     "TOP5",
     "남편",
-    "놀란",
-    "진지한데",
-    "아마존",
-    "소통",
-    "오류의",
-    "현장",
-    "하시모토"
+    "아들에게",
+    "#방탄소년단",
+    "대만",
+    "야시장에서",
+    "군필",
+    "내버린",
+    "BTSㅋㅋ",
+    "신동엽·정호철을",
+    "KO시킨",
+    "이지영쌤의"
   ],
   "channel_distribution": [
     {
-      "channel": "몽테라스",
-      "count": 1
-    },
-    {
-      "channel": "ˇ_ˇ",
+      "channel": "팝픽",
       "count": 1
     },
     {
@@ -83,19 +79,7 @@
       "count": 1
     },
     {
-      "channel": "팝픽",
-      "count": 1
-    },
-    {
-      "channel": "케슛슛",
-      "count": 1
-    },
-    {
-      "channel": "패션탐정냥",
-      "count": 1
-    },
-    {
-      "channel": "국뽕찬다",
+      "channel": "B하인드S토리",
       "count": 1
     },
     {
@@ -107,7 +91,23 @@
       "count": 1
     },
     {
-      "channel": "B하인드S토리",
+      "channel": "초미녀갤러리",
+      "count": 1
+    },
+    {
+      "channel": "청룡영화상 · 청룡시리즈어워즈",
+      "count": 1
+    },
+    {
+      "channel": "슬기로운 사연 ",
+      "count": 1
+    },
+    {
+      "channel": "린박스",
+      "count": 1
+    },
+    {
+      "channel": "취향과부하",
       "count": 1
     }
   ],
