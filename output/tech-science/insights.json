@@ -3,77 +3,73 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=38)에서 두드러진 소재/키워드: 이유, 아이폰, 삼성, 갤럭시, 낯선, 모르는",
+  "formula": "카테고리 인기 shorts(n=40)에서 두드러진 소재/키워드: 이유, 아이폰, 갤럭시, 삼성, 소름, 돋는",
   "top_videos_summary": [
     {
-      "views": 7212873,
-      "title": "아빠들 핸드폰에는 수명이 없는걸까?",
-      "upload_year": "2026",
-      "channel": "대환장",
-      "duration": 10
-    },
-    {
-      "views": 6744418,
+      "views": 6941202,
       "title": "옛날폰에 충전기 꽂았더니 1초만에 완충 됨..ㄷㄷ",
       "upload_year": "2026",
       "channel": "아아한잔",
       "duration": 17
     },
     {
-      "views": 5961375,
+      "views": 6260994,
       "title": "낯선 사람의 보조배터리를 함부로 연결하면 안 되는 이유",
       "upload_year": "2026",
       "channel": "지구촌픽",
       "duration": 49
     },
     {
-      "views": 3763480,
+      "views": 3956639,
       "title": "How To Build A Shoebox Projector 🎬",
       "upload_year": "2026",
       "channel": "Rarecut Films",
       "duration": 25
     },
     {
-      "views": 2576723,
-      "title": "아무도 모르는 헤드폰 숨은 기능",
+      "views": 3405041,
+      "title": "천재들이 개발한 휴대폰 꿀템 4가지 ㄷㄷ",
       "upload_year": "2026",
-      "channel": "핫템리포트",
-      "duration": 33
+      "channel": "그래서리뷰",
+      "duration": 40
+    },
+    {
+      "views": 2118498,
+      "title": "Ai안경으로 수능 문제 풀면 정답률은?!",
+      "upload_year": "2026",
+      "channel": "허팝Heopop",
+      "duration": 63
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.16,
+    "top1_share": 0.2,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
     "아이폰",
-    "삼성",
     "갤럭시",
+    "삼성",
+    "소름",
+    "돋는",
     "낯선",
-    "모르는",
-    "숨은",
-    "현재",
-    "이거",
-    "삼성이",
-    "난리",
-    "그래픽",
-    "카드",
-    "원짜리",
-    "아빠들",
-    "핸드폰에는",
-    "수명이",
-    "없는걸까",
+    "vs",
+    "애플",
+    "일본에서",
+    "17만원에",
+    "S26",
+    "울트라",
+    "사람",
     "옛날폰에",
-    "충전기"
+    "충전기",
+    "꽂았더니",
+    "1초만에",
+    "완충",
+    "사람의"
   ],
   "channel_distribution": [
-    {
-      "channel": "대환장",
-      "count": 1
-    },
     {
       "channel": "아아한잔",
       "count": 1
@@ -84,10 +80,6 @@
     },
     {
       "channel": "Rarecut Films",
-      "count": 1
-    },
-    {
-      "channel": "핫템리포트",
       "count": 1
     },
     {
@@ -108,6 +100,14 @@
     },
     {
       "channel": "짧주",
+      "count": 1
+    },
+    {
+      "channel": "1분미만",
+      "count": 1
+    },
+    {
+      "channel": "페블온",
       "count": 1
     }
   ],
