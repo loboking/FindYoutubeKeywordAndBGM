@@ -3,71 +3,71 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 순간, 김치, 청년, 앞에서, 벌어진, 이유",
+  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 이유, 순간, 김치, 청년, 벌어진, 만든",
   "top_videos_summary": [
     {
-      "views": 9457013,
+      "views": 13861110,
       "title": "집사 골탕 먹이는 댕댕이의 천재적인 공놀이",
       "upload_year": "2026",
       "channel": "지구리",
       "duration": 15
     },
     {
-      "views": 7677987,
+      "views": 8163755,
       "title": "열어보기전엔 알수없는 랜덤 선물뽑기🎁🔥",
       "upload_year": "2026",
       "channel": "유유타이거",
       "duration": 50
     },
     {
-      "views": 3797055,
-      "title": "미국의 특수 네일 스티커",
+      "views": 3215068,
+      "title": "아빠의 아드레날린이 솟구치는 순간",
       "upload_year": "2026",
-      "channel": "로켓업",
-      "duration": 15
+      "channel": "Burn It Up [번잇업]",
+      "duration": 23
     },
     {
-      "views": 2952907,
-      "title": "맥도날드 초코콘 재출시…?! 다시 먹어봤습니다🍦🍫",
-      "upload_year": "2026",
-      "channel": "강달달",
-      "duration": 60
-    },
-    {
-      "views": 2881136,
+      "views": 3179851,
       "title": "한마바키 기준 별1개짜리 동장",
       "upload_year": "2026",
       "channel": "아기강아지 원두",
       "duration": 19
+    },
+    {
+      "views": 2738870,
+      "title": "일본 1위 챔피언의 오므라이스를 주문하면 생기는 일",
+      "upload_year": "2026",
+      "channel": "공간 탐닉 Space Tamnik",
+      "duration": 35
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.13,
+    "top1_share": 0.17,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
+    "이유",
     "순간",
     "김치",
     "청년",
-    "앞에서",
     "벌어진",
-    "이유",
+    "만든",
     "그림",
-    "만드는",
     "#shorts",
+    "#강아지",
+    "#dog",
     "#감동",
+    "토마토",
+    "먹는",
+    "햄버거",
     "집사",
     "골탕",
     "먹이는",
     "댕댕이의",
     "천재적인",
-    "공놀이",
-    "열어보기전엔",
-    "알수없는",
-    "랜덤",
-    "선물뽑기"
+    "공놀이"
   ],
   "channel_distribution": [
     {
@@ -79,11 +79,7 @@
       "count": 1
     },
     {
-      "channel": "로켓업",
-      "count": 1
-    },
-    {
-      "channel": "강달달",
+      "channel": "Burn It Up [번잇업]",
       "count": 1
     },
     {
@@ -91,15 +87,19 @@
       "count": 1
     },
     {
-      "channel": "Burn It Up [번잇업]",
-      "count": 1
-    },
-    {
       "channel": "공간 탐닉 Space Tamnik",
       "count": 1
     },
     {
-      "channel": "소란도란",
+      "channel": "신박발견",
+      "count": 1
+    },
+    {
+      "channel": "감동비디오",
+      "count": 1
+    },
+    {
+      "channel": "봉봉이의 쇼츠노트",
       "count": 1
     },
     {
@@ -107,7 +107,7 @@
       "count": 1
     },
     {
-      "channel": "골목극장",
+      "channel": "깐돌네",
       "count": 1
     }
   ],
