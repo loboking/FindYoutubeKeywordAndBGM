@@ -3,38 +3,38 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=40)에서 두드러진 소재/키워드: 이유, 아이폰, 갤럭시, 삼성, 소름, 돋는",
+  "formula": "카테고리 인기 shorts(n=42)에서 두드러진 소재/키워드: 아이폰, 이유, 갤럭시, 삼성, 소름, 돋는",
   "top_videos_summary": [
     {
-      "views": 6941202,
+      "views": 7067358,
       "title": "옛날폰에 충전기 꽂았더니 1초만에 완충 됨..ㄷㄷ",
       "upload_year": "2026",
       "channel": "아아한잔",
       "duration": 17
     },
     {
-      "views": 6260994,
+      "views": 6296069,
       "title": "낯선 사람의 보조배터리를 함부로 연결하면 안 되는 이유",
       "upload_year": "2026",
       "channel": "지구촌픽",
       "duration": 49
     },
     {
-      "views": 3956639,
+      "views": 4146627,
       "title": "How To Build A Shoebox Projector 🎬",
       "upload_year": "2026",
       "channel": "Rarecut Films",
       "duration": 25
     },
     {
-      "views": 3405041,
+      "views": 3847031,
       "title": "천재들이 개발한 휴대폰 꿀템 4가지 ㄷㄷ",
       "upload_year": "2026",
       "channel": "그래서리뷰",
       "duration": 40
     },
     {
-      "views": 2118498,
+      "views": 2121006,
       "title": "Ai안경으로 수능 문제 풀면 정답률은?!",
       "upload_year": "2026",
       "channel": "허팝Heopop",
@@ -43,31 +43,31 @@
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.2,
+    "top1_share": 0.18,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "이유",
     "아이폰",
+    "이유",
     "갤럭시",
     "삼성",
     "소름",
     "돋는",
     "낯선",
+    "드디어",
     "vs",
     "애플",
     "일본에서",
-    "17만원에",
     "S26",
     "울트라",
-    "사람",
+    "키보드를",
+    "RTX",
+    "3070",
+    "애플이",
     "옛날폰에",
     "충전기",
-    "꽂았더니",
-    "1초만에",
-    "완충",
-    "사람의"
+    "꽂았더니"
   ],
   "channel_distribution": [
     {
@@ -99,15 +99,15 @@
       "count": 1
     },
     {
-      "channel": "짧주",
-      "count": 1
-    },
-    {
       "channel": "1분미만",
       "count": 1
     },
     {
       "channel": "페블온",
+      "count": 1
+    },
+    {
+      "channel": "짧주",
       "count": 1
     }
   ],
