@@ -3,77 +3,73 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, 생기는, #예능, 없는, 다시, 웃긴",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, 생기는, 없는, #예능, 아빠가, 최후",
   "top_videos_summary": [
     {
-      "views": 7303179,
-      "title": "다시 봐도 웃긴 궁 잘못 쓴 마술사 ㅋㅋ",
-      "upload_year": "2026",
-      "channel": "여부세요?",
-      "duration": 18
-    },
-    {
-      "views": 5951001,
+      "views": 6492652,
       "title": "분유 훔치다 잡혀온 아빠가 판사의 동창일 때 생기는 일",
       "upload_year": "2026",
       "channel": "땅땅땅",
       "duration": 146
     },
     {
-      "views": 5567705,
+      "views": 5630564,
       "title": "김민 합기도 의심했다가 1초만에 납득 #예능 #김민",
       "upload_year": "2026",
       "channel": "웃또또",
       "duration": 35
     },
     {
-      "views": 5070478,
+      "views": 5485808,
+      "title": "너를 만난 건 내 인생 최고의 기적이었어",
+      "upload_year": "2026",
+      "channel": "명화관",
+      "duration": 180
+    },
+    {
+      "views": 5269540,
       "title": "체육빼고 다 만점인 이지영쌤에게 부모님이 한 말..?",
       "upload_year": "2026",
       "channel": "오늘마셋(TODAY MINDSET)",
       "duration": 41
     },
     {
-      "views": 4534437,
-      "title": "너를 만난 건 내 인생 최고의 기적이었어",
+      "views": 4800454,
+      "title": "아들아 내일부터 지옥훈련 시작이다...",
       "upload_year": "2026",
-      "channel": "명화관",
-      "duration": 180
+      "channel": "한편만",
+      "duration": 13
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.06,
+    "top1_share": 0.05,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
     "생기는",
-    "#예능",
     "없는",
-    "다시",
-    "웃긴",
+    "#예능",
+    "아빠가",
     "최후",
-    "버린",
     "방송",
     "TOP5",
-    "먼저",
-    "일본",
     "#shorts",
-    "역대급",
     "레전드",
-    "직접",
-    "어디",
-    "하는",
-    "되고",
-    "봐도"
+    "#시니어드라마",
+    "앞에서",
+    "분유",
+    "훔치다",
+    "잡혀온",
+    "판사의",
+    "동창일",
+    "#김민",
+    "김민",
+    "합기도"
   ],
   "channel_distribution": [
-    {
-      "channel": "여부세요?",
-      "count": 1
-    },
     {
       "channel": "땅땅땅",
       "count": 1
@@ -83,15 +79,27 @@
       "count": 1
     },
     {
-      "channel": "오늘마셋(TODAY MINDSET)",
-      "count": 1
-    },
-    {
       "channel": "명화관",
       "count": 1
     },
     {
+      "channel": "오늘마셋(TODAY MINDSET)",
+      "count": 1
+    },
+    {
+      "channel": "한편만",
+      "count": 1
+    },
+    {
       "channel": "빠더너스 BDNS",
+      "count": 1
+    },
+    {
+      "channel": "유머용",
+      "count": 1
+    },
+    {
+      "channel": "일칠오호",
       "count": 1
     },
     {
@@ -100,14 +108,6 @@
     },
     {
       "channel": "린박스",
-      "count": 1
-    },
-    {
-      "channel": "유머용",
-      "count": 1
-    },
-    {
-      "channel": "반전시네마",
       "count": 1
     }
   ],
