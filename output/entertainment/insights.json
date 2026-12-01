@@ -3,42 +3,42 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, 인생, 이서진, 놀란, 이거, #재혼황후",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, 인생, 놀란, 이서진, #시니어드라마, 방송",
   "top_videos_summary": [
     {
-      "views": 7055663,
-      "title": "대만 야시장에서 군필 티 내버린 BTSㅋㅋ #방탄소년단",
-      "upload_year": "2026",
-      "channel": "팝픽",
-      "duration": 16
-    },
-    {
-      "views": 7039825,
-      "title": "신동엽·정호철을 KO시킨 이지영쌤의 주량",
+      "views": 7678304,
+      "title": "김유정이 눈물을 보이자 소란과 박진영이 보인 반응",
       "upload_year": "2026",
       "channel": "아이돌캐치",
-      "duration": 60
+      "duration": 21
     },
     {
-      "views": 5695082,
+      "views": 6068479,
       "title": "3회 출연에서 마지막회까지 출연한 이유 #유재명",
       "upload_year": "2026",
       "channel": "B하인드S토리",
       "duration": 34
     },
     {
-      "views": 5567705,
-      "title": "김민 합기도 의심했다가 1초만에 납득 #예능 #김민",
-      "upload_year": "2026",
-      "channel": "웃또또",
-      "duration": 35
-    },
-    {
-      "views": 4534437,
+      "views": 5485808,
       "title": "너를 만난 건 내 인생 최고의 기적이었어",
       "upload_year": "2026",
       "channel": "명화관",
       "duration": 180
+    },
+    {
+      "views": 4976239,
+      "title": "원희가 갑자기 와서 놀란 코르티스 CORTIS 아일릿 ILLIT MMA Reaction cam 리액션캠",
+      "upload_year": "2026",
+      "channel": "DukCam",
+      "duration": 14
+    },
+    {
+      "views": 4776032,
+      "title": "유치짬뽕 이서진 ㅋㅋ #그냥사람친구",
+      "upload_year": "2026",
+      "channel": "tvN D ENT",
+      "duration": 19
     }
   ],
   "outlier_adjusted": {
@@ -50,30 +50,26 @@
   "trend_keywords": [
     "이유",
     "인생",
-    "이서진",
     "놀란",
-    "이거",
-    "#재혼황후",
-    "만에",
+    "이서진",
+    "#시니어드라마",
+    "방송",
     "생기는",
+    "이거",
     "TOP5",
-    "남편",
     "아들에게",
-    "#방탄소년단",
-    "대만",
-    "야시장에서",
-    "군필",
-    "내버린",
-    "BTSㅋㅋ",
-    "신동엽·정호철을",
-    "KO시킨",
-    "이지영쌤의"
+    "김유정이",
+    "눈물을",
+    "보이자",
+    "소란과",
+    "박진영이",
+    "보인",
+    "반응",
+    "#유재명",
+    "3회",
+    "출연에서"
   ],
   "channel_distribution": [
-    {
-      "channel": "팝픽",
-      "count": 1
-    },
     {
       "channel": "아이돌캐치",
       "count": 1
@@ -83,11 +79,15 @@
       "count": 1
     },
     {
-      "channel": "웃또또",
+      "channel": "명화관",
       "count": 1
     },
     {
-      "channel": "명화관",
+      "channel": "DukCam",
+      "count": 1
+    },
+    {
+      "channel": "tvN D ENT",
       "count": 1
     },
     {
@@ -95,19 +95,19 @@
       "count": 1
     },
     {
-      "channel": "청룡영화상 · 청룡시리즈어워즈",
-      "count": 1
-    },
-    {
       "channel": "슬기로운 사연 ",
       "count": 1
     },
     {
-      "channel": "린박스",
+      "channel": "청룡영화상 · 청룡시리즈어워즈",
       "count": 1
     },
     {
       "channel": "취향과부하",
+      "count": 1
+    },
+    {
+      "channel": "짹짹짹통신",
       "count": 1
     }
   ],
