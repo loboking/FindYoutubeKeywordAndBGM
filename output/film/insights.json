@@ -3,38 +3,38 @@
   "niche": "영화/애니",
   "slug": "film",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, 생기는, 인생, #드라마, #재혼황후, #숏드라마",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, 생기는, 레전드, 인생, 최후, #시니어드라마",
   "top_videos_summary": [
     {
-      "views": 11311330,
-      "title": "진지한데 웃긴 아마존 소통 오류의 현장",
-      "upload_year": "2026",
-      "channel": "몽테라스",
-      "duration": 23
-    },
-    {
-      "views": 7244825,
+      "views": 7601165,
       "title": "하시모토 칸나 레전드 연기 ㅋㅋㅋㅋㅋ",
       "upload_year": "2026",
       "channel": "ˇ_ˇ",
       "duration": 10
     },
     {
-      "views": 4541384,
+      "views": 5485808,
       "title": "너를 만난 건 내 인생 최고의 기적이었어",
       "upload_year": "2026",
       "channel": "명화관",
       "duration": 180
     },
     {
-      "views": 4366047,
+      "views": 4560513,
       "title": "이광수 웃겨죽는 신민아 ㅋㅋㅋ",
       "upload_year": "2026",
       "channel": "초미녀갤러리",
       "duration": 21
     },
     {
-      "views": 4357035,
+      "views": 4444002,
+      "title": "지점장이 되고도 다시 소원을 빈 이유",
+      "upload_year": "2026",
+      "channel": "린박스",
+      "duration": 58
+    },
+    {
+      "views": 4403870,
       "title": "최성곤이 여기서 왜 나와? 경악하는 배우들",
       "upload_year": "2026",
       "channel": "청룡영화상 · 청룡시리즈어워즈",
@@ -43,37 +43,33 @@
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.09,
+    "top1_share": 0.06,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
     "생기는",
+    "레전드",
     "인생",
+    "최후",
+    "#시니어드라마",
+    "방송",
     "#드라마",
     "#재혼황후",
-    "#숏드라마",
-    "웃긴",
-    "레전드",
-    "만난",
-    "다시",
-    "버린",
     "#디즈니플러스",
-    "방송",
-    "TOP5",
-    "이혼",
-    "되는",
-    "정체",
     "하는",
-    "어디",
-    "허름한"
+    "하시모토",
+    "칸나",
+    "연기",
+    "너를",
+    "만난",
+    "최고의",
+    "기적이었어",
+    "이광수",
+    "웃겨죽는"
   ],
   "channel_distribution": [
-    {
-      "channel": "몽테라스",
-      "count": 1
-    },
     {
       "channel": "ˇ_ˇ",
       "count": 1
@@ -87,11 +83,15 @@
       "count": 1
     },
     {
+      "channel": "린박스",
+      "count": 1
+    },
+    {
       "channel": "청룡영화상 · 청룡시리즈어워즈",
       "count": 1
     },
     {
-      "channel": "린박스",
+      "channel": "짹짹짹통신",
       "count": 1
     },
     {
@@ -103,11 +103,11 @@
       "count": 1
     },
     {
-      "channel": "무비픽스",
+      "channel": "투머치 김호영",
       "count": 1
     },
     {
-      "channel": "몰입한방",
+      "channel": "무비픽스",
       "count": 1
     }
   ],
