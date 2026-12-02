@@ -3,87 +3,83 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=47)에서 두드러진 소재/키워드: 아빠의, 순간, 만든, 벌어진, #shorts, 이유",
+  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 절대, 엄마의, 만드는, #강아지, #dog, 운전자가",
   "top_videos_summary": [
     {
-      "views": 19635851,
-      "title": "집사 골탕 먹이는 댕댕이의 천재적인 공놀이",
-      "upload_year": "2026",
-      "channel": "지구리",
-      "duration": 15
-    },
-    {
-      "views": 11139808,
+      "views": 36753933,
       "title": "운전자가 절대 놓칠 수 없는 야간 라이딩 전용 후미등",
       "upload_year": "2026",
       "channel": "신박발견",
       "duration": 11
     },
     {
-      "views": 6825242,
+      "views": 22801883,
+      "title": "집사 골탕 먹이는 댕댕이의 천재적인 공놀이",
+      "upload_year": "2026",
+      "channel": "지구리",
+      "duration": 15
+    },
+    {
+      "views": 9867944,
       "title": "Can a light glider launch from a Wall ❓💨 #paragliding #sketchy #speedflying #parakite #flying",
       "upload_year": "2026",
       "channel": "Dolce Ventoux",
       "duration": 31
     },
     {
-      "views": 3897961,
-      "title": "아빠의 아드레날린이 솟구치는 순간",
-      "upload_year": "2026",
-      "channel": "Burn It Up [번잇업]",
-      "duration": 23
-    },
-    {
-      "views": 3706511,
+      "views": 4602942,
       "title": "한마바키 기준 별1개짜리 동장",
       "upload_year": "2026",
       "channel": "아기강아지 원두",
       "duration": 19
+    },
+    {
+      "views": 3183538,
+      "title": "약골 조카가 네이비씰 삼촌을 만나면?",
+      "upload_year": "2026",
+      "channel": "감동비디오",
+      "duration": 170
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.19,
+    "top1_share": 0.28,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "아빠의",
-    "순간",
-    "만든",
-    "벌어진",
-    "#shorts",
-    "이유",
+    "절대",
+    "엄마의",
+    "만드는",
     "#강아지",
     "#dog",
-    "한국",
+    "운전자가",
+    "놓칠",
+    "없는",
+    "야간",
+    "라이딩",
+    "전용",
+    "후미등",
     "집사",
     "골탕",
     "먹이는",
     "댕댕이의",
     "천재적인",
     "공놀이",
-    "운전자가",
-    "절대",
-    "놓칠",
-    "없는",
-    "야간"
+    "#paragliding",
+    "#sketchy"
   ],
   "channel_distribution": [
-    {
-      "channel": "지구리",
-      "count": 1
-    },
     {
       "channel": "신박발견",
       "count": 1
     },
     {
-      "channel": "Dolce Ventoux",
+      "channel": "지구리",
       "count": 1
     },
     {
-      "channel": "Burn It Up [번잇업]",
+      "channel": "Dolce Ventoux",
       "count": 1
     },
     {
@@ -95,7 +91,11 @@
       "count": 1
     },
     {
-      "channel": "공간 탐닉 Space Tamnik",
+      "channel": "슴슴뷰티",
+      "count": 1
+    },
+    {
+      "channel": "푸디타임 FoodieTime",
       "count": 1
     },
     {
@@ -103,11 +103,11 @@
       "count": 1
     },
     {
-      "channel": "슴슴뷰티",
+      "channel": "세계린린",
       "count": 1
     },
     {
-      "channel": "푸디타임 FoodieTime",
+      "channel": "츄잇츄잇",
       "count": 1
     }
   ],
