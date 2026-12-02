@@ -3,42 +3,42 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, 생기는, 없는, #예능, 아빠가, 최후",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, 없는, 있는, 방송, #shorts, #예능",
   "top_videos_summary": [
     {
-      "views": 6492652,
-      "title": "분유 훔치다 잡혀온 아빠가 판사의 동창일 때 생기는 일",
+      "views": 7200899,
+      "title": "절망이라는 밭에 희망이라는 씨앗을 심어라",
       "upload_year": "2026",
-      "channel": "땅땅땅",
-      "duration": 146
+      "channel": "명화관",
+      "duration": 180
     },
     {
-      "views": 5630564,
+      "views": 5829505,
+      "title": "아들아 내일부터 지옥훈련 시작이다...",
+      "upload_year": "2026",
+      "channel": "한편만",
+      "duration": 13
+    },
+    {
+      "views": 5790735,
       "title": "김민 합기도 의심했다가 1초만에 납득 #예능 #김민",
       "upload_year": "2026",
       "channel": "웃또또",
       "duration": 35
     },
     {
-      "views": 5485808,
-      "title": "너를 만난 건 내 인생 최고의 기적이었어",
+      "views": 5187564,
+      "title": "응급실에서 번역기를 돌리면 안되는 이유",
       "upload_year": "2026",
-      "channel": "명화관",
-      "duration": 180
+      "channel": "유머용",
+      "duration": 31
     },
     {
-      "views": 5269540,
-      "title": "체육빼고 다 만점인 이지영쌤에게 부모님이 한 말..?",
+      "views": 4915084,
+      "title": "시상식 조명 보고 결국 소신발언한 조우진 ㅋㅋ #조우진 #박지훈 #시상식",
       "upload_year": "2026",
-      "channel": "오늘마셋(TODAY MINDSET)",
-      "duration": 41
-    },
-    {
-      "views": 4800454,
-      "title": "아들아 내일부터 지옥훈련 시작이다...",
-      "upload_year": "2026",
-      "channel": "한편만",
-      "duration": 13
+      "channel": "짹짹짹통신",
+      "duration": 18
     }
   ],
   "outlier_adjusted": {
@@ -49,41 +49,29 @@
   },
   "trend_keywords": [
     "이유",
-    "생기는",
     "없는",
-    "#예능",
-    "아빠가",
-    "최후",
+    "있는",
     "방송",
-    "TOP5",
     "#shorts",
-    "레전드",
-    "#시니어드라마",
+    "#예능",
+    "생기는",
+    "자격증",
     "앞에서",
-    "분유",
-    "훔치다",
-    "잡혀온",
-    "판사의",
-    "동창일",
+    "절망이라는",
+    "밭에",
+    "희망이라는",
+    "씨앗을",
+    "심어라",
+    "아들아",
+    "내일부터",
+    "지옥훈련",
+    "시작이다",
     "#김민",
-    "김민",
-    "합기도"
+    "김민"
   ],
   "channel_distribution": [
     {
-      "channel": "땅땅땅",
-      "count": 1
-    },
-    {
-      "channel": "웃또또",
-      "count": 1
-    },
-    {
       "channel": "명화관",
-      "count": 1
-    },
-    {
-      "channel": "오늘마셋(TODAY MINDSET)",
       "count": 1
     },
     {
@@ -91,7 +79,7 @@
       "count": 1
     },
     {
-      "channel": "빠더너스 BDNS",
+      "channel": "웃또또",
       "count": 1
     },
     {
@@ -99,7 +87,7 @@
       "count": 1
     },
     {
-      "channel": "일칠오호",
+      "channel": "짹짹짹통신",
       "count": 1
     },
     {
@@ -108,6 +96,18 @@
     },
     {
       "channel": "린박스",
+      "count": 1
+    },
+    {
+      "channel": "으읏쟈!",
+      "count": 1
+    },
+    {
+      "channel": "언택트립",
+      "count": 1
+    },
+    {
+      "channel": "속보한입",
       "count": 1
     }
   ],
