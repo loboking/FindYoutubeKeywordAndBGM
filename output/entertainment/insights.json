@@ -3,61 +3,62 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, 인생, 놀란, 이서진, #시니어드라마, 방송",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이서진, 방송, #shorts, 놀란, #시니어드라마, 있는",
   "top_videos_summary": [
     {
-      "views": 7678304,
+      "views": 9141459,
       "title": "김유정이 눈물을 보이자 소란과 박진영이 보인 반응",
       "upload_year": "2026",
       "channel": "아이돌캐치",
       "duration": 21
     },
     {
-      "views": 6068479,
-      "title": "3회 출연에서 마지막회까지 출연한 이유 #유재명",
-      "upload_year": "2026",
-      "channel": "B하인드S토리",
-      "duration": 34
-    },
-    {
-      "views": 5485808,
-      "title": "너를 만난 건 내 인생 최고의 기적이었어",
+      "views": 7200899,
+      "title": "절망이라는 밭에 희망이라는 씨앗을 심어라",
       "upload_year": "2026",
       "channel": "명화관",
       "duration": 180
     },
     {
-      "views": 4976239,
+      "views": 5780576,
       "title": "원희가 갑자기 와서 놀란 코르티스 CORTIS 아일릿 ILLIT MMA Reaction cam 리액션캠",
       "upload_year": "2026",
       "channel": "DukCam",
       "duration": 14
     },
     {
-      "views": 4776032,
+      "views": 4989016,
       "title": "유치짬뽕 이서진 ㅋㅋ #그냥사람친구",
       "upload_year": "2026",
       "channel": "tvN D ENT",
       "duration": 19
+    },
+    {
+      "views": 4915084,
+      "title": "시상식 조명 보고 결국 소신발언한 조우진 ㅋㅋ #조우진 #박지훈 #시상식",
+      "upload_year": "2026",
+      "channel": "짹짹짹통신",
+      "duration": 18
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.05,
+    "top1_share": 0.06,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "이유",
-    "인생",
-    "놀란",
     "이서진",
-    "#시니어드라마",
     "방송",
+    "#shorts",
+    "놀란",
+    "#시니어드라마",
+    "있는",
     "생기는",
-    "이거",
+    "이유",
+    "없는",
     "TOP5",
-    "아들에게",
+    "아버지",
     "김유정이",
     "눈물을",
     "보이자",
@@ -65,17 +66,12 @@
     "박진영이",
     "보인",
     "반응",
-    "#유재명",
-    "3회",
-    "출연에서"
+    "절망이라는",
+    "밭에"
   ],
   "channel_distribution": [
     {
       "channel": "아이돌캐치",
-      "count": 1
-    },
-    {
-      "channel": "B하인드S토리",
       "count": 1
     },
     {
@@ -91,7 +87,7 @@
       "count": 1
     },
     {
-      "channel": "초미녀갤러리",
+      "channel": "짹짹짹통신",
       "count": 1
     },
     {
@@ -99,15 +95,19 @@
       "count": 1
     },
     {
-      "channel": "청룡영화상 · 청룡시리즈어워즈",
+      "channel": "박작가의 숏드라마",
+      "count": 1
+    },
+    {
+      "channel": "언택트립",
+      "count": 1
+    },
+    {
+      "channel": "미녀미남 아카이브",
       "count": 1
     },
     {
       "channel": "취향과부하",
-      "count": 1
-    },
-    {
-      "channel": "짹짹짹통신",
       "count": 1
     }
   ],
