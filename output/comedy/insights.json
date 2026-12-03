@@ -3,71 +3,71 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, 없는, 있는, 방송, #shorts, #예능",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #반전드라마, 방송, #shorts, #시니어드라마, #시니어쇼츠",
   "top_videos_summary": [
     {
-      "views": 7200899,
+      "views": 8050373,
       "title": "절망이라는 밭에 희망이라는 씨앗을 심어라",
       "upload_year": "2026",
       "channel": "명화관",
       "duration": 180
     },
     {
-      "views": 5829505,
-      "title": "아들아 내일부터 지옥훈련 시작이다...",
+      "views": 5501447,
+      "title": "시상식 조명 보고 결국 소신발언한 조우진 ㅋㅋ #조우진 #박지훈 #시상식",
       "upload_year": "2026",
-      "channel": "한편만",
-      "duration": 13
+      "channel": "짹짹짹통신",
+      "duration": 18
     },
     {
-      "views": 5790735,
-      "title": "김민 합기도 의심했다가 1초만에 납득 #예능 #김민",
-      "upload_year": "2026",
-      "channel": "웃또또",
-      "duration": 35
-    },
-    {
-      "views": 5187564,
+      "views": 5397908,
       "title": "응급실에서 번역기를 돌리면 안되는 이유",
       "upload_year": "2026",
       "channel": "유머용",
       "duration": 31
     },
     {
-      "views": 4915084,
-      "title": "시상식 조명 보고 결국 소신발언한 조우진 ㅋㅋ #조우진 #박지훈 #시상식",
+      "views": 5210860,
+      "title": "한국인이 편견이 없는 이유 ㅋㅋ",
       "upload_year": "2026",
-      "channel": "짹짹짹통신",
-      "duration": 18
+      "channel": "으읏쟈!",
+      "duration": 29
+    },
+    {
+      "views": 4919644,
+      "title": "지금 내 앞에 있는 사람들과 조금 더 함께하는 행복",
+      "upload_year": "2026",
+      "channel": "언택트립",
+      "duration": 179
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.05,
+    "top1_share": 0.06,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
-    "없는",
-    "있는",
+    "#반전드라마",
     "방송",
     "#shorts",
-    "#예능",
+    "#시니어드라마",
+    "#시니어쇼츠",
+    "#시니어",
+    "안되는",
+    "없는",
+    "있는",
     "생기는",
+    "레전드",
+    "아버지",
+    "역대급",
+    "들고",
+    "TOP5",
+    "되고",
+    "최후",
     "자격증",
-    "앞에서",
-    "절망이라는",
-    "밭에",
-    "희망이라는",
-    "씨앗을",
-    "심어라",
-    "아들아",
-    "내일부터",
-    "지옥훈련",
-    "시작이다",
-    "#김민",
-    "김민"
+    "앞에서"
   ],
   "channel_distribution": [
     {
@@ -75,27 +75,11 @@
       "count": 1
     },
     {
-      "channel": "한편만",
-      "count": 1
-    },
-    {
-      "channel": "웃또또",
-      "count": 1
-    },
-    {
-      "channel": "유머용",
-      "count": 1
-    },
-    {
       "channel": "짹짹짹통신",
       "count": 1
     },
     {
-      "channel": "슬기로운 사연 ",
-      "count": 1
-    },
-    {
-      "channel": "린박스",
+      "channel": "유머용",
       "count": 1
     },
     {
@@ -107,7 +91,23 @@
       "count": 1
     },
     {
+      "channel": "슬기로운 사연 ",
+      "count": 1
+    },
+    {
       "channel": "속보한입",
+      "count": 1
+    },
+    {
+      "channel": "B하인드S토리",
+      "count": 1
+    },
+    {
+      "channel": "반전시네마",
+      "count": 1
+    },
+    {
+      "channel": "숏파민",
       "count": 1
     }
   ],
