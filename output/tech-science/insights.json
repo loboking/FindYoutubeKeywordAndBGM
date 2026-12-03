@@ -3,42 +3,42 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=41)에서 두드러진 소재/키워드: 삼성, 이유, 아이폰, 갤럭시, 소름, 돋는",
+  "formula": "카테고리 인기 shorts(n=43)에서 두드러진 소재/키워드: 삼성, 이유, 아이폰, 갤럭시, vs, 애플",
   "top_videos_summary": [
     {
-      "views": 7159841,
+      "views": 7253571,
       "title": "옛날폰에 충전기 꽂았더니 1초만에 완충 됨..ㄷㄷ",
       "upload_year": "2026",
       "channel": "아아한잔",
       "duration": 17
     },
     {
-      "views": 6328326,
+      "views": 6362129,
       "title": "낯선 사람의 보조배터리를 함부로 연결하면 안 되는 이유",
       "upload_year": "2026",
       "channel": "지구촌픽",
       "duration": 49
     },
     {
-      "views": 4301125,
-      "title": "How To Build A Shoebox Projector 🎬",
-      "upload_year": "2026",
-      "channel": "Rarecut Films",
-      "duration": 25
-    },
-    {
-      "views": 4292357,
+      "views": 4682012,
       "title": "천재들이 개발한 휴대폰 꿀템 4가지 ㄷㄷ",
       "upload_year": "2026",
       "channel": "그래서리뷰",
       "duration": 40
     },
     {
-      "views": 1975844,
+      "views": 1996877,
       "title": "아이폰 키보드에 특별한 기술이 있다길래 갤럭시와 비교해본 결과 ㄷㄷ",
       "upload_year": "2026",
       "channel": "지식줄고양",
       "duration": 61
+    },
+    {
+      "views": 1777133,
+      "title": "#LCDConnector #ElectronicsRepair #SpeedometerRepair",
+      "upload_year": "2026",
+      "channel": "Dapina Thaya",
+      "duration": 156
     }
   ],
   "outlier_adjusted": {
@@ -52,22 +52,22 @@
     "이유",
     "아이폰",
     "갤럭시",
+    "vs",
+    "애플",
     "소름",
     "돋는",
     "낯선",
     "이거",
-    "vs",
-    "애플",
     "일본에서",
     "S26",
     "울트라",
+    "근황",
+    "듀오",
     "RTX",
     "3070",
     "애플이",
-    "옛날폰에",
-    "충전기",
-    "꽂았더니",
-    "1초만에"
+    "컴퓨터",
+    "옛날폰에"
   ],
   "channel_distribution": [
     {
@@ -79,10 +79,6 @@
       "count": 1
     },
     {
-      "channel": "Rarecut Films",
-      "count": 1
-    },
-    {
       "channel": "그래서리뷰",
       "count": 1
     },
@@ -91,11 +87,11 @@
       "count": 1
     },
     {
-      "channel": "1분미만",
+      "channel": "Dapina Thaya",
       "count": 1
     },
     {
-      "channel": "Dapina Thaya",
+      "channel": "1분미만",
       "count": 1
     },
     {
@@ -108,6 +104,10 @@
     },
     {
       "channel": "고봉밥",
+      "count": 1
+    },
+    {
+      "channel": "짤딜러",
       "count": 1
     }
   ],
