@@ -3,42 +3,42 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이서진, 방송, #shorts, 놀란, #시니어드라마, 있는",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, 생기는, #시니어드라마, #drama, 상견례에서, 이서진",
   "top_videos_summary": [
     {
-      "views": 9141459,
+      "views": 9198285,
       "title": "김유정이 눈물을 보이자 소란과 박진영이 보인 반응",
       "upload_year": "2026",
       "channel": "아이돌캐치",
       "duration": 21
     },
     {
-      "views": 7200899,
+      "views": 8050373,
       "title": "절망이라는 밭에 희망이라는 씨앗을 심어라",
       "upload_year": "2026",
       "channel": "명화관",
       "duration": 180
     },
     {
-      "views": 5780576,
+      "views": 6408953,
       "title": "원희가 갑자기 와서 놀란 코르티스 CORTIS 아일릿 ILLIT MMA Reaction cam 리액션캠",
       "upload_year": "2026",
       "channel": "DukCam",
       "duration": 14
     },
     {
-      "views": 4989016,
-      "title": "유치짬뽕 이서진 ㅋㅋ #그냥사람친구",
-      "upload_year": "2026",
-      "channel": "tvN D ENT",
-      "duration": 19
-    },
-    {
-      "views": 4915084,
+      "views": 5501447,
       "title": "시상식 조명 보고 결국 소신발언한 조우진 ㅋㅋ #조우진 #박지훈 #시상식",
       "upload_year": "2026",
       "channel": "짹짹짹통신",
       "duration": 18
+    },
+    {
+      "views": 5177074,
+      "title": "상견례에서 사돈에게 물을 끼얹었다… \"청소부한테 물 좀 뿌린 게 죄야?\" #시니어드라마 #5060 #숏드라마 #drama",
+      "upload_year": "2026",
+      "channel": "박작가의 숏드라마",
+      "duration": 116
     }
   ],
   "outlier_adjusted": {
@@ -48,17 +48,18 @@
     "note": ""
   },
   "trend_keywords": [
+    "이유",
+    "생기는",
+    "#시니어드라마",
+    "#drama",
+    "상견례에서",
     "이서진",
     "방송",
-    "#shorts",
-    "놀란",
-    "#시니어드라마",
-    "있는",
-    "생기는",
-    "이유",
-    "없는",
-    "TOP5",
+    "레전드",
     "아버지",
+    "#shorts",
+    "들고",
+    "안되는",
     "김유정이",
     "눈물을",
     "보이자",
@@ -66,8 +67,7 @@
     "박진영이",
     "보인",
     "반응",
-    "절망이라는",
-    "밭에"
+    "절망이라는"
   ],
   "channel_distribution": [
     {
@@ -83,15 +83,7 @@
       "count": 1
     },
     {
-      "channel": "tvN D ENT",
-      "count": 1
-    },
-    {
       "channel": "짹짹짹통신",
-      "count": 1
-    },
-    {
-      "channel": "슬기로운 사연 ",
       "count": 1
     },
     {
@@ -99,15 +91,23 @@
       "count": 1
     },
     {
-      "channel": "언택트립",
-      "count": 1
-    },
-    {
       "channel": "미녀미남 아카이브",
       "count": 1
     },
     {
-      "channel": "취향과부하",
+      "channel": "tvN D ENT",
+      "count": 1
+    },
+    {
+      "channel": "언택트립",
+      "count": 1
+    },
+    {
+      "channel": "속보한입",
+      "count": 1
+    },
+    {
+      "channel": "B하인드S토리",
       "count": 1
     }
   ],
