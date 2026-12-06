@@ -3,71 +3,71 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #반전드라마, #시니어드라마, #시니어쇼츠, 방송, 생기는",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 생기는, 이유, TOP5, 아버지, 방송, 레전드",
   "top_videos_summary": [
     {
-      "views": 8613932,
+      "views": 9050391,
       "title": "절망이라는 밭에 희망이라는 씨앗을 심어라",
       "upload_year": "2026",
       "channel": "명화관",
       "duration": 180
     },
     {
-      "views": 6022021,
+      "views": 6714586,
       "title": "시상식 조명 보고 결국 소신발언한 조우진 ㅋㅋ #조우진 #박지훈 #시상식",
       "upload_year": "2026",
       "channel": "짹짹짹통신",
       "duration": 18
     },
     {
-      "views": 5829672,
+      "views": 6689456,
       "title": "지금 내 앞에 있는 사람들과 조금 더 함께하는 행복",
       "upload_year": "2026",
       "channel": "언택트립",
       "duration": 179
     },
     {
-      "views": 5646583,
-      "title": "응급실에서 번역기를 돌리면 안되는 이유",
+      "views": 6316768,
+      "title": "형님 행세하던 이만기, 신분증 꺼내 보니 최수종이 한 살 형 #이만기 #최수종 #잘살아보세",
       "upload_year": "2026",
-      "channel": "유머용",
-      "duration": 31
+      "channel": "왕년썰",
+      "duration": 65
     },
     {
-      "views": 4972669,
-      "title": "이서진 빵 터진 단역배우 애드립",
+      "views": 5410139,
+      "title": "기세와 반복으로 '바밤바'를 마스터한 박성웅",
       "upload_year": "2026",
-      "channel": "B하인드S토리",
-      "duration": 19
+      "channel": "팅숏",
+      "duration": 92
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.07,
+    "top1_share": 0.06,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "이유",
-    "#반전드라마",
-    "#시니어드라마",
-    "#시니어쇼츠",
-    "방송",
     "생기는",
+    "이유",
     "TOP5",
-    "#시니어",
-    "안되는",
+    "아버지",
+    "방송",
     "레전드",
     "#shorts",
     "#유머",
-    "들고",
     "인생",
     "웃긴",
-    "되고",
-    "최후",
-    "앞에서",
-    "#AI가상인물",
-    "절망이라는"
+    "깜짝",
+    "많고",
+    "아내는",
+    "절망이라는",
+    "밭에",
+    "희망이라는",
+    "씨앗을",
+    "심어라",
+    "#조우진",
+    "#박지훈"
   ],
   "channel_distribution": [
     {
@@ -83,15 +83,7 @@
       "count": 1
     },
     {
-      "channel": "유머용",
-      "count": 1
-    },
-    {
-      "channel": "B하인드S토리",
-      "count": 1
-    },
-    {
-      "channel": "속보한입",
+      "channel": "왕년썰",
       "count": 1
     },
     {
@@ -99,7 +91,15 @@
       "count": 1
     },
     {
-      "channel": "숏파민",
+      "channel": "B하인드S토리",
+      "count": 1
+    },
+    {
+      "channel": "CUT스튜디오",
+      "count": 1
+    },
+    {
+      "channel": "속보한입",
       "count": 1
     },
     {
@@ -107,7 +107,7 @@
       "count": 1
     },
     {
-      "channel": "무한도전 쇼츠",
+      "channel": "숏파민",
       "count": 1
     }
   ],
