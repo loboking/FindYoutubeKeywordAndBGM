@@ -3,71 +3,71 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=45)에서 두드러진 소재/키워드: 아이폰, 삼성, 이유, 갤럭시, 삼성이, vs",
+  "formula": "카테고리 인기 shorts(n=45)에서 두드러진 소재/키워드: 이유, 아이폰, 삼성, 가장, 애플, 사는",
   "top_videos_summary": [
     {
-      "views": 7338683,
+      "views": 7490628,
       "title": "옛날폰에 충전기 꽂았더니 1초만에 완충 됨..ㄷㄷ",
       "upload_year": "2026",
       "channel": "아아한잔",
       "duration": 17
     },
     {
-      "views": 6397275,
+      "views": 6418699,
       "title": "낯선 사람의 보조배터리를 함부로 연결하면 안 되는 이유",
       "upload_year": "2026",
       "channel": "지구촌픽",
       "duration": 49
     },
     {
-      "views": 5008604,
+      "views": 5226097,
       "title": "천재들이 개발한 휴대폰 꿀템 4가지 ㄷㄷ",
       "upload_year": "2026",
       "channel": "그래서리뷰",
       "duration": 40
     },
     {
-      "views": 2133700,
-      "title": "#LCDConnector #ElectronicsRepair #SpeedometerRepair",
-      "upload_year": "2026",
-      "channel": "Dapina Thaya",
-      "duration": 156
-    },
-    {
-      "views": 2011711,
+      "views": 2020894,
       "title": "아이폰 키보드에 특별한 기술이 있다길래 갤럭시와 비교해본 결과 ㄷㄷ",
       "upload_year": "2026",
       "channel": "지식줄고양",
       "duration": 61
+    },
+    {
+      "views": 1526693,
+      "title": "일론 머스크가 스마트폰 끝났다고 장담한 진짜 이유",
+      "upload_year": "2026",
+      "channel": "와몰리",
+      "duration": 32
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.18,
+    "top1_share": 0.2,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
+    "이유",
     "아이폰",
     "삼성",
-    "이유",
-    "갤럭시",
-    "삼성이",
-    "vs",
-    "컴퓨터",
-    "이거",
     "가장",
     "애플",
+    "사는",
     "듀오",
+    "컴퓨터가",
+    "만에",
     "RTX",
     "3070",
+    "컴퓨터",
+    "절대",
+    "삼성이",
     "기능",
+    "애플이",
     "옛날폰에",
     "충전기",
     "꽂았더니",
-    "1초만에",
-    "완충",
-    "낯선"
+    "1초만에"
   ],
   "channel_distribution": [
     {
@@ -83,19 +83,11 @@
       "count": 1
     },
     {
-      "channel": "Dapina Thaya",
-      "count": 1
-    },
-    {
       "channel": "지식줄고양",
       "count": 1
     },
     {
-      "channel": "1분미만",
-      "count": 1
-    },
-    {
-      "channel": "짧주",
+      "channel": "와몰리",
       "count": 1
     },
     {
@@ -107,7 +99,15 @@
       "count": 1
     },
     {
-      "channel": "와몰리",
+      "channel": "살림남 The Life",
+      "count": 1
+    },
+    {
+      "channel": "자취리뷰",
+      "count": 1
+    },
+    {
+      "channel": "숏세이프",
       "count": 1
     }
   ],
