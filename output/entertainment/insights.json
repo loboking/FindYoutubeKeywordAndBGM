@@ -3,38 +3,38 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 있는, #시니어드라마, TOP5, 반응, #drama, 상견례에서",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 있는, #시니어드라마, 아버지, 이유, TOP5, 상견례에서",
   "top_videos_summary": [
     {
-      "views": 9219472,
+      "views": 9226689,
       "title": "김유정이 눈물을 보이자 소란과 박진영이 보인 반응",
       "upload_year": "2026",
       "channel": "아이돌캐치",
       "duration": 21
     },
     {
-      "views": 8613932,
-      "title": "절망이라는 밭에 희망이라는 씨앗을 심어라",
-      "upload_year": "2026",
-      "channel": "명화관",
-      "duration": 180
-    },
-    {
-      "views": 6022021,
+      "views": 6712561,
       "title": "시상식 조명 보고 결국 소신발언한 조우진 ㅋㅋ #조우진 #박지훈 #시상식",
       "upload_year": "2026",
       "channel": "짹짹짹통신",
       "duration": 18
     },
     {
-      "views": 5829672,
+      "views": 6685387,
       "title": "지금 내 앞에 있는 사람들과 조금 더 함께하는 행복",
       "upload_year": "2026",
       "channel": "언택트립",
       "duration": 179
     },
     {
-      "views": 5445432,
+      "views": 6316768,
+      "title": "형님 행세하던 이만기, 신분증 꺼내 보니 최수종이 한 살 형 #이만기 #최수종 #잘살아보세",
+      "upload_year": "2026",
+      "channel": "왕년썰",
+      "duration": 65
+    },
+    {
+      "views": 5625951,
       "title": "상견례에서 사돈에게 물을 끼얹었다… \"청소부한테 물 좀 뿌린 게 죄야?\" #시니어드라마 #5060 #숏드라마 #drama",
       "upload_year": "2026",
       "channel": "박작가의 숏드라마",
@@ -50,32 +50,28 @@
   "trend_keywords": [
     "있는",
     "#시니어드라마",
-    "TOP5",
-    "반응",
-    "#drama",
-    "상견례에서",
-    "생기는",
-    "이유",
     "아버지",
+    "이유",
+    "TOP5",
+    "상견례에서",
     "#shorts",
-    "#웃긴영상",
-    "않는",
-    "순간",
+    "#유퀴즈온더블럭",
+    "바닥에",
     "웃긴",
     "김유정이",
     "눈물을",
     "보이자",
     "소란과",
     "박진영이",
-    "보인"
+    "보인",
+    "반응",
+    "#조우진",
+    "#박지훈",
+    "#시상식"
   ],
   "channel_distribution": [
     {
       "channel": "아이돌캐치",
-      "count": 1
-    },
-    {
-      "channel": "명화관",
       "count": 1
     },
     {
@@ -87,6 +83,10 @@
       "count": 1
     },
     {
+      "channel": "왕년썰",
+      "count": 1
+    },
+    {
       "channel": "박작가의 숏드라마",
       "count": 1
     },
@@ -95,15 +95,15 @@
       "count": 1
     },
     {
+      "channel": "팅숏",
+      "count": 1
+    },
+    {
       "channel": "B하인드S토리",
       "count": 1
     },
     {
-      "channel": "속보한입",
-      "count": 1
-    },
-    {
-      "channel": "팅숏",
+      "channel": "CUT스튜디오",
       "count": 1
     },
     {
