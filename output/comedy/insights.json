@@ -3,38 +3,38 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 생기는, 이유, TOP5, 아버지, 방송, 레전드",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, 이서진, 아버지, #shorts, TOP5, 최후",
   "top_videos_summary": [
     {
-      "views": 9050391,
-      "title": "절망이라는 밭에 희망이라는 씨앗을 심어라",
-      "upload_year": "2026",
-      "channel": "명화관",
-      "duration": 180
-    },
-    {
-      "views": 6714586,
+      "views": 7451845,
       "title": "시상식 조명 보고 결국 소신발언한 조우진 ㅋㅋ #조우진 #박지훈 #시상식",
       "upload_year": "2026",
       "channel": "짹짹짹통신",
       "duration": 18
     },
     {
-      "views": 6689456,
+      "views": 7213901,
       "title": "지금 내 앞에 있는 사람들과 조금 더 함께하는 행복",
       "upload_year": "2026",
       "channel": "언택트립",
       "duration": 179
     },
     {
-      "views": 6316768,
+      "views": 6798671,
       "title": "형님 행세하던 이만기, 신분증 꺼내 보니 최수종이 한 살 형 #이만기 #최수종 #잘살아보세",
       "upload_year": "2026",
       "channel": "왕년썰",
       "duration": 65
     },
     {
-      "views": 5410139,
+      "views": 6519038,
+      "title": "한국인이 편견이 없는 이유 ㅋㅋ",
+      "upload_year": "2026",
+      "channel": "으읏쟈!",
+      "duration": 29
+    },
+    {
+      "views": 5931051,
       "title": "기세와 반복으로 '바밤바'를 마스터한 박성웅",
       "upload_year": "2026",
       "channel": "팅숏",
@@ -43,37 +43,33 @@
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.06,
+    "top1_share": 0.05,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "생기는",
     "이유",
-    "TOP5",
+    "이서진",
     "아버지",
-    "방송",
-    "레전드",
     "#shorts",
-    "#유머",
-    "인생",
-    "웃긴",
+    "TOP5",
+    "최후",
     "깜짝",
     "많고",
     "아내는",
-    "절망이라는",
-    "밭에",
-    "희망이라는",
-    "씨앗을",
-    "심어라",
+    "#시니어드라마",
     "#조우진",
-    "#박지훈"
+    "#박지훈",
+    "#시상식",
+    "시상식",
+    "조명",
+    "보고",
+    "결국",
+    "소신발언한",
+    "조우진",
+    "지금"
   ],
   "channel_distribution": [
-    {
-      "channel": "명화관",
-      "count": 1
-    },
     {
       "channel": "짹짹짹통신",
       "count": 1
@@ -84,6 +80,10 @@
     },
     {
       "channel": "왕년썰",
+      "count": 1
+    },
+    {
+      "channel": "으읏쟈!",
       "count": 1
     },
     {
@@ -99,15 +99,15 @@
       "count": 1
     },
     {
+      "channel": "픽오빠",
+      "count": 1
+    },
+    {
       "channel": "속보한입",
       "count": 1
     },
     {
       "channel": "신기+템",
-      "count": 1
-    },
-    {
-      "channel": "숏파민",
       "count": 1
     }
   ],
