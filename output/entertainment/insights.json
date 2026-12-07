@@ -3,71 +3,71 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 있는, #시니어드라마, 아버지, 이유, TOP5, 상견례에서",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: #시니어드라마, 이유, 아버지, 있는, #숏드라마, 상견례에서",
   "top_videos_summary": [
     {
-      "views": 9226689,
+      "views": 9237549,
       "title": "김유정이 눈물을 보이자 소란과 박진영이 보인 반응",
       "upload_year": "2026",
       "channel": "아이돌캐치",
       "duration": 21
     },
     {
-      "views": 6712561,
+      "views": 7451754,
       "title": "시상식 조명 보고 결국 소신발언한 조우진 ㅋㅋ #조우진 #박지훈 #시상식",
       "upload_year": "2026",
       "channel": "짹짹짹통신",
       "duration": 18
     },
     {
-      "views": 6685387,
+      "views": 7213578,
       "title": "지금 내 앞에 있는 사람들과 조금 더 함께하는 행복",
       "upload_year": "2026",
       "channel": "언택트립",
       "duration": 179
     },
     {
-      "views": 6316768,
+      "views": 6798671,
       "title": "형님 행세하던 이만기, 신분증 꺼내 보니 최수종이 한 살 형 #이만기 #최수종 #잘살아보세",
       "upload_year": "2026",
       "channel": "왕년썰",
       "duration": 65
     },
     {
-      "views": 5625951,
-      "title": "상견례에서 사돈에게 물을 끼얹었다… \"청소부한테 물 좀 뿌린 게 죄야?\" #시니어드라마 #5060 #숏드라마 #drama",
+      "views": 5931051,
+      "title": "기세와 반복으로 '바밤바'를 마스터한 박성웅",
       "upload_year": "2026",
-      "channel": "박작가의 숏드라마",
-      "duration": 116
+      "channel": "팅숏",
+      "duration": 92
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.06,
+    "top1_share": 0.05,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "있는",
     "#시니어드라마",
-    "아버지",
     "이유",
-    "TOP5",
+    "아버지",
+    "있는",
+    "#숏드라마",
     "상견례에서",
-    "#shorts",
+    "이서진",
+    "마지막",
     "#유퀴즈온더블럭",
+    "TOP5",
+    "최후",
     "바닥에",
-    "웃긴",
+    "#AI드라마",
     "김유정이",
     "눈물을",
     "보이자",
     "소란과",
     "박진영이",
     "보인",
-    "반응",
-    "#조우진",
-    "#박지훈",
-    "#시상식"
+    "반응"
   ],
   "channel_distribution": [
     {
@@ -87,15 +87,15 @@
       "count": 1
     },
     {
+      "channel": "팅숏",
+      "count": 1
+    },
+    {
       "channel": "박작가의 숏드라마",
       "count": 1
     },
     {
       "channel": "미녀미남 아카이브",
-      "count": 1
-    },
-    {
-      "channel": "팅숏",
       "count": 1
     },
     {
@@ -107,7 +107,7 @@
       "count": 1
     },
     {
-      "channel": "슬기로운 사연 ",
+      "channel": "픽오빠",
       "count": 1
     }
   ],
