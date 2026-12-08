@@ -3,38 +3,38 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=45)에서 두드러진 소재/키워드: 아이폰, 삼성, 가장, 컴퓨터, 이유, 기능",
+  "formula": "카테고리 인기 shorts(n=45)에서 두드러진 소재/키워드: 컴퓨터, 아이폰, 삼성, 이유, 기능, 사는",
   "top_videos_summary": [
     {
-      "views": 7587353,
+      "views": 7648836,
       "title": "옛날폰에 충전기 꽂았더니 1초만에 완충 됨..ㄷㄷ",
       "upload_year": "2026",
       "channel": "아아한잔",
       "duration": 17
     },
     {
-      "views": 5443069,
+      "views": 5693630,
       "title": "천재들이 개발한 휴대폰 꿀템 4가지 ㄷㄷ",
       "upload_year": "2026",
       "channel": "그래서리뷰",
       "duration": 40
     },
     {
-      "views": 2033253,
+      "views": 2181548,
+      "title": "EXIDE 100 battery repairing full video #battery #restoration #exidebattery",
+      "upload_year": "2026",
+      "channel": "Ak Batteries Mardan",
+      "duration": 179
+    },
+    {
+      "views": 2045575,
       "title": "아이폰 키보드에 특별한 기술이 있다길래 갤럭시와 비교해본 결과 ㄷㄷ",
       "upload_year": "2026",
       "channel": "지식줄고양",
       "duration": 61
     },
     {
-      "views": 1489885,
-      "title": "삼성 vs 아이폰 가장 큰 차이점",
-      "upload_year": "2026",
-      "channel": "고봉밥",
-      "duration": 21
-    },
-    {
-      "views": 1167031,
+      "views": 1297682,
       "title": "승무원 혼자 사는 집에 설치한 보안템 2가지",
       "upload_year": "2026",
       "channel": "살림남 The Life",
@@ -43,31 +43,31 @@
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.24,
+    "top1_share": 0.21,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
+    "컴퓨터",
     "아이폰",
     "삼성",
-    "가장",
-    "컴퓨터",
     "이유",
     "기능",
     "사는",
+    "방법",
     "듀오",
     "절대",
-    "컴퓨터가",
-    "만에",
-    "모르는",
     "RTX",
     "3070",
     "삼성이",
     "애플이",
-    "애플",
     "옛날폰에",
     "충전기",
-    "꽂았더니"
+    "꽂았더니",
+    "1초만에",
+    "완충",
+    "천재들이",
+    "개발한"
   ],
   "channel_distribution": [
     {
@@ -79,11 +79,11 @@
       "count": 1
     },
     {
-      "channel": "지식줄고양",
+      "channel": "Ak Batteries Mardan",
       "count": 1
     },
     {
-      "channel": "고봉밥",
+      "channel": "지식줄고양",
       "count": 1
     },
     {
@@ -91,7 +91,11 @@
       "count": 1
     },
     {
-      "channel": "자취리뷰",
+      "channel": "피오니하은 - PeonyHaeun",
+      "count": 1
+    },
+    {
+      "channel": "고봉밥",
       "count": 1
     },
     {
@@ -99,15 +103,11 @@
       "count": 1
     },
     {
+      "channel": "자취리뷰",
+      "count": 1
+    },
+    {
       "channel": "제로부터백까지",
-      "count": 1
-    },
-    {
-      "channel": "아하",
-      "count": 1
-    },
-    {
-      "channel": "숏세이프",
       "count": 1
     }
   ],
