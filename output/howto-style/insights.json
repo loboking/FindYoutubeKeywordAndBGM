@@ -3,75 +3,75 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=45)에서 두드러진 소재/키워드: 이유, 반응, 모음집, 랭킹, #shorts, 할아버지",
+  "formula": "카테고리 인기 shorts(n=45)에서 두드러진 소재/키워드: 삼겹살, 먹고싶은, #shorts, 두부찌개, 겨울, 이유",
   "top_videos_summary": [
     {
-      "views": 9845458,
-      "title": "Brilliant DIY Ideas to Transform Your Home and Garden! #diyhomedecor #gardendecor #homeandgarden",
+      "views": 6847627,
+      "title": "전설의 손 떠는 팬을 다시 만난 태연",
       "upload_year": "2026",
-      "channel": "Start Over",
-      "duration": 177
+      "channel": "이거 어떻노",
+      "duration": 17
     },
     {
-      "views": 5143464,
+      "views": 5630327,
       "title": "약골 조카가 네이비씰 삼촌을 만나면?",
       "upload_year": "2026",
       "channel": "감동비디오",
       "duration": 170
     },
     {
-      "views": 4845757,
+      "views": 5272424,
       "title": "초대형 2kg에 62cm 붕어빵을 만나고 왔습니다",
       "upload_year": "2026",
       "channel": "세계린린",
       "duration": 167
     },
     {
-      "views": 4605391,
-      "title": "어미 무스가 휠체어 여성에게 새끼를 맡기고 떠난 이유",
+      "views": 3688773,
+      "title": "YEET가 대체 뭐야",
       "upload_year": "2026",
-      "channel": "놀라운순간",
-      "duration": 145
+      "channel": "도치MUSIC",
+      "duration": 10
     },
     {
-      "views": 4122527,
-      "title": "이사배를 울린 왕과사는여자 저스트메이크업",
+      "views": 3499922,
+      "title": "외국인이 본 하지원 나이",
       "upload_year": "2026",
-      "channel": "슴슴뷰티",
-      "duration": 48
+      "channel": "26학번 지원이요",
+      "duration": 43
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.11,
+    "top1_share": 0.1,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "이유",
-    "반응",
-    "모음집",
-    "랭킹",
+    "삼겹살",
+    "먹고싶은",
     "#shorts",
-    "할아버지",
     "두부찌개",
-    "바로",
-    "#diyhomedecor",
-    "#gardendecor",
-    "#homeandgarden",
-    "Brilliant",
-    "DIY",
-    "Ideas",
-    "to",
-    "Transform",
-    "Your",
-    "Home",
-    "and",
-    "Garden"
+    "겨울",
+    "이유",
+    "결혼",
+    "전설의",
+    "떠는",
+    "팬을",
+    "다시",
+    "만난",
+    "태연",
+    "약골",
+    "조카가",
+    "네이비씰",
+    "삼촌을",
+    "만나면",
+    "초대형",
+    "2kg에"
   ],
   "channel_distribution": [
     {
-      "channel": "Start Over",
+      "channel": "이거 어떻노",
       "count": 1
     },
     {
@@ -80,18 +80,6 @@
     },
     {
       "channel": "세계린린",
-      "count": 1
-    },
-    {
-      "channel": "놀라운순간",
-      "count": 1
-    },
-    {
-      "channel": "슴슴뷰티",
-      "count": 1
-    },
-    {
-      "channel": "봉봉이의 쇼츠노트",
       "count": 1
     },
     {
@@ -103,11 +91,23 @@
       "count": 1
     },
     {
-      "channel": "이거 어떻노",
+      "channel": "누나‘s Pick (누나스픽)",
       "count": 1
     },
     {
-      "channel": "누나‘s Pick (누나스픽)",
+      "channel": "유머더기",
+      "count": 1
+    },
+    {
+      "channel": "전학생",
+      "count": 1
+    },
+    {
+      "channel": "힐링24시",
+      "count": 1
+    },
+    {
+      "channel": "사랑빛",
       "count": 1
     }
   ],
