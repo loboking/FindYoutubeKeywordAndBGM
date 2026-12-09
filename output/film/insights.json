@@ -3,42 +3,42 @@
   "niche": "영화/애니",
   "slug": "film",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #시니어드라마, 이유, 아버지, 있는, #숏드라마, 상견례에서",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #시니어드라마, 있는, 아버지, 터진, #shorts",
   "top_videos_summary": [
     {
-      "views": 7630025,
+      "views": 7852638,
       "title": "지금 내 앞에 있는 사람들과 조금 더 함께하는 행복",
       "upload_year": "2026",
       "channel": "언택트립",
       "duration": 179
     },
     {
-      "views": 7323050,
+      "views": 7631681,
       "title": "형님 행세하던 이만기, 신분증 꺼내 보니 최수종이 한 살 형 #이만기 #최수종 #잘살아보세",
       "upload_year": "2026",
       "channel": "왕년썰",
       "duration": 65
     },
     {
-      "views": 6524523,
+      "views": 7490452,
       "title": "첫 휴가 나온 이등병을 기다리는 사단장 아버지",
       "upload_year": "2026",
       "channel": "CUT스튜디오",
       "duration": 41
     },
     {
-      "views": 6435731,
+      "views": 6829067,
       "title": "기세와 반복으로 '바밤바'를 마스터한 박성웅",
       "upload_year": "2026",
       "channel": "팅숏",
       "duration": 92
     },
     {
-      "views": 6101388,
-      "title": "상견례에서 사돈에게 물을 끼얹었다… \"청소부한테 물 좀 뿌린 게 죄야?\" #시니어드라마 #5060 #숏드라마 #drama",
+      "views": 6017458,
+      "title": "이서진 빵 터진 단역배우 애드립",
       "upload_year": "2026",
-      "channel": "박작가의 숏드라마",
-      "duration": 116
+      "channel": "B하인드S토리",
+      "duration": 19
     }
   ],
   "outlier_adjusted": {
@@ -48,18 +48,16 @@
     "note": ""
   },
   "trend_keywords": [
-    "#시니어드라마",
     "이유",
-    "아버지",
+    "#시니어드라마",
     "있는",
-    "#숏드라마",
-    "상견례에서",
+    "아버지",
     "터진",
     "#shorts",
     "#스케치코미디",
-    "최후",
     "못한",
-    "#쇼츠",
+    "최후",
+    "#드라마",
     "#AI드라마",
     "아내는",
     "지금",
@@ -67,7 +65,9 @@
     "사람들과",
     "조금",
     "함께하는",
-    "행복"
+    "행복",
+    "#이만기",
+    "#최수종"
   ],
   "channel_distribution": [
     {
@@ -87,10 +87,6 @@
       "count": 1
     },
     {
-      "channel": "박작가의 숏드라마",
-      "count": 1
-    },
-    {
       "channel": "B하인드S토리",
       "count": 1
     },
@@ -99,15 +95,19 @@
       "count": 1
     },
     {
-      "channel": "슬기로운 사연 ",
-      "count": 1
-    },
-    {
-      "channel": "숏파민",
-      "count": 1
-    },
-    {
       "channel": "미디어 파도",
+      "count": 1
+    },
+    {
+      "channel": "씨네플레이 CINEPLAY",
+      "count": 1
+    },
+    {
+      "channel": "명작 극장",
+      "count": 1
+    },
+    {
+      "channel": "굿모닝클립",
       "count": 1
     }
   ],
