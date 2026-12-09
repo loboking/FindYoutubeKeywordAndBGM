@@ -3,81 +3,73 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, TOP5, 있는, 아버지, 이서진, 터진",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 장원영, 지창욱, 이유, 너무, TOP5, 아버지",
   "top_videos_summary": [
     {
-      "views": 9243114,
-      "title": "김유정이 눈물을 보이자 소란과 박진영이 보인 반응",
-      "upload_year": "2026",
-      "channel": "아이돌캐치",
-      "duration": 21
-    },
-    {
-      "views": 7630025,
-      "title": "지금 내 앞에 있는 사람들과 조금 더 함께하는 행복",
-      "upload_year": "2026",
-      "channel": "언택트립",
-      "duration": 179
-    },
-    {
-      "views": 7320770,
+      "views": 7631387,
       "title": "형님 행세하던 이만기, 신분증 꺼내 보니 최수종이 한 살 형 #이만기 #최수종 #잘살아보세",
       "upload_year": "2026",
       "channel": "왕년썰",
       "duration": 65
     },
     {
-      "views": 6520771,
+      "views": 7489498,
       "title": "첫 휴가 나온 이등병을 기다리는 사단장 아버지",
       "upload_year": "2026",
       "channel": "CUT스튜디오",
       "duration": 41
     },
     {
-      "views": 6433644,
+      "views": 6828173,
       "title": "기세와 반복으로 '바밤바'를 마스터한 박성웅",
       "upload_year": "2026",
       "channel": "팅숏",
       "duration": 92
+    },
+    {
+      "views": 6515478,
+      "title": "존박 동공 지진 오게 만든 딘딘의 실전 뒷골목 생존 힙합 강의 ㅋㅋㅋ",
+      "upload_year": "2026",
+      "channel": "세상의 모든것",
+      "duration": 11
+    },
+    {
+      "views": 6013033,
+      "title": "오직 한팬과 팬미팅 가진 리센느 4인방",
+      "upload_year": "2026",
+      "channel": "케이팝있쥬?",
+      "duration": 17
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.05,
+    "top1_share": 0.04,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
+    "장원영",
+    "지창욱",
     "이유",
+    "너무",
     "TOP5",
-    "있는",
     "아버지",
-    "이서진",
-    "터진",
+    "리센느",
+    "아내",
     "#shorts",
     "레전드",
-    "장원영",
-    "#쇼츠",
-    "지창욱",
-    "제일",
-    "#스케치코미디",
-    "최후",
-    "못한",
-    "#시니어드라마",
     "무대에",
-    "너무",
-    "리센느",
-    "김유정이"
+    "#스케치코미디",
+    "못한",
+    "최후",
+    "#kpop",
+    "#이만기",
+    "#최수종",
+    "#잘살아보세",
+    "형님",
+    "행세하던"
   ],
   "channel_distribution": [
-    {
-      "channel": "아이돌캐치",
-      "count": 1
-    },
-    {
-      "channel": "언택트립",
-      "count": 1
-    },
     {
       "channel": "왕년썰",
       "count": 1
@@ -91,23 +83,31 @@
       "count": 1
     },
     {
-      "channel": "B하인드S토리",
+      "channel": "세상의 모든것",
       "count": 1
     },
     {
-      "channel": "픽오빠",
+      "channel": "케이팝있쥬?",
       "count": 1
     },
     {
-      "channel": "슬기로운 사연 ",
+      "channel": "미디어 파도",
       "count": 1
     },
     {
-      "channel": "신기+템",
+      "channel": "후딱한톨",
       "count": 1
     },
     {
       "channel": "나 잘한다해짜나",
+      "count": 1
+    },
+    {
+      "channel": "씨네플레이 CINEPLAY",
+      "count": 1
+    },
+    {
+      "channel": "SOEUN 배우연구소 🎬",
       "count": 1
     }
   ],
