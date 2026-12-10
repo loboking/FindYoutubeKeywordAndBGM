@@ -3,38 +3,38 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=45)에서 두드러진 소재/키워드: 삼겹살, 먹고싶은, #shorts, 두부찌개, 겨울, 이유",
+  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 최후, 삼겹살, 남자의, 이거, #shorts, 끝까지",
   "top_videos_summary": [
     {
-      "views": 6847627,
+      "views": 8424818,
       "title": "전설의 손 떠는 팬을 다시 만난 태연",
       "upload_year": "2026",
       "channel": "이거 어떻노",
       "duration": 17
     },
     {
-      "views": 5630327,
+      "views": 5990807,
       "title": "약골 조카가 네이비씰 삼촌을 만나면?",
       "upload_year": "2026",
       "channel": "감동비디오",
       "duration": 170
     },
     {
-      "views": 5272424,
+      "views": 5808133,
       "title": "초대형 2kg에 62cm 붕어빵을 만나고 왔습니다",
       "upload_year": "2026",
       "channel": "세계린린",
       "duration": 167
     },
     {
-      "views": 3688773,
+      "views": 4014633,
       "title": "YEET가 대체 뭐야",
       "upload_year": "2026",
       "channel": "도치MUSIC",
       "duration": 10
     },
     {
-      "views": 3499922,
+      "views": 3755730,
       "title": "외국인이 본 하지원 나이",
       "upload_year": "2026",
       "channel": "26학번 지원이요",
@@ -43,18 +43,19 @@
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.1,
+    "top1_share": 0.11,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
+    "최후",
     "삼겹살",
-    "먹고싶은",
+    "남자의",
+    "이거",
     "#shorts",
-    "두부찌개",
-    "겨울",
-    "이유",
+    "끝까지",
     "결혼",
+    "비법",
     "전설의",
     "떠는",
     "팬을",
@@ -66,8 +67,7 @@
     "네이비씰",
     "삼촌을",
     "만나면",
-    "초대형",
-    "2kg에"
+    "초대형"
   ],
   "channel_distribution": [
     {
@@ -91,11 +91,7 @@
       "count": 1
     },
     {
-      "channel": "누나‘s Pick (누나스픽)",
-      "count": 1
-    },
-    {
-      "channel": "유머더기",
+      "channel": "힐링24시",
       "count": 1
     },
     {
@@ -103,11 +99,15 @@
       "count": 1
     },
     {
-      "channel": "힐링24시",
+      "channel": "유머더기",
       "count": 1
     },
     {
       "channel": "사랑빛",
+      "count": 1
+    },
+    {
+      "channel": "잘난지",
       "count": 1
     }
   ],
