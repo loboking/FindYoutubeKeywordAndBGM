@@ -3,38 +3,38 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=45)에서 두드러진 소재/키워드: 아이폰, 삼성, 이유, 컴퓨터, 휴대폰, 사는",
+  "formula": "카테고리 인기 shorts(n=45)에서 두드러진 소재/키워드: 이유, 삼성, 아이폰, RTX, 휴대폰, 배터리",
   "top_videos_summary": [
     {
-      "views": 7709649,
-      "title": "옛날폰에 충전기 꽂았더니 1초만에 완충 됨..ㄷㄷ",
-      "upload_year": "2026",
-      "channel": "아아한잔",
-      "duration": 17
-    },
-    {
-      "views": 5807867,
-      "title": "천재들이 개발한 휴대폰 꿀템 4가지 ㄷㄷ",
-      "upload_year": "2026",
-      "channel": "그래서리뷰",
-      "duration": 40
-    },
-    {
-      "views": 5234163,
+      "views": 9100600,
       "title": "EXIDE 100 battery repairing full video #battery #restoration #exdebattery",
       "upload_year": "2026",
       "channel": "Ak Batteries Mardan",
       "duration": 179
     },
     {
-      "views": 2054751,
-      "title": "아이폰 키보드에 특별한 기술이 있다길래 갤럭시와 비교해본 결과 ㄷㄷ",
+      "views": 6033120,
+      "title": "천재들이 개발한 휴대폰 꿀템 4가지 ㄷㄷ",
+      "upload_year": "2026",
+      "channel": "그래서리뷰",
+      "duration": 40
+    },
+    {
+      "views": 2041693,
+      "title": "건전지로 스마트폰을 충전하면 몇 퍼센트나 될까",
       "upload_year": "2026",
       "channel": "지식줄고양",
       "duration": 61
     },
     {
-      "views": 1580071,
+      "views": 1760992,
+      "title": "A2O LITE 실물 영접 #a2olite #에이투오라이트 #에투라 #무신사스탠다드 #무신사 #musinsa #서울숲 #store  #랜드마크 #landmark #성수동핫플",
+      "upload_year": "2026",
+      "channel": "피오니하은 - PeonyHaeun",
+      "duration": 41
+    },
+    {
+      "views": 1680272,
       "title": "핸드폰별 배터리 닳는 체감속도ㄷㄷ",
       "upload_year": "2026",
       "channel": "고봉밥",
@@ -43,35 +43,35 @@
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.19,
+    "top1_share": 0.23,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "아이폰",
-    "삼성",
     "이유",
-    "컴퓨터",
+    "삼성",
+    "아이폰",
+    "RTX",
     "휴대폰",
-    "사는",
-    "방법",
+    "배터리",
     "듀오",
     "절대",
-    "RTX",
+    "가장",
+    "방법",
+    "컴퓨터",
     "3070",
     "삼성이",
-    "전설의",
-    "옛날폰에",
-    "충전기",
-    "꽂았더니",
-    "1초만에",
-    "완충",
-    "천재들이",
-    "개발한"
+    "#battery",
+    "#restoration",
+    "#exdebattery",
+    "EXIDE",
+    "100",
+    "battery",
+    "repairing"
   ],
   "channel_distribution": [
     {
-      "channel": "아아한잔",
+      "channel": "Ak Batteries Mardan",
       "count": 1
     },
     {
@@ -79,15 +79,7 @@
       "count": 1
     },
     {
-      "channel": "Ak Batteries Mardan",
-      "count": 1
-    },
-    {
       "channel": "지식줄고양",
-      "count": 1
-    },
-    {
-      "channel": "고봉밥",
       "count": 1
     },
     {
@@ -95,11 +87,11 @@
       "count": 1
     },
     {
-      "channel": "살림남 The Life",
+      "channel": "고봉밥",
       "count": 1
     },
     {
-      "channel": "짧주",
+      "channel": "nux GADGETS",
       "count": 1
     },
     {
@@ -107,7 +99,15 @@
       "count": 1
     },
     {
+      "channel": "짧주",
+      "count": 1
+    },
+    {
       "channel": "자취리뷰",
+      "count": 1
+    },
+    {
+      "channel": "아하",
       "count": 1
     }
   ],
