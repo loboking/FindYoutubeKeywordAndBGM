@@ -3,75 +3,75 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 장원영, 지창욱, 이유, 너무, TOP5, 아버지",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 아내, 너무, 이유, 나온, 가진, 만든",
   "top_videos_summary": [
     {
-      "views": 7631387,
-      "title": "형님 행세하던 이만기, 신분증 꺼내 보니 최수종이 한 살 형 #이만기 #최수종 #잘살아보세",
+      "views": 11036369,
+      "title": "일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하",
       "upload_year": "2026",
-      "channel": "왕년썰",
-      "duration": 65
+      "channel": "PpP",
+      "duration": 18
     },
     {
-      "views": 7489498,
+      "views": 7957013,
       "title": "첫 휴가 나온 이등병을 기다리는 사단장 아버지",
       "upload_year": "2026",
       "channel": "CUT스튜디오",
       "duration": 41
     },
     {
-      "views": 6828173,
-      "title": "기세와 반복으로 '바밤바'를 마스터한 박성웅",
+      "views": 7923409,
+      "title": "오직 한팬과 팬미팅 가진 리센느 4인방",
       "upload_year": "2026",
-      "channel": "팅숏",
-      "duration": 92
+      "channel": "케이팝있쥬?",
+      "duration": 17
     },
     {
-      "views": 6515478,
+      "views": 7777815,
       "title": "존박 동공 지진 오게 만든 딘딘의 실전 뒷골목 생존 힙합 강의 ㅋㅋㅋ",
       "upload_year": "2026",
       "channel": "세상의 모든것",
       "duration": 11
     },
     {
-      "views": 6013033,
-      "title": "오직 한팬과 팬미팅 가진 리센느 4인방",
+      "views": 7695852,
+      "title": "형님 행세하던 이만기, 신분증 꺼내 보니 최수종이 한 살 형 #이만기 #최수종 #잘살아보세",
       "upload_year": "2026",
-      "channel": "케이팝있쥬?",
-      "duration": 17
+      "channel": "왕년썰",
+      "duration": 65
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.04,
+    "top1_share": 0.06,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
+    "아내",
+    "너무",
+    "이유",
+    "나온",
+    "가진",
+    "만든",
+    "행동",
     "장원영",
     "지창욱",
-    "이유",
-    "너무",
-    "TOP5",
-    "아버지",
-    "리센느",
-    "아내",
-    "#shorts",
-    "레전드",
-    "무대에",
+    "웃겨서",
     "#스케치코미디",
     "못한",
     "최후",
-    "#kpop",
-    "#이만기",
-    "#최수종",
-    "#잘살아보세",
-    "형님",
-    "행세하던"
+    "최산",
+    "#드라마",
+    "남편",
+    "웃긴",
+    "서현철",
+    "TOP5",
+    "해도"
   ],
   "channel_distribution": [
     {
-      "channel": "왕년썰",
+      "channel": "PpP",
       "count": 1
     },
     {
@@ -79,7 +79,7 @@
       "count": 1
     },
     {
-      "channel": "팅숏",
+      "channel": "케이팝있쥬?",
       "count": 1
     },
     {
@@ -87,11 +87,11 @@
       "count": 1
     },
     {
-      "channel": "케이팝있쥬?",
+      "channel": "왕년썰",
       "count": 1
     },
     {
-      "channel": "미디어 파도",
+      "channel": "미남 천명 모으기",
       "count": 1
     },
     {
@@ -99,15 +99,15 @@
       "count": 1
     },
     {
-      "channel": "나 잘한다해짜나",
-      "count": 1
-    },
-    {
-      "channel": "씨네플레이 CINEPLAY",
+      "channel": "굿모닝클립",
       "count": 1
     },
     {
       "channel": "SOEUN 배우연구소 🎬",
+      "count": 1
+    },
+    {
+      "channel": "씨네플레이 CINEPLAY",
       "count": 1
     }
   ],
