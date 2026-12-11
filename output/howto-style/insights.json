@@ -3,79 +3,83 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 최후, 삼겹살, 남자의, 이거, #shorts, 끝까지",
+  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 최후, #shorts, 남자의, 삼겹살, 끝까지, 생기는",
   "top_videos_summary": [
     {
-      "views": 8424818,
+      "views": 27951332,
+      "title": "POV: You're a Toddler Dad 😂 #toddlerdad #shorts",
+      "upload_year": "2026",
+      "channel": "Easehug",
+      "duration": 11
+    },
+    {
+      "views": 8865935,
       "title": "전설의 손 떠는 팬을 다시 만난 태연",
       "upload_year": "2026",
       "channel": "이거 어떻노",
       "duration": 17
     },
     {
-      "views": 5990807,
-      "title": "약골 조카가 네이비씰 삼촌을 만나면?",
+      "views": 7390251,
+      "title": "Grandpa's Parenting Hacks#parentinghacks #dadlife #oldschoolwisdom #safeparenting",
       "upload_year": "2026",
-      "channel": "감동비디오",
-      "duration": 170
+      "channel": "Marybella Eckel",
+      "duration": 75
     },
     {
-      "views": 5808133,
+      "views": 6551229,
       "title": "초대형 2kg에 62cm 붕어빵을 만나고 왔습니다",
       "upload_year": "2026",
       "channel": "세계린린",
       "duration": 167
     },
     {
-      "views": 4014633,
+      "views": 4328253,
       "title": "YEET가 대체 뭐야",
       "upload_year": "2026",
       "channel": "도치MUSIC",
       "duration": 10
-    },
-    {
-      "views": 3755730,
-      "title": "외국인이 본 하지원 나이",
-      "upload_year": "2026",
-      "channel": "26학번 지원이요",
-      "duration": 43
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.11,
+    "top1_share": 0.25,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "최후",
-    "삼겹살",
-    "남자의",
-    "이거",
     "#shorts",
+    "남자의",
+    "삼겹살",
     "끝까지",
-    "결혼",
-    "비법",
+    "생기는",
+    "#toddlerdad",
+    "POV",
+    "You're",
+    "Toddler",
+    "Dad",
     "전설의",
     "떠는",
     "팬을",
     "다시",
     "만난",
     "태연",
-    "약골",
-    "조카가",
-    "네이비씰",
-    "삼촌을",
-    "만나면",
-    "초대형"
+    "#parentinghacks",
+    "#dadlife",
+    "#oldschoolwisdom"
   ],
   "channel_distribution": [
+    {
+      "channel": "Easehug",
+      "count": 1
+    },
     {
       "channel": "이거 어떻노",
       "count": 1
     },
     {
-      "channel": "감동비디오",
+      "channel": "Marybella Eckel",
       "count": 1
     },
     {
@@ -99,15 +103,11 @@
       "count": 1
     },
     {
-      "channel": "유머더기",
-      "count": 1
-    },
-    {
       "channel": "사랑빛",
       "count": 1
     },
     {
-      "channel": "잘난지",
+      "channel": "Burn It Up [번잇업]",
       "count": 1
     }
   ],
