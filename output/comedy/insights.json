@@ -3,75 +3,75 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 아내, #shorts, 이유, 나온, 강의, #이만기",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #shorts, 아내, 이만기, 너무, 레전드",
   "top_videos_summary": [
     {
-      "views": 7957013,
-      "title": "첫 휴가 나온 이등병을 기다리는 사단장 아버지",
+      "views": 10860977,
+      "title": "김장훈이 호텔에서 숙박비 1억 쓰는 이유",
       "upload_year": "2026",
-      "channel": "CUT스튜디오",
-      "duration": 41
+      "channel": "픽더스토리",
+      "duration": 51
     },
     {
-      "views": 7781558,
+      "views": 8218593,
       "title": "존박 동공 지진 오게 만든 딘딘의 실전 뒷골목 생존 힙합 강의 ㅋㅋㅋ",
       "upload_year": "2026",
       "channel": "세상의 모든것",
       "duration": 11
     },
     {
-      "views": 7695852,
+      "views": 8146360,
+      "title": "첫 휴가 나온 이등병을 기다리는 사단장 아버지",
+      "upload_year": "2026",
+      "channel": "CUT스튜디오",
+      "duration": 41
+    },
+    {
+      "views": 7816541,
       "title": "형님 행세하던 이만기, 신분증 꺼내 보니 최수종이 한 살 형 #이만기 #최수종 #잘살아보세",
       "upload_year": "2026",
       "channel": "왕년썰",
       "duration": 65
     },
     {
-      "views": 7107066,
+      "views": 7455264,
       "title": "기세와 반복으로 '바밤바'를 마스터한 박성웅",
       "upload_year": "2026",
       "channel": "팅숏",
       "duration": 92
-    },
-    {
-      "views": 6228605,
-      "title": "런닝맨 나오더니 텐션 폭발한 원희",
-      "upload_year": "2026",
-      "channel": "아이돌캐치",
-      "duration": 26
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.05,
+    "top1_share": 0.06,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "아내",
-    "#shorts",
     "이유",
-    "나온",
-    "강의",
-    "#이만기",
+    "#shorts",
+    "아내",
     "이만기",
-    "지창욱",
+    "너무",
+    "레전드",
+    "강의",
+    "나온",
+    "#이만기",
     "#스케치코미디",
-    "#웃긴영상",
-    "부부",
     "많고",
     "참교육",
-    "너무",
+    "해도",
     "웃긴",
     "서현철",
     "TOP5",
-    "레전드",
-    "해도",
-    "최후"
+    "빌런",
+    "최후",
+    "랭킹",
+    "김장훈이"
   ],
   "channel_distribution": [
     {
-      "channel": "CUT스튜디오",
+      "channel": "픽더스토리",
       "count": 1
     },
     {
@@ -79,6 +79,10 @@
       "count": 1
     },
     {
+      "channel": "CUT스튜디오",
+      "count": 1
+    },
+    {
       "channel": "왕년썰",
       "count": 1
     },
@@ -88,14 +92,6 @@
     },
     {
       "channel": "아이돌캐치",
-      "count": 1
-    },
-    {
-      "channel": "픽오빠",
-      "count": 1
-    },
-    {
-      "channel": "신기+템",
       "count": 1
     },
     {
@@ -103,11 +99,15 @@
       "count": 1
     },
     {
+      "channel": "미디어 파도",
+      "count": 1
+    },
+    {
       "channel": "기억의순간",
       "count": 1
     },
     {
-      "channel": "결말뭐지",
+      "channel": "명작 극장",
       "count": 1
     }
   ],
