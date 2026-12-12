@@ -3,71 +3,71 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, 행동, 가진, 만든, 아내, 장원영",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #shorts, 최산, 남편, 행동, 웃겨서",
   "top_videos_summary": [
     {
-      "views": 11507424,
+      "views": 12199860,
       "title": "일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하",
       "upload_year": "2026",
       "channel": "PpP",
       "duration": 18
     },
     {
-      "views": 8885321,
-      "title": "오직 한팬과 팬미팅 가진 리센느 4인방",
-      "upload_year": "2026",
-      "channel": "케이팝있쥬?",
-      "duration": 17
-    },
-    {
-      "views": 8882370,
+      "views": 10192645,
       "title": "여자 아이돌들이 일어나자 최산이 보인 행동",
       "upload_year": "2026",
       "channel": "미남 천명 모으기",
       "duration": 14
     },
     {
-      "views": 8217090,
-      "title": "존박 동공 지진 오게 만든 딘딘의 실전 뒷골목 생존 힙합 강의 ㅋㅋㅋ",
+      "views": 6254777,
+      "title": "그리운 그 감성들, 순진했던 제동의 시절 #김제동",
       "upload_year": "2026",
-      "channel": "세상의 모든것",
-      "duration": 11
+      "channel": "미디어 파도",
+      "duration": 51
     },
     {
-      "views": 7816541,
-      "title": "형님 행세하던 이만기, 신분증 꺼내 보니 최수종이 한 살 형 #이만기 #최수종 #잘살아보세",
+      "views": 5827770,
+      "title": "아빠통 남편통 아들통 옴 #동상이몽2 #YouareMyDestiny #sbsenter",
       "upload_year": "2026",
-      "channel": "왕년썰",
-      "duration": 65
+      "channel": "SBS Entertainment",
+      "duration": 46
+    },
+    {
+      "views": 5190639,
+      "title": "지창욱 삑사리에 제일 크게웃은 김유정 #쇼츠 #shorts",
+      "upload_year": "2026",
+      "channel": "결말뭐지",
+      "duration": 22
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.06,
+    "top1_share": 0.07,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
-    "행동",
-    "가진",
-    "만든",
-    "아내",
-    "장원영",
     "#shorts",
-    "웃겨서",
     "최산",
-    "#드라마",
     "남편",
+    "행동",
+    "웃겨서",
+    "장원영",
+    "앞에서",
+    "진짜",
     "해도",
-    "엄마",
+    "너무",
+    "아내",
+    "TOP5",
+    "생기는",
+    "레전드",
     "#아일릿",
     "#윤아",
     "#이로하",
     "일본",
-    "예능에서",
-    "4글자로",
-    "웃겨버리는"
+    "예능에서"
   ],
   "channel_distribution": [
     {
@@ -75,27 +75,7 @@
       "count": 1
     },
     {
-      "channel": "케이팝있쥬?",
-      "count": 1
-    },
-    {
       "channel": "미남 천명 모으기",
-      "count": 1
-    },
-    {
-      "channel": "세상의 모든것",
-      "count": 1
-    },
-    {
-      "channel": "왕년썰",
-      "count": 1
-    },
-    {
-      "channel": "후딱한톨",
-      "count": 1
-    },
-    {
-      "channel": "SBS Entertainment",
       "count": 1
     },
     {
@@ -103,11 +83,31 @@
       "count": 1
     },
     {
-      "channel": "굿모닝클립",
+      "channel": "SBS Entertainment",
+      "count": 1
+    },
+    {
+      "channel": "결말뭐지",
+      "count": 1
+    },
+    {
+      "channel": "해치웠나",
+      "count": 1
+    },
+    {
+      "channel": "누나‘s Pick (누나스픽)",
       "count": 1
     },
     {
       "channel": "SOEUN 배우연구소 🎬",
+      "count": 1
+    },
+    {
+      "channel": "말랑만두 MRMD",
+      "count": 1
+    },
+    {
+      "channel": "취향과부하",
       "count": 1
     }
   ],
