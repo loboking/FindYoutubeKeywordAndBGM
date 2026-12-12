@@ -3,75 +3,79 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 최후, #shorts, 남자의, 삼겹살, 끝까지, 생기는",
+  "formula": "카테고리 인기 shorts(n=47)에서 두드러진 소재/키워드: #shorts, 아이들, 남자의, 최후, 삼겹살, 빌런",
   "top_videos_summary": [
     {
-      "views": 27951332,
+      "views": 40051469,
       "title": "POV: You're a Toddler Dad 😂 #toddlerdad #shorts",
       "upload_year": "2026",
       "channel": "Easehug",
       "duration": 11
     },
     {
-      "views": 8865935,
+      "views": 26750369,
+      "title": "I Cut Off Her Stuck Bracelet and Turned It Into a Silver Chain!",
+      "upload_year": "2026",
+      "channel": "Crafter Duck GARAGE",
+      "duration": 180
+    },
+    {
+      "views": 9557810,
       "title": "전설의 손 떠는 팬을 다시 만난 태연",
       "upload_year": "2026",
       "channel": "이거 어떻노",
       "duration": 17
     },
     {
-      "views": 7390251,
+      "views": 8251657,
       "title": "Grandpa's Parenting Hacks#parentinghacks #dadlife #oldschoolwisdom #safeparenting",
       "upload_year": "2026",
       "channel": "Marybella Eckel",
       "duration": 75
     },
     {
-      "views": 6551229,
+      "views": 7272017,
       "title": "초대형 2kg에 62cm 붕어빵을 만나고 왔습니다",
       "upload_year": "2026",
       "channel": "세계린린",
       "duration": 167
-    },
-    {
-      "views": 4328253,
-      "title": "YEET가 대체 뭐야",
-      "upload_year": "2026",
-      "channel": "도치MUSIC",
-      "duration": 10
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.25,
+    "top1_share": 0.26,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "최후",
     "#shorts",
+    "아이들",
     "남자의",
+    "최후",
     "삼겹살",
-    "끝까지",
-    "생기는",
+    "빌런",
+    "동안",
+    "엄마가",
     "#toddlerdad",
     "POV",
     "You're",
     "Toddler",
     "Dad",
-    "전설의",
-    "떠는",
-    "팬을",
-    "다시",
-    "만난",
-    "태연",
-    "#parentinghacks",
-    "#dadlife",
-    "#oldschoolwisdom"
+    "Cut",
+    "Off",
+    "Her",
+    "Stuck",
+    "Bracelet",
+    "and",
+    "Turned"
   ],
   "channel_distribution": [
     {
       "channel": "Easehug",
+      "count": 1
+    },
+    {
+      "channel": "Crafter Duck GARAGE",
       "count": 1
     },
     {
@@ -95,19 +99,15 @@
       "count": 1
     },
     {
-      "channel": "힐링24시",
-      "count": 1
-    },
-    {
       "channel": "전학생",
       "count": 1
     },
     {
-      "channel": "사랑빛",
+      "channel": "Burn It Up [번잇업]",
       "count": 1
     },
     {
-      "channel": "Burn It Up [번잇업]",
+      "channel": "잘난지",
       "count": 1
     }
   ],
