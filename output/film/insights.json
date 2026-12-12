@@ -3,38 +3,38 @@
   "niche": "영화/애니",
   "slug": "film",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #shorts, 레전드, #드라마, 나온, 이만기",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #shorts, 남편, 나온, 이만기, 아내",
   "top_videos_summary": [
     {
-      "views": 8146360,
+      "views": 8306902,
       "title": "첫 휴가 나온 이등병을 기다리는 사단장 아버지",
       "upload_year": "2026",
       "channel": "CUT스튜디오",
       "duration": 41
     },
     {
-      "views": 7816541,
+      "views": 7952043,
       "title": "형님 행세하던 이만기, 신분증 꺼내 보니 최수종이 한 살 형 #이만기 #최수종 #잘살아보세",
       "upload_year": "2026",
       "channel": "왕년썰",
       "duration": 65
     },
     {
-      "views": 5575623,
+      "views": 6452375,
       "title": "다섯 낳겠다는 아내 그 말뜻을 몰랐던 정성호ㅋㅋ",
       "upload_year": "2026",
       "channel": "후딱한톨",
       "duration": 46
     },
     {
-      "views": 5430515,
+      "views": 6254777,
       "title": "그리운 그 감성들, 순진했던 제동의 시절 #김제동",
       "upload_year": "2026",
       "channel": "미디어 파도",
       "duration": 51
     },
     {
-      "views": 5261459,
+      "views": 5995820,
       "title": "놀리는 재미가 있는 중위 #특전사",
       "upload_year": "2026",
       "channel": "굿모닝클립",
@@ -43,31 +43,31 @@
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.06,
+    "top1_share": 0.05,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
     "#shorts",
-    "레전드",
-    "#드라마",
+    "남편",
     "나온",
     "이만기",
     "아내",
+    "내한",
     "#스케치코미디",
-    "최후",
-    "참교육",
-    "남편",
-    "너무",
-    "#신의구슬",
-    "진짜",
+    "TOP5",
+    "#드라마",
+    "레전드",
+    "며느리가",
     "휴가",
     "이등병을",
     "기다리는",
     "사단장",
     "아버지",
-    "#이만기"
+    "#이만기",
+    "#최수종",
+    "#잘살아보세"
   ],
   "channel_distribution": [
     {
@@ -95,11 +95,11 @@
       "count": 1
     },
     {
-      "channel": "씨네플레이 CINEPLAY",
+      "channel": "누나‘s Pick (누나스픽)",
       "count": 1
     },
     {
-      "channel": "누나‘s Pick (누나스픽)",
+      "channel": "씨네플레이 CINEPLAY",
       "count": 1
     },
     {
@@ -107,7 +107,7 @@
       "count": 1
     },
     {
-      "channel": "씬플레이스",
+      "channel": "슬기로운 사연 ",
       "count": 1
     }
   ],
