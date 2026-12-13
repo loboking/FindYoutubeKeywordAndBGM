@@ -3,47 +3,47 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=47)에서 두드러진 소재/키워드: #shorts, 아이들, 남자의, 최후, 삼겹살, 빌런",
+  "formula": "카테고리 인기 shorts(n=47)에서 두드러진 소재/키워드: #shorts, 아이들, 남자의, 최후, 빌런, #육아",
   "top_videos_summary": [
     {
-      "views": 40051469,
-      "title": "POV: You're a Toddler Dad 😂 #toddlerdad #shorts",
-      "upload_year": "2026",
-      "channel": "Easehug",
-      "duration": 11
-    },
-    {
-      "views": 26750369,
+      "views": 61846407,
       "title": "I Cut Off Her Stuck Bracelet and Turned It Into a Silver Chain!",
       "upload_year": "2026",
       "channel": "Crafter Duck GARAGE",
       "duration": 180
     },
     {
-      "views": 9557810,
+      "views": 42442928,
+      "title": "POV: You're a Toddler Dad 😂 #toddlerdad #shorts",
+      "upload_year": "2026",
+      "channel": "Easehug",
+      "duration": 11
+    },
+    {
+      "views": 10092597,
       "title": "전설의 손 떠는 팬을 다시 만난 태연",
       "upload_year": "2026",
       "channel": "이거 어떻노",
       "duration": 17
     },
     {
-      "views": 8251657,
-      "title": "Grandpa's Parenting Hacks#parentinghacks #dadlife #oldschoolwisdom #safeparenting",
+      "views": 4055199,
+      "title": "외국인이 본 하지원 나이",
       "upload_year": "2026",
-      "channel": "Marybella Eckel",
-      "duration": 75
+      "channel": "26학번 지원이요",
+      "duration": 43
     },
     {
-      "views": 7272017,
-      "title": "초대형 2kg에 62cm 붕어빵을 만나고 왔습니다",
+      "views": 3697239,
+      "title": "고향으로 못돌아가는 말ㄷㄷ",
       "upload_year": "2026",
-      "channel": "세계린린",
-      "duration": 167
+      "channel": "잘난지",
+      "duration": 26
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.26,
+    "top1_share": 0.34,
     "avg_views_excluding_top1": null,
     "note": ""
   },
@@ -52,30 +52,30 @@
     "아이들",
     "남자의",
     "최후",
-    "삼겹살",
     "빌런",
-    "동안",
-    "엄마가",
-    "#toddlerdad",
-    "POV",
-    "You're",
-    "Toddler",
-    "Dad",
+    "#육아",
+    "결혼식",
     "Cut",
     "Off",
     "Her",
     "Stuck",
     "Bracelet",
     "and",
-    "Turned"
+    "Turned",
+    "It",
+    "Into",
+    "Silver",
+    "Chain",
+    "#toddlerdad",
+    "POV"
   ],
   "channel_distribution": [
     {
-      "channel": "Easehug",
+      "channel": "Crafter Duck GARAGE",
       "count": 1
     },
     {
-      "channel": "Crafter Duck GARAGE",
+      "channel": "Easehug",
       "count": 1
     },
     {
@@ -83,23 +83,11 @@
       "count": 1
     },
     {
-      "channel": "Marybella Eckel",
-      "count": 1
-    },
-    {
-      "channel": "세계린린",
-      "count": 1
-    },
-    {
-      "channel": "도치MUSIC",
-      "count": 1
-    },
-    {
       "channel": "26학번 지원이요",
       "count": 1
     },
     {
-      "channel": "전학생",
+      "channel": "잘난지",
       "count": 1
     },
     {
@@ -107,7 +95,19 @@
       "count": 1
     },
     {
-      "channel": "잘난지",
+      "channel": "전학생",
+      "count": 1
+    },
+    {
+      "channel": "숏츠툰",
+      "count": 1
+    },
+    {
+      "channel": "하위 포식자",
+      "count": 1
+    },
+    {
+      "channel": "또진구",
       "count": 1
     }
   ],
