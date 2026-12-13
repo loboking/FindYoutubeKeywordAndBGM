@@ -3,42 +3,42 @@
   "niche": "영화/애니",
   "slug": "film",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #shorts, 남편, 나온, 이만기, 아내",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #shorts, 이유, #천천히강렬하게, 레전드, 이만기, 다섯",
   "top_videos_summary": [
     {
-      "views": 8306902,
-      "title": "첫 휴가 나온 이등병을 기다리는 사단장 아버지",
-      "upload_year": "2026",
-      "channel": "CUT스튜디오",
-      "duration": 41
-    },
-    {
-      "views": 7952043,
+      "views": 8024694,
       "title": "형님 행세하던 이만기, 신분증 꺼내 보니 최수종이 한 살 형 #이만기 #최수종 #잘살아보세",
       "upload_year": "2026",
       "channel": "왕년썰",
       "duration": 65
     },
     {
-      "views": 6452375,
+      "views": 7086768,
       "title": "다섯 낳겠다는 아내 그 말뜻을 몰랐던 정성호ㅋㅋ",
       "upload_year": "2026",
       "channel": "후딱한톨",
       "duration": 46
     },
     {
-      "views": 6254777,
+      "views": 6957727,
       "title": "그리운 그 감성들, 순진했던 제동의 시절 #김제동",
       "upload_year": "2026",
       "channel": "미디어 파도",
       "duration": 51
     },
     {
-      "views": 5995820,
+      "views": 6465322,
       "title": "놀리는 재미가 있는 중위 #특전사",
       "upload_year": "2026",
       "channel": "굿모닝클립",
       "duration": 40
+    },
+    {
+      "views": 5534073,
+      "title": "육성회비 안 내면 때리던 선생들의 진짜 속셈  #천천히강렬하게",
+      "upload_year": "2026",
+      "channel": "멜로컷",
+      "duration": 55
     }
   ],
   "outlier_adjusted": {
@@ -48,32 +48,28 @@
     "note": ""
   },
   "trend_keywords": [
-    "이유",
     "#shorts",
-    "남편",
-    "나온",
+    "이유",
+    "#천천히강렬하게",
+    "레전드",
     "이만기",
+    "다섯",
     "아내",
     "내한",
-    "#스케치코미디",
     "TOP5",
     "#드라마",
-    "레전드",
-    "며느리가",
-    "휴가",
-    "이등병을",
-    "기다리는",
-    "사단장",
-    "아버지",
+    "남편",
+    "한마디",
+    "하던",
     "#이만기",
     "#최수종",
-    "#잘살아보세"
+    "#잘살아보세",
+    "형님",
+    "행세하던",
+    "신분증",
+    "꺼내"
   ],
   "channel_distribution": [
-    {
-      "channel": "CUT스튜디오",
-      "count": 1
-    },
     {
       "channel": "왕년썰",
       "count": 1
@@ -91,7 +87,7 @@
       "count": 1
     },
     {
-      "channel": "명작 극장",
+      "channel": "멜로컷",
       "count": 1
     },
     {
@@ -99,11 +95,15 @@
       "count": 1
     },
     {
-      "channel": "씨네플레이 CINEPLAY",
+      "channel": "미남 천명 모으기",
       "count": 1
     },
     {
-      "channel": "뭉뭉이",
+      "channel": "퇴근후에",
+      "count": 1
+    },
+    {
+      "channel": "씨네플레이 CINEPLAY",
       "count": 1
     },
     {
