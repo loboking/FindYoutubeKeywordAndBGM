@@ -3,42 +3,42 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #shorts, 아내, 이만기, TOP5, 1억",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #shorts, TOP5, 레전드, 최후, 1억",
   "top_videos_summary": [
     {
-      "views": 11488772,
+      "views": 12071088,
       "title": "김장훈이 호텔에서 숙박비 1억 쓰는 이유",
       "upload_year": "2026",
       "channel": "픽더스토리",
       "duration": 51
     },
     {
-      "views": 8535135,
+      "views": 8995436,
       "title": "존박 동공 지진 오게 만든 딘딘의 실전 뒷골목 생존 힙합 강의 ㅋㅋㅋ",
       "upload_year": "2026",
       "channel": "세상의 모든것",
       "duration": 11
     },
     {
-      "views": 8306902,
-      "title": "첫 휴가 나온 이등병을 기다리는 사단장 아버지",
-      "upload_year": "2026",
-      "channel": "CUT스튜디오",
-      "duration": 41
-    },
-    {
-      "views": 7952043,
+      "views": 8024694,
       "title": "형님 행세하던 이만기, 신분증 꺼내 보니 최수종이 한 살 형 #이만기 #최수종 #잘살아보세",
       "upload_year": "2026",
       "channel": "왕년썰",
       "duration": 65
     },
     {
-      "views": 6676407,
-      "title": "런닝맨 나오더니 텐션 폭발한 원희",
+      "views": 7085440,
+      "title": "다섯 낳겠다는 아내 그 말뜻을 몰랐던 정성호ㅋㅋ",
       "upload_year": "2026",
-      "channel": "아이돌캐치",
-      "duration": 26
+      "channel": "후딱한톨",
+      "duration": 46
+    },
+    {
+      "views": 6957678,
+      "title": "그리운 그 감성들, 순진했던 제동의 시절 #김제동",
+      "upload_year": "2026",
+      "channel": "미디어 파도",
+      "duration": 51
     }
   ],
   "outlier_adjusted": {
@@ -50,24 +50,24 @@
   "trend_keywords": [
     "이유",
     "#shorts",
-    "아내",
-    "이만기",
     "TOP5",
+    "레전드",
+    "최후",
     "1억",
-    "나온",
-    "#이만기",
+    "이만기",
+    "다섯",
+    "아내",
     "시절",
     "#쇼츠",
-    "많고",
-    "#스케치코미디",
-    "해도",
-    "너무",
-    "웃긴",
-    "서현철",
-    "참교육",
     "남편",
-    "레전드",
-    "김장훈이"
+    "김장훈이",
+    "호텔에서",
+    "숙박비",
+    "쓰는",
+    "존박",
+    "동공",
+    "지진",
+    "오게"
   ],
   "channel_distribution": [
     {
@@ -79,15 +79,7 @@
       "count": 1
     },
     {
-      "channel": "CUT스튜디오",
-      "count": 1
-    },
-    {
       "channel": "왕년썰",
-      "count": 1
-    },
-    {
-      "channel": "아이돌캐치",
       "count": 1
     },
     {
@@ -99,7 +91,7 @@
       "count": 1
     },
     {
-      "channel": "명작 극장",
+      "channel": "아이돌캐치",
       "count": 1
     },
     {
@@ -108,6 +100,14 @@
     },
     {
       "channel": "누나‘s Pick (누나스픽)",
+      "count": 1
+    },
+    {
+      "channel": "국뽕찬다",
+      "count": 1
+    },
+    {
+      "channel": "퇴근후에",
       "count": 1
     }
   ],
