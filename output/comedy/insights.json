@@ -3,42 +3,42 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #shorts, TOP5, 레전드, 최후, 1억",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #shorts, 최후, 1억, 시절, #쇼츠",
   "top_videos_summary": [
     {
-      "views": 12071088,
+      "views": 12485682,
       "title": "김장훈이 호텔에서 숙박비 1억 쓰는 이유",
       "upload_year": "2026",
       "channel": "픽더스토리",
       "duration": 51
     },
     {
-      "views": 8995436,
-      "title": "존박 동공 지진 오게 만든 딘딘의 실전 뒷골목 생존 힙합 강의 ㅋㅋㅋ",
-      "upload_year": "2026",
-      "channel": "세상의 모든것",
-      "duration": 11
-    },
-    {
-      "views": 8024694,
-      "title": "형님 행세하던 이만기, 신분증 꺼내 보니 최수종이 한 살 형 #이만기 #최수종 #잘살아보세",
-      "upload_year": "2026",
-      "channel": "왕년썰",
-      "duration": 65
-    },
-    {
-      "views": 7085440,
-      "title": "다섯 낳겠다는 아내 그 말뜻을 몰랐던 정성호ㅋㅋ",
-      "upload_year": "2026",
-      "channel": "후딱한톨",
-      "duration": 46
-    },
-    {
-      "views": 6957678,
+      "views": 7476846,
       "title": "그리운 그 감성들, 순진했던 제동의 시절 #김제동",
       "upload_year": "2026",
       "channel": "미디어 파도",
       "duration": 51
+    },
+    {
+      "views": 6789981,
+      "title": "런닝맨 나오더니 텐션 폭발한 원희",
+      "upload_year": "2026",
+      "channel": "아이돌캐치",
+      "duration": 26
+    },
+    {
+      "views": 6338756,
+      "title": "아빠통 남편통 아들통 옴 #동상이몽2 #YouareMyDestiny #sbsenter",
+      "upload_year": "2026",
+      "channel": "SBS Entertainment",
+      "duration": 46
+    },
+    {
+      "views": 5747405,
+      "title": "지창욱 삑사리에 제일 크게웃은 김유정 #쇼츠 #shorts",
+      "upload_year": "2026",
+      "channel": "결말뭐지",
+      "duration": 22
     }
   ],
   "outlier_adjusted": {
@@ -50,40 +50,28 @@
   "trend_keywords": [
     "이유",
     "#shorts",
-    "TOP5",
-    "레전드",
     "최후",
     "1억",
-    "이만기",
-    "다섯",
-    "아내",
     "시절",
     "#쇼츠",
-    "남편",
+    "레전드",
+    "TOP5",
+    "벌어지는",
+    "#시니어드라마",
+    "예비",
+    "며느리가",
+    "파혼당한",
     "김장훈이",
     "호텔에서",
     "숙박비",
     "쓰는",
-    "존박",
-    "동공",
-    "지진",
-    "오게"
+    "#김제동",
+    "그리운",
+    "감성들"
   ],
   "channel_distribution": [
     {
       "channel": "픽더스토리",
-      "count": 1
-    },
-    {
-      "channel": "세상의 모든것",
-      "count": 1
-    },
-    {
-      "channel": "왕년썰",
-      "count": 1
-    },
-    {
-      "channel": "후딱한톨",
       "count": 1
     },
     {
@@ -92,6 +80,10 @@
     },
     {
       "channel": "아이돌캐치",
+      "count": 1
+    },
+    {
+      "channel": "SBS Entertainment",
       "count": 1
     },
     {
@@ -107,7 +99,15 @@
       "count": 1
     },
     {
+      "channel": "이것좀봐!",
+      "count": 1
+    },
+    {
       "channel": "퇴근후에",
+      "count": 1
+    },
+    {
+      "channel": "케슛슛",
       "count": 1
     }
   ],
