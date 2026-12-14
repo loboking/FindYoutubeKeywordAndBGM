@@ -3,58 +3,59 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=47)에서 두드러진 소재/키워드: #shorts, 아이들, 남자의, 최후, 빌런, #육아",
+  "formula": "카테고리 인기 shorts(n=47)에서 두드러진 소재/키워드: #shorts, 아이들, 결혼식, #육아, 엄마는, 먹고",
   "top_videos_summary": [
     {
-      "views": 61846407,
+      "views": 85066698,
       "title": "I Cut Off Her Stuck Bracelet and Turned It Into a Silver Chain!",
       "upload_year": "2026",
       "channel": "Crafter Duck GARAGE",
       "duration": 180
     },
     {
-      "views": 42442928,
+      "views": 43046862,
       "title": "POV: You're a Toddler Dad 😂 #toddlerdad #shorts",
       "upload_year": "2026",
       "channel": "Easehug",
       "duration": 11
     },
     {
-      "views": 10092597,
+      "views": 13472977,
+      "title": "Such a Kind Girl 🥰",
+      "upload_year": "2026",
+      "channel": "FamOnShorts",
+      "duration": 15
+    },
+    {
+      "views": 10720996,
       "title": "전설의 손 떠는 팬을 다시 만난 태연",
       "upload_year": "2026",
       "channel": "이거 어떻노",
       "duration": 17
     },
     {
-      "views": 4055199,
+      "views": 4099336,
       "title": "외국인이 본 하지원 나이",
       "upload_year": "2026",
       "channel": "26학번 지원이요",
       "duration": 43
-    },
-    {
-      "views": 3697239,
-      "title": "고향으로 못돌아가는 말ㄷㄷ",
-      "upload_year": "2026",
-      "channel": "잘난지",
-      "duration": 26
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.34,
+    "top1_share": 0.38,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "#shorts",
     "아이들",
-    "남자의",
-    "최후",
-    "빌런",
-    "#육아",
     "결혼식",
+    "#육아",
+    "엄마는",
+    "먹고",
+    "빌런",
+    "레시피",
     "Cut",
     "Off",
     "Her",
@@ -66,8 +67,7 @@
     "Into",
     "Silver",
     "Chain",
-    "#toddlerdad",
-    "POV"
+    "#toddlerdad"
   ],
   "channel_distribution": [
     {
@@ -79,11 +79,19 @@
       "count": 1
     },
     {
+      "channel": "FamOnShorts",
+      "count": 1
+    },
+    {
       "channel": "이거 어떻노",
       "count": 1
     },
     {
       "channel": "26학번 지원이요",
+      "count": 1
+    },
+    {
+      "channel": "케이팝있쥬?",
       "count": 1
     },
     {
@@ -99,15 +107,7 @@
       "count": 1
     },
     {
-      "channel": "숏츠툰",
-      "count": 1
-    },
-    {
       "channel": "하위 포식자",
-      "count": 1
-    },
-    {
-      "channel": "또진구",
       "count": 1
     }
   ],
