@@ -3,38 +3,38 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 아이폰, 이유, 듀오, 삼성, 절대, 갤럭시",
+  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 아이폰, 갤럭시, 이유, 삼성, 컴퓨터, 휴대폰",
   "top_videos_summary": [
     {
-      "views": 7052083,
+      "views": 7082016,
       "title": "낯선 사람의 보조배터리를 함부로 연결하면 안 되는 이유",
       "upload_year": "2026",
       "channel": "지구촌픽",
       "duration": 49
     },
     {
-      "views": 6695325,
+      "views": 6843158,
       "title": "천재들이 개발한 휴대폰 꿀템 4가지 ㄷㄷ",
       "upload_year": "2026",
       "channel": "그래서리뷰",
       "duration": 40
     },
     {
-      "views": 4919158,
+      "views": 5094436,
       "title": "Samsung Galaxy S27 Ultra Cobalt Violet#trend #tiktok #usa",
       "upload_year": "2026",
       "channel": "Pippu",
       "duration": 10
     },
     {
-      "views": 3263253,
+      "views": 3515584,
       "title": "핸드폰별 배터리 닳는 체감속도ㄷㄷ",
       "upload_year": "2026",
       "channel": "고봉밥",
       "duration": 23
     },
     {
-      "views": 2486977,
+      "views": 2562783,
       "title": "A2O LITE 실물 영접 #a2olite #에이투오라이트 #에투라 #무신사스탠다드 #무신사 #musinsa #서울숲 #store  #랜드마크 #landmark #성수동핫플",
       "upload_year": "2026",
       "channel": "피오니하은 - PeonyHaeun",
@@ -49,17 +49,15 @@
   },
   "trend_keywords": [
     "아이폰",
-    "이유",
-    "듀오",
-    "삼성",
-    "절대",
     "갤럭시",
+    "이유",
+    "삼성",
+    "컴퓨터",
+    "휴대폰",
+    "듀오",
+    "절대",
     "가장",
     "방법",
-    "컴퓨터",
-    "생기는",
-    "비밀",
-    "키보드",
     "직접",
     "소니",
     "낯선",
@@ -67,7 +65,9 @@
     "보조배터리를",
     "함부로",
     "연결하면",
-    "되는"
+    "되는",
+    "천재들이",
+    "개발한"
   ],
   "channel_distribution": [
     {
