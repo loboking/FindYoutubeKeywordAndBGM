@@ -4,31 +4,31 @@
       "slug": "entertainment",
       "name": "엔터테인먼트",
       "mode": "category",
-      "last_updated": "2026-12-13 17:00 (KST)"
+      "last_updated": "2026-12-14 17:38 (KST)"
     },
     {
       "slug": "howto-style",
       "name": "일상/스타일",
       "mode": "category",
-      "last_updated": "2026-12-13 17:01 (KST)"
+      "last_updated": "2026-12-14 17:38 (KST)"
     },
     {
       "slug": "comedy",
       "name": "코미디",
       "mode": "category",
-      "last_updated": "2026-12-13 17:01 (KST)"
+      "last_updated": "2026-12-14 17:39 (KST)"
     },
     {
       "slug": "tech-science",
       "name": "과학/기술",
       "mode": "category",
-      "last_updated": "2026-12-13 17:02 (KST)"
+      "last_updated": "2026-12-14 17:40 (KST)"
     },
     {
       "slug": "film",
       "name": "영화/애니",
       "mode": "category",
-      "last_updated": "2026-12-13 17:02 (KST)"
+      "last_updated": "2026-12-14 17:40 (KST)"
     }
   ],
   "default": "entertainment"
