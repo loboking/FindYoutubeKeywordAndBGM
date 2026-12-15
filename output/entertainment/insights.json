@@ -3,42 +3,42 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, 레전드, 앞에서, #shorts, #아일릿",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, 최후, 시어머니, #시니어드라마, #아일릿",
   "top_videos_summary": [
     {
-      "views": 12971187,
+      "views": 13338881,
       "title": "일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하",
       "upload_year": "2026",
       "channel": "PpP",
       "duration": 18
     },
     {
-      "views": 7476712,
+      "views": 7572317,
       "title": "그리운 그 감성들, 순진했던 제동의 시절 #김제동",
       "upload_year": "2026",
       "channel": "미디어 파도",
       "duration": 51
     },
     {
-      "views": 6608191,
+      "views": 6796716,
       "title": "육성회비 안 내면 때리던 선생들의 진짜 속셈  #천천히강렬하게",
       "upload_year": "2026",
       "channel": "멜로컷",
       "duration": 55
     },
     {
-      "views": 6383946,
-      "title": "담임쌤들 과거 사진을 파묘하자 벌어진 일",
-      "upload_year": "2026",
-      "channel": "해치웠나",
-      "duration": 36
-    },
-    {
-      "views": 6338488,
+      "views": 6611163,
       "title": "아빠통 남편통 아들통 옴 #동상이몽2 #YouareMyDestiny #sbsenter",
       "upload_year": "2026",
       "channel": "SBS Entertainment",
       "duration": 46
+    },
+    {
+      "views": 6502034,
+      "title": "담임쌤들 과거 사진을 파묘하자 벌어진 일",
+      "upload_year": "2026",
+      "channel": "해치웠나",
+      "duration": 36
     }
   ],
   "outlier_adjusted": {
@@ -50,9 +50,9 @@
   "trend_keywords": [
     "이유",
     "#천천히강렬하게",
-    "레전드",
-    "앞에서",
-    "#shorts",
+    "최후",
+    "시어머니",
+    "#시니어드라마",
     "#아일릿",
     "#윤아",
     "#이로하",
@@ -83,15 +83,23 @@
       "count": 1
     },
     {
-      "channel": "해치웠나",
-      "count": 1
-    },
-    {
       "channel": "SBS Entertainment",
       "count": 1
     },
     {
+      "channel": "해치웠나",
+      "count": 1
+    },
+    {
       "channel": "미남 천명 모으기",
+      "count": 1
+    },
+    {
+      "channel": "재미찡",
+      "count": 1
+    },
+    {
+      "channel": "제로부터백까지",
       "count": 1
     },
     {
@@ -100,14 +108,6 @@
     },
     {
       "channel": "이것좀봐!",
-      "count": 1
-    },
-    {
-      "channel": "초미녀갤러리",
-      "count": 1
-    },
-    {
-      "channel": "케슛슛",
       "count": 1
     }
   ],
