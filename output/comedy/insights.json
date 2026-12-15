@@ -3,38 +3,38 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #shorts, 최후, 1억, 시절, #쇼츠",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 시절, #시니어드라마, 이유, 최후, 1억, #쇼츠",
   "top_videos_summary": [
     {
-      "views": 12485682,
+      "views": 12899830,
       "title": "김장훈이 호텔에서 숙박비 1억 쓰는 이유",
       "upload_year": "2026",
       "channel": "픽더스토리",
       "duration": 51
     },
     {
-      "views": 7476846,
+      "views": 7572479,
       "title": "그리운 그 감성들, 순진했던 제동의 시절 #김제동",
       "upload_year": "2026",
       "channel": "미디어 파도",
       "duration": 51
     },
     {
-      "views": 6789981,
-      "title": "런닝맨 나오더니 텐션 폭발한 원희",
-      "upload_year": "2026",
-      "channel": "아이돌캐치",
-      "duration": 26
-    },
-    {
-      "views": 6338756,
+      "views": 6611163,
       "title": "아빠통 남편통 아들통 옴 #동상이몽2 #YouareMyDestiny #sbsenter",
       "upload_year": "2026",
       "channel": "SBS Entertainment",
       "duration": 46
     },
     {
-      "views": 5747405,
+      "views": 6184544,
+      "title": "이정도면 뒤차가 좀 기다려줘야함..;;",
+      "upload_year": "2026",
+      "channel": "국뽕찬다",
+      "duration": 11
+    },
+    {
+      "views": 5851406,
       "title": "지창욱 삑사리에 제일 크게웃은 김유정 #쇼츠 #shorts",
       "upload_year": "2026",
       "channel": "결말뭐지",
@@ -43,31 +43,31 @@
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.07,
+    "top1_share": 0.08,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
+    "시절",
+    "#시니어드라마",
     "이유",
-    "#shorts",
     "최후",
     "1억",
-    "시절",
     "#쇼츠",
+    "#shorts",
+    "웃겨서",
     "레전드",
-    "TOP5",
-    "벌어지는",
-    "#시니어드라마",
-    "예비",
-    "며느리가",
-    "파혼당한",
+    "#천천히강렬하게",
+    "처음",
+    "#반전드라마",
     "김장훈이",
     "호텔에서",
     "숙박비",
     "쓰는",
     "#김제동",
     "그리운",
-    "감성들"
+    "감성들",
+    "순진했던"
   ],
   "channel_distribution": [
     {
@@ -79,11 +79,11 @@
       "count": 1
     },
     {
-      "channel": "아이돌캐치",
+      "channel": "SBS Entertainment",
       "count": 1
     },
     {
-      "channel": "SBS Entertainment",
+      "channel": "국뽕찬다",
       "count": 1
     },
     {
@@ -95,19 +95,19 @@
       "count": 1
     },
     {
-      "channel": "국뽕찬다",
-      "count": 1
-    },
-    {
       "channel": "이것좀봐!",
       "count": 1
     },
     {
-      "channel": "퇴근후에",
+      "channel": "골방극장",
       "count": 1
     },
     {
       "channel": "케슛슛",
+      "count": 1
+    },
+    {
+      "channel": "예능요정",
       "count": 1
     }
   ],
