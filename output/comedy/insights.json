@@ -3,38 +3,38 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 시절, #시니어드라마, #예능, 1억, 이유, 레전드",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 랭킹, 최후, #예능, #shorts, 1억, 이유",
   "top_videos_summary": [
     {
-      "views": 13012976,
+      "views": 13111729,
       "title": "김장훈이 호텔에서 숙박비 1억 쓰는 이유",
       "upload_year": "2026",
       "channel": "픽더스토리",
       "duration": 51
     },
     {
-      "views": 7581671,
+      "views": 7590850,
       "title": "그리운 그 감성들, 순진했던 제동의 시절 #김제동",
       "upload_year": "2026",
       "channel": "미디어 파도",
       "duration": 51
     },
     {
-      "views": 6780560,
+      "views": 6979391,
       "title": "아빠통 남편통 아들통 옴 #동상이몽2 #YouareMyDestiny #sbsenter",
       "upload_year": "2026",
       "channel": "SBS Entertainment",
       "duration": 46
     },
     {
-      "views": 6027228,
+      "views": 6645153,
       "title": "또 봐도 역대급인 홍현희 레전드 방송사고 ㅋㅋ",
       "upload_year": "2026",
       "channel": "이것좀봐!",
       "duration": 18
     },
     {
-      "views": 5911883,
+      "views": 6318583,
       "title": "인생역전 대박 나기 전 생기는 일",
       "upload_year": "2026",
       "channel": "골방극장",
@@ -48,26 +48,26 @@
     "note": ""
   },
   "trend_keywords": [
-    "시절",
-    "#시니어드라마",
+    "랭킹",
+    "최후",
     "#예능",
+    "#shorts",
     "1억",
     "이유",
-    "레전드",
+    "시절",
     "생기는",
     "웃게",
-    "#천천히강렬하게",
     "목소리",
     "TOP5",
     "#스케치코미디",
-    "최후",
+    "#시니어드라마",
     "TOP8",
-    "랭킹",
+    "#아는형님",
     "지예은",
-    "#shorts",
     "김장훈이",
     "호텔에서",
-    "숙박비"
+    "숙박비",
+    "쓰는"
   ],
   "channel_distribution": [
     {
@@ -91,23 +91,23 @@
       "count": 1
     },
     {
-      "channel": "케슛슛",
-      "count": 1
-    },
-    {
       "channel": "예능요정",
       "count": 1
     },
     {
-      "channel": "종이인형",
-      "count": 1
-    },
-    {
-      "channel": "멜로컷",
+      "channel": "케슛슛",
       "count": 1
     },
     {
       "channel": "후딱한톨",
+      "count": 1
+    },
+    {
+      "channel": "짤터백작",
+      "count": 1
+    },
+    {
+      "channel": "먹구리",
       "count": 1
     }
   ],
