@@ -3,38 +3,38 @@
   "niche": "영화/애니",
   "slug": "film",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, 최후, 시절, 천재, #영화",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, 천재, 정체, #천천히강렬하게, 진짜, 최후",
   "top_videos_summary": [
     {
-      "views": 7590921,
-      "title": "그리운 그 감성들, 순진했던 제동의 시절 #김제동",
-      "upload_year": "2026",
-      "channel": "미디어 파도",
-      "duration": 51
-    },
-    {
-      "views": 7483381,
+      "views": 8149633,
       "title": "길 막고 돈 걷는 절에 우영우의 한마디",
       "upload_year": "2026",
       "channel": "재미찡",
       "duration": 145
     },
     {
-      "views": 6838542,
-      "title": "육성회비 안 내면 때리던 선생들의 진짜 속셈  #천천히강렬하게",
+      "views": 7610351,
+      "title": "그리운 그 감성들, 순진했던 제동의 시절 #김제동",
       "upload_year": "2026",
-      "channel": "멜로컷",
-      "duration": 55
+      "channel": "미디어 파도",
+      "duration": 51
     },
     {
-      "views": 6815521,
+      "views": 7159577,
       "title": "아내에게 숨긴 천재 아들의 정체",
       "upload_year": "2026",
       "channel": "무비썬",
       "duration": 104
     },
     {
-      "views": 5552497,
+      "views": 6865197,
+      "title": "육성회비 안 내면 때리던 선생들의 진짜 속셈  #천천히강렬하게",
+      "upload_year": "2026",
+      "channel": "멜로컷",
+      "duration": 55
+    },
+    {
+      "views": 5792918,
       "title": "이선민 곽범 미친 펀치라인",
       "upload_year": "2026",
       "channel": "예능요정",
@@ -49,20 +49,20 @@
   },
   "trend_keywords": [
     "이유",
-    "#천천히강렬하게",
-    "최후",
-    "시절",
     "천재",
+    "정체",
+    "#천천히강렬하게",
+    "진짜",
+    "최후",
+    "마지막",
+    "가는",
     "#영화",
-    "#스케치코미디",
     "시어머니",
-    "부른",
+    "너무",
+    "아버지가",
     "#예능",
-    "#김제동",
-    "그리운",
-    "감성들",
-    "순진했던",
-    "제동의",
+    "어벤져스",
+    "둠스데이",
     "막고",
     "걷는",
     "절에",
@@ -71,15 +71,11 @@
   ],
   "channel_distribution": [
     {
-      "channel": "미디어 파도",
-      "count": 1
-    },
-    {
       "channel": "재미찡",
       "count": 1
     },
     {
-      "channel": "멜로컷",
+      "channel": "미디어 파도",
       "count": 1
     },
     {
@@ -87,15 +83,11 @@
       "count": 1
     },
     {
+      "channel": "멜로컷",
+      "count": 1
+    },
+    {
       "channel": "예능요정",
-      "count": 1
-    },
-    {
-      "channel": "케슛슛",
-      "count": 1
-    },
-    {
-      "channel": "슬기로운 사연 ",
       "count": 1
     },
     {
@@ -103,11 +95,19 @@
       "count": 1
     },
     {
+      "channel": "케슛슛",
+      "count": 1
+    },
+    {
       "channel": "숏플래시",
       "count": 1
     },
     {
-      "channel": "무비미슐랭",
+      "channel": "암기왕",
+      "count": 1
+    },
+    {
+      "channel": "반전시네마",
       "count": 1
     }
   ],
