@@ -3,59 +3,63 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=47)에서 두드러진 소재/키워드: 엄마는, #shorts, 결혼식, #육아, 먹고, 엄마",
+  "formula": "카테고리 인기 shorts(n=48)에서 두드러진 소재/키워드: 엄마는, 레시피, #육아, #shorts, 결혼식, 먹고",
   "top_videos_summary": [
     {
-      "views": 117226550,
+      "views": 126999080,
       "title": "I Cut Off Her Stuck Bracelet and Turned It Into a Silver Chain!",
       "upload_year": "2026",
       "channel": "Crafter Duck GARAGE",
       "duration": 180
     },
     {
-      "views": 14055637,
-      "title": "Such a Kind Girl 🥰",
-      "upload_year": "2026",
-      "channel": "FamOnShorts",
-      "duration": 15
-    },
-    {
-      "views": 11100530,
+      "views": 11204683,
       "title": "전설의 손 떠는 팬을 다시 만난 태연",
       "upload_year": "2026",
       "channel": "이거 어떻노",
       "duration": 17
     },
     {
-      "views": 5117380,
+      "views": 7559366,
+      "title": "당황한 라이더 앞에 나타난 소년",
+      "upload_year": "2026",
+      "channel": "본또보",
+      "duration": 30
+    },
+    {
+      "views": 5566979,
       "title": "심란한 지예은을 웃겨버린 프로 댄서 하객들",
       "upload_year": "2026",
       "channel": "케이팝있쥬?",
       "duration": 13
     },
     {
-      "views": 4104524,
-      "title": "고향으로 못돌아가는 말ㄷㄷ",
+      "views": 4198845,
+      "title": "근위마가 반했는데 끝까지 안만진 소녀",
       "upload_year": "2026",
-      "channel": "잘난지",
-      "duration": 26
+      "channel": "하위 포식자",
+      "duration": 24
     }
   ],
   "outlier_adjusted": {
     "has_outlier": true,
-    "top1_share": 0.54,
-    "avg_views_excluding_top1": 2133476,
-    "note": "1위가 전체 조회수의 54% 차지 — 평균 왜곡."
+    "top1_share": 0.59,
+    "avg_views_excluding_top1": 1887652,
+    "note": "1위가 전체 조회수의 59% 차지 — 평균 왜곡."
   },
   "trend_keywords": [
     "엄마는",
+    "레시피",
+    "#육아",
     "#shorts",
     "결혼식",
-    "#육아",
     "먹고",
     "엄마",
-    "레시피",
-    "라면",
+    "남편이",
+    "강아지",
+    "볶음",
+    "쉬운",
+    "등갈비",
     "Cut",
     "Off",
     "Her",
@@ -63,11 +67,7 @@
     "Bracelet",
     "and",
     "Turned",
-    "It",
-    "Into",
-    "Silver",
-    "Chain",
-    "Such"
+    "It"
   ],
   "channel_distribution": [
     {
@@ -75,11 +75,11 @@
       "count": 1
     },
     {
-      "channel": "FamOnShorts",
+      "channel": "이거 어떻노",
       "count": 1
     },
     {
-      "channel": "이거 어떻노",
+      "channel": "본또보",
       "count": 1
     },
     {
@@ -87,19 +87,11 @@
       "count": 1
     },
     {
-      "channel": "잘난지",
-      "count": 1
-    },
-    {
       "channel": "하위 포식자",
       "count": 1
     },
     {
-      "channel": "전학생",
-      "count": 1
-    },
-    {
-      "channel": "숏츠툰",
+      "channel": "잘난지",
       "count": 1
     },
     {
@@ -107,7 +99,15 @@
       "count": 1
     },
     {
-      "channel": "또진구",
+      "channel": "숏츠툰",
+      "count": 1
+    },
+    {
+      "channel": "결말뭐지",
+      "count": 1
+    },
+    {
+      "channel": "좋아혜죠",
       "count": 1
     }
   ],
