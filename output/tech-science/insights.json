@@ -3,61 +3,61 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=44)에서 두드러진 소재/키워드: 아이폰, 듀오, 갤럭시, 이유, 삼성, 컴퓨터",
+  "formula": "카테고리 인기 shorts(n=44)에서 두드러진 소재/키워드: 아이폰, 이유, 듀오, 갤럭시, 삼성, 컴퓨터",
   "top_videos_summary": [
     {
-      "views": 7097197,
+      "views": 7104967,
       "title": "낯선 사람의 보조배터리를 함부로 연결하면 안 되는 이유",
       "upload_year": "2026",
       "channel": "지구촌픽",
       "duration": 49
     },
     {
-      "views": 6994002,
+      "views": 7074385,
       "title": "천재들이 개발한 휴대폰 꿀템 4가지 ㄷㄷ",
       "upload_year": "2026",
       "channel": "그래서리뷰",
       "duration": 40
     },
     {
-      "views": 3658709,
+      "views": 3765224,
       "title": "핸드폰별 배터리 닳는 체감속도ㄷㄷ",
       "upload_year": "2026",
       "channel": "고봉밥",
       "duration": 23
     },
     {
-      "views": 2652891,
+      "views": 2809979,
+      "title": "일론 머스크가 스마트폰 끝났다고 장담한 진짜 이유",
+      "upload_year": "2026",
+      "channel": "와몰리",
+      "duration": 32
+    },
+    {
+      "views": 2713473,
       "title": "A2O LITE 실물 영접 #a2olite #에이투오라이트 #에투라 #무신사스탠다드 #무신사 #musinsa #서울숲 #store  #랜드마크 #landmark #성수동핫플",
       "upload_year": "2026",
       "channel": "피오니하은 - PeonyHaeun",
       "duration": 41
-    },
-    {
-      "views": 2362935,
-      "title": "Learn Morse Code anywhere with this😍 Can you decode the message?👀 Comment below!#morsecode #stem",
-      "upload_year": "2026",
-      "channel": "nux GADGETS",
-      "duration": 13
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.17,
+    "top1_share": 0.15,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "아이폰",
+    "이유",
     "듀오",
     "갤럭시",
-    "이유",
     "삼성",
     "컴퓨터",
     "휴대폰",
+    "진짜",
     "절대",
     "PC",
-    "가장",
     "됩니다",
     "낯선",
     "사람의",
@@ -83,6 +83,10 @@
       "count": 1
     },
     {
+      "channel": "와몰리",
+      "count": 1
+    },
+    {
       "channel": "피오니하은 - PeonyHaeun",
       "count": 1
     },
@@ -91,7 +95,7 @@
       "count": 1
     },
     {
-      "channel": "제로부터백까지",
+      "channel": "흥미로운 30초",
       "count": 1
     },
     {
@@ -99,15 +103,11 @@
       "count": 1
     },
     {
+      "channel": "제로부터백까지",
+      "count": 1
+    },
+    {
       "channel": "썰풀다",
-      "count": 1
-    },
-    {
-      "channel": "자취리뷰",
-      "count": 1
-    },
-    {
-      "channel": "흥미로운 30초",
       "count": 1
     }
   ],
