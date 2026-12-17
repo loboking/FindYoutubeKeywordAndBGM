@@ -3,99 +3,75 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #shorts, 일본, 벌어진, #천천히강렬하게, 레전드",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #shorts, 레전드, 천재, 정체, #천천히강렬하게",
   "top_videos_summary": [
     {
-      "views": 13617423,
-      "title": "일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하",
-      "upload_year": "2026",
-      "channel": "PpP",
-      "duration": 18
-    },
-    {
-      "views": 7590850,
-      "title": "그리운 그 감성들, 순진했던 제동의 시절 #김제동",
-      "upload_year": "2026",
-      "channel": "미디어 파도",
-      "duration": 51
-    },
-    {
-      "views": 7480234,
+      "views": 8148472,
       "title": "길 막고 돈 걷는 절에 우영우의 한마디",
       "upload_year": "2026",
       "channel": "재미찡",
       "duration": 145
     },
     {
-      "views": 6978412,
-      "title": "아빠통 남편통 아들통 옴 #동상이몽2 #YouareMyDestiny #sbsenter",
+      "views": 7732123,
+      "title": "교장쌤도 극찬을 남겨버린 역대급 학급 부스ㅋㅋ",
       "upload_year": "2026",
-      "channel": "SBS Entertainment",
-      "duration": 46
+      "channel": "제로부터백까지",
+      "duration": 36
     },
     {
-      "views": 6841614,
-      "title": "담임쌤들 과거 사진을 파묘하자 벌어진 일",
+      "views": 7350939,
+      "title": "또 봐도 역대급인 홍현희 레전드 방송사고 ㅋㅋ",
       "upload_year": "2026",
-      "channel": "해치웠나",
-      "duration": 36
+      "channel": "이것좀봐!",
+      "duration": 18
+    },
+    {
+      "views": 7159332,
+      "title": "아내에게 숨긴 천재 아들의 정체",
+      "upload_year": "2026",
+      "channel": "무비썬",
+      "duration": 104
+    },
+    {
+      "views": 6865197,
+      "title": "육성회비 안 내면 때리던 선생들의 진짜 속셈  #천천히강렬하게",
+      "upload_year": "2026",
+      "channel": "멜로컷",
+      "duration": 55
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.07,
+    "top1_share": 0.04,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
     "#shorts",
-    "일본",
-    "벌어진",
-    "#천천히강렬하게",
     "레전드",
+    "천재",
+    "정체",
+    "#천천히강렬하게",
     "놀란",
-    "내가",
-    "최후",
-    "#스케치코미디",
+    "가는",
+    "#영화",
     "시어머니",
-    "#아일릿",
-    "#윤아",
-    "#이로하",
-    "예능에서",
-    "4글자로",
-    "웃겨버리는",
-    "한국인",
-    "#김제동",
-    "그리운"
+    "너무",
+    "방법",
+    "막고",
+    "걷는",
+    "절에",
+    "우영우의",
+    "한마디",
+    "교장쌤도",
+    "극찬을",
+    "남겨버린"
   ],
   "channel_distribution": [
     {
-      "channel": "PpP",
-      "count": 1
-    },
-    {
-      "channel": "미디어 파도",
-      "count": 1
-    },
-    {
       "channel": "재미찡",
-      "count": 1
-    },
-    {
-      "channel": "SBS Entertainment",
-      "count": 1
-    },
-    {
-      "channel": "해치웠나",
-      "count": 1
-    },
-    {
-      "channel": "멜로컷",
-      "count": 1
-    },
-    {
-      "channel": "무비썬",
       "count": 1
     },
     {
@@ -107,7 +83,31 @@
       "count": 1
     },
     {
+      "channel": "무비썬",
+      "count": 1
+    },
+    {
+      "channel": "멜로컷",
+      "count": 1
+    },
+    {
+      "channel": "골방극장",
+      "count": 1
+    },
+    {
+      "channel": "플러티 [FLIRTY]",
+      "count": 1
+    },
+    {
       "channel": "미남 천명 모으기",
+      "count": 1
+    },
+    {
+      "channel": "케이팝있쥬?",
+      "count": 1
+    },
+    {
+      "channel": "예능요정",
       "count": 1
     }
   ],
