@@ -3,47 +3,47 @@
   "niche": "영화/애니",
   "slug": "film",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, 천재, 정체, #천천히강렬하게, 진짜, 최후",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, 천재, 정체, #천천히강렬하게, 진짜, 역대급",
   "top_videos_summary": [
     {
-      "views": 8149633,
+      "views": 8551456,
       "title": "길 막고 돈 걷는 절에 우영우의 한마디",
       "upload_year": "2026",
-      "channel": "재미찡",
+      "channel": "꿀잼드라마",
       "duration": 145
     },
     {
-      "views": 7610351,
+      "views": 7632870,
       "title": "그리운 그 감성들, 순진했던 제동의 시절 #김제동",
       "upload_year": "2026",
       "channel": "미디어 파도",
       "duration": 51
     },
     {
-      "views": 7159577,
+      "views": 7230977,
       "title": "아내에게 숨긴 천재 아들의 정체",
       "upload_year": "2026",
       "channel": "무비썬",
       "duration": 104
     },
     {
-      "views": 6865197,
+      "views": 6986650,
+      "title": "처형직전 900m 밖에서 벌어진 일",
+      "upload_year": "2026",
+      "channel": "무비하우스",
+      "duration": 51
+    },
+    {
+      "views": 6889477,
       "title": "육성회비 안 내면 때리던 선생들의 진짜 속셈  #천천히강렬하게",
       "upload_year": "2026",
       "channel": "멜로컷",
       "duration": 55
-    },
-    {
-      "views": 5792918,
-      "title": "이선민 곽범 미친 펀치라인",
-      "upload_year": "2026",
-      "channel": "예능요정",
-      "duration": 32
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.05,
+    "top1_share": 0.06,
     "avg_views_excluding_top1": null,
     "note": ""
   },
@@ -53,25 +53,25 @@
     "정체",
     "#천천히강렬하게",
     "진짜",
+    "역대급",
+    "무시한",
     "최후",
-    "마지막",
     "가는",
+    "동네",
+    "마지막",
     "#영화",
     "시어머니",
-    "너무",
-    "아버지가",
     "#예능",
-    "어벤져스",
-    "둠스데이",
+    "#shorts",
+    "TOP5",
     "막고",
     "걷는",
     "절에",
-    "우영우의",
-    "한마디"
+    "우영우의"
   ],
   "channel_distribution": [
     {
-      "channel": "재미찡",
+      "channel": "꿀잼드라마",
       "count": 1
     },
     {
@@ -83,6 +83,10 @@
       "count": 1
     },
     {
+      "channel": "무비하우스",
+      "count": 1
+    },
+    {
       "channel": "멜로컷",
       "count": 1
     },
@@ -91,11 +95,11 @@
       "count": 1
     },
     {
-      "channel": "무비하우스",
+      "channel": "케슛슛",
       "count": 1
     },
     {
-      "channel": "케슛슛",
+      "channel": "시네마",
       "count": 1
     },
     {
@@ -103,11 +107,7 @@
       "count": 1
     },
     {
-      "channel": "암기왕",
-      "count": 1
-    },
-    {
-      "channel": "반전시네마",
+      "channel": "편집자가 참지못함",
       "count": 1
     }
   ],
