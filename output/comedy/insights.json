@@ -3,87 +3,75 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #shorts, #예능, TOP5, 이유, 생기는, 미친",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #예능, #shorts, 생기는, 방법, TOP5, 미친",
   "top_videos_summary": [
     {
-      "views": 13251472,
-      "title": "김장훈이 호텔에서 숙박비 1억 쓰는 이유",
-      "upload_year": "2026",
-      "channel": "픽더스토리",
-      "duration": 51
-    },
-    {
-      "views": 7965820,
+      "views": 8503532,
       "title": "또 봐도 역대급인 홍현희 레전드 방송사고 ㅋㅋ",
       "upload_year": "2026",
       "channel": "이것좀봐!",
       "duration": 18
     },
     {
-      "views": 7632862,
-      "title": "그리운 그 감성들, 순진했던 제동의 시절 #김제동",
-      "upload_year": "2026",
-      "channel": "미디어 파도",
-      "duration": 51
-    },
-    {
-      "views": 7377638,
-      "title": "아빠통 남편통 아들통 옴 #동상이몽2 #YouareMyDestiny #sbsenter",
-      "upload_year": "2026",
-      "channel": "SBS Entertainment",
-      "duration": 46
-    },
-    {
-      "views": 7122645,
+      "views": 7549414,
       "title": "인생역전 대박 나기 전 생기는 일",
       "upload_year": "2026",
       "channel": "골방극장",
       "duration": 155
+    },
+    {
+      "views": 6219846,
+      "title": "이선민 곽범 미친 펀치라인",
+      "upload_year": "2026",
+      "channel": "예능요정",
+      "duration": 32
+    },
+    {
+      "views": 5551212,
+      "title": "듣고 보니 틀린 말은 아닌데..?",
+      "upload_year": "2026",
+      "channel": "유머한입컷",
+      "duration": 18
+    },
+    {
+      "views": 5510122,
+      "title": "대머리 이용해서 상대방 웃게 만들기",
+      "upload_year": "2026",
+      "channel": "케슛슛",
+      "duration": 39
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.09,
+    "top1_share": 0.06,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "#shorts",
     "#예능",
-    "TOP5",
-    "이유",
+    "#shorts",
     "생기는",
+    "방법",
+    "TOP5",
     "미친",
     "웃게",
     "만난",
-    "직원",
-    "방법",
-    "#아는형님",
-    "#탁재훈",
-    "탁재훈이",
+    "이유",
+    "#스케치코미디",
     "랭킹",
-    "김장훈이",
-    "호텔에서",
-    "숙박비",
-    "1억",
-    "쓰는",
-    "봐도"
+    "봐도",
+    "역대급인",
+    "홍현희",
+    "레전드",
+    "방송사고",
+    "인생역전",
+    "대박",
+    "나기",
+    "이선민"
   ],
   "channel_distribution": [
     {
-      "channel": "픽더스토리",
-      "count": 1
-    },
-    {
       "channel": "이것좀봐!",
-      "count": 1
-    },
-    {
-      "channel": "미디어 파도",
-      "count": 1
-    },
-    {
-      "channel": "SBS Entertainment",
       "count": 1
     },
     {
@@ -95,11 +83,11 @@
       "count": 1
     },
     {
-      "channel": "케슛슛",
+      "channel": "유머한입컷",
       "count": 1
     },
     {
-      "channel": "유머한입컷",
+      "channel": "케슛슛",
       "count": 1
     },
     {
@@ -107,7 +95,19 @@
       "count": 1
     },
     {
-      "channel": "반전시네마",
+      "channel": "선생님도 매월 시험보는 학원 Since 2005",
+      "count": 1
+    },
+    {
+      "channel": "레전드씬",
+      "count": 1
+    },
+    {
+      "channel": "루팡박스",
+      "count": 1
+    },
+    {
+      "channel": "별쇼츠",
       "count": 1
     }
   ],
