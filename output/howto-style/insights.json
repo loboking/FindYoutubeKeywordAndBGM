@@ -3,38 +3,38 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=47)에서 두드러진 소재/키워드: 엄마는, 엄마, 먹는, 비법, 강아지, 볶음",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 엄마는, 엄마, 생기는, 만들, 있을까, Cut",
   "top_videos_summary": [
     {
-      "views": 144731226,
+      "views": 148856797,
       "title": "I Cut Off Her Stuck Bracelet and Turned It Into a Silver Chain!",
       "upload_year": "2026",
       "channel": "Crafter Duck GARAGE",
       "duration": 180
     },
     {
-      "views": 11470100,
+      "views": 11735421,
       "title": "전설의 손 떠는 팬을 다시 만난 태연",
       "upload_year": "2026",
       "channel": "이거 어떻노",
       "duration": 17
     },
     {
-      "views": 6754164,
+      "views": 9203454,
       "title": "이게 바로 수신료의 가치구나.. #kbs #투어스 #연애의조건",
       "upload_year": "2026",
       "channel": "밍숭생숭 밍튜브",
       "duration": 10
     },
     {
-      "views": 6022995,
+      "views": 6132332,
       "title": "심란한 지예은을 웃겨버린 프로 댄서 하객들",
       "upload_year": "2026",
       "channel": "케이팝있쥬?",
       "duration": 13
     },
     {
-      "views": 4697330,
+      "views": 4978879,
       "title": "근위마가 반했는데 끝까지 안만진 소녀",
       "upload_year": "2026",
       "channel": "하위 포식자",
@@ -43,18 +43,16 @@
   ],
   "outlier_adjusted": {
     "has_outlier": true,
-    "top1_share": 0.62,
-    "avg_views_excluding_top1": 1943150,
-    "note": "1위가 전체 조회수의 62% 차지 — 평균 왜곡."
+    "top1_share": 0.61,
+    "avg_views_excluding_top1": 2001235,
+    "note": "1위가 전체 조회수의 61% 차지 — 평균 왜곡."
   },
   "trend_keywords": [
     "엄마는",
     "엄마",
-    "먹는",
-    "비법",
-    "강아지",
-    "볶음",
-    "등갈비",
+    "생기는",
+    "만들",
+    "있을까",
     "Cut",
     "Off",
     "Her",
@@ -67,7 +65,9 @@
     "Silver",
     "Chain",
     "전설의",
-    "떠는"
+    "떠는",
+    "팬을",
+    "다시"
   ],
   "channel_distribution": [
     {
@@ -99,7 +99,7 @@
       "count": 1
     },
     {
-      "channel": "숏츠툰",
+      "channel": "Capuchino7899",
       "count": 1
     },
     {
@@ -107,7 +107,7 @@
       "count": 1
     },
     {
-      "channel": "결말뭐지",
+      "channel": "윤미라",
       "count": 1
     }
   ],
