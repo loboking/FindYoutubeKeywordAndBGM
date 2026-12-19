@@ -3,71 +3,71 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #shorts, 역대급, 레전드, 천재, 정체",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, 역대급, 레전드, 천재, 정체",
   "top_videos_summary": [
     {
-      "views": 11379884,
+      "views": 13279108,
       "title": "흔한 알바생들이 추는 'NEON' 댄스ㅋㅋ",
       "upload_year": "2026",
       "channel": "플러티 [FLIRTY]",
       "duration": 14
     },
     {
-      "views": 8626759,
+      "views": 9429319,
       "title": "교장쌤도 극찬을 남겨버린 역대급 학급 부스ㅋㅋ",
       "upload_year": "2026",
       "channel": "제로부터백까지",
       "duration": 36
     },
     {
-      "views": 8551186,
+      "views": 8750522,
       "title": "길 막고 돈 걷는 절에 우영우의 한마디",
       "upload_year": "2026",
       "channel": "꿀잼드라마",
       "duration": 145
     },
     {
-      "views": 7964739,
+      "views": 8503406,
       "title": "또 봐도 역대급인 홍현희 레전드 방송사고 ㅋㅋ",
       "upload_year": "2026",
       "channel": "이것좀봐!",
       "duration": 18
     },
     {
-      "views": 7230833,
-      "title": "아내에게 숨긴 천재 아들의 정체",
+      "views": 8291955,
+      "title": "처형직전 900m 밖에서 벌어진 일",
       "upload_year": "2026",
-      "channel": "무비썬",
-      "duration": 104
+      "channel": "무비하우스",
+      "duration": 51
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.06,
+    "top1_share": 0.07,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
-    "#shorts",
+    "#천천히강렬하게",
     "역대급",
     "레전드",
     "천재",
     "정체",
-    "#천천히강렬하게",
-    "최후",
     "가는",
     "#영화",
     "#예능",
+    "#shorts",
+    "#탁재훈",
+    "탁재훈이",
     "날린",
-    "되는",
+    "TOP5",
     "흔한",
     "알바생들이",
     "추는",
     "'NEON'",
     "댄스ㅋㅋ",
-    "교장쌤도",
-    "극찬을"
+    "교장쌤도"
   ],
   "channel_distribution": [
     {
@@ -87,11 +87,11 @@
       "count": 1
     },
     {
-      "channel": "무비썬",
+      "channel": "무비하우스",
       "count": 1
     },
     {
-      "channel": "무비하우스",
+      "channel": "무비썬",
       "count": 1
     },
     {
@@ -99,15 +99,15 @@
       "count": 1
     },
     {
-      "channel": "케이팝있쥬?",
+      "channel": "시네마",
       "count": 1
     },
     {
-      "channel": "미남 천명 모으기",
+      "channel": "아이돌스토링",
       "count": 1
     },
     {
-      "channel": "예능요정",
+      "channel": "웃기숏",
       "count": 1
     }
   ],
