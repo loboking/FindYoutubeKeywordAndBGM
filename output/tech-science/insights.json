@@ -3,38 +3,38 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 아이폰, 듀오, 이유, 갤럭시, AI, 삼성",
+  "formula": "카테고리 인기 shorts(n=45)에서 두드러진 소재/키워드: 아이폰, 듀오, AI, 이유, 삼성, 진짜",
   "top_videos_summary": [
     {
-      "views": 19025973,
+      "views": 20963421,
       "title": "Samsung vs iPhone",
       "upload_year": "2026",
       "channel": "Marvin Blend 2",
       "duration": 30
     },
     {
-      "views": 7288477,
+      "views": 7452073,
       "title": "천재들이 개발한 휴대폰 꿀템 4가지 ㄷㄷ",
       "upload_year": "2026",
       "channel": "그래서리뷰",
       "duration": 40
     },
     {
-      "views": 7136650,
+      "views": 7151188,
       "title": "낯선 사람의 보조배터리를 함부로 연결하면 안 되는 이유",
       "upload_year": "2026",
       "channel": "지구촌픽",
       "duration": 49
     },
     {
-      "views": 4214922,
+      "views": 4509375,
       "title": "핸드폰별 배터리 닳는 체감속도ㄷㄷ",
       "upload_year": "2026",
       "channel": "고봉밥",
       "duration": 23
     },
     {
-      "views": 3354350,
+      "views": 3420892,
       "title": "아이폰 듀오 사태를 지켜보던 삼성",
       "upload_year": "2026",
       "channel": "흥미로운 30초",
@@ -43,31 +43,31 @@
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.31,
+    "top1_share": 0.32,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "아이폰",
     "듀오",
-    "이유",
-    "갤럭시",
     "AI",
+    "이유",
     "삼성",
+    "진짜",
     "vs",
-    "휴대폰",
     "되는",
     "스마트폰",
-    "진짜",
-    "절대",
     "로봇",
     "몬스터겔",
+    "갤럭시",
     "모르는",
     "기능",
     "컴퓨터",
-    "비밀",
-    "됩니다",
-    "만든"
+    "만든",
+    "Samsung",
+    "iPhone",
+    "천재들이",
+    "개발한"
   ],
   "channel_distribution": [
     {
@@ -99,15 +99,15 @@
       "count": 1
     },
     {
-      "channel": "제로부터백까지",
-      "count": 1
-    },
-    {
       "channel": "썰풀다",
       "count": 1
     },
     {
       "channel": "따봉햄찌",
+      "count": 1
+    },
+    {
+      "channel": "둥근 지구볼",
       "count": 1
     }
   ],
