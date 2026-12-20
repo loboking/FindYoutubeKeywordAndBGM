@@ -3,71 +3,71 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, 역대급, 레전드, 천재, 정체",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, 반응, 레전드, 천재, 정체",
   "top_videos_summary": [
     {
-      "views": 13279108,
+      "views": 15661770,
       "title": "흔한 알바생들이 추는 'NEON' 댄스ㅋㅋ",
       "upload_year": "2026",
       "channel": "플러티 [FLIRTY]",
       "duration": 14
     },
     {
-      "views": 9429319,
+      "views": 10212005,
       "title": "교장쌤도 극찬을 남겨버린 역대급 학급 부스ㅋㅋ",
       "upload_year": "2026",
       "channel": "제로부터백까지",
       "duration": 36
     },
     {
-      "views": 8750522,
+      "views": 9239659,
+      "title": "처형직전 900m 밖에서 벌어진 일",
+      "upload_year": "2026",
+      "channel": "무비하우스",
+      "duration": 51
+    },
+    {
+      "views": 8974915,
       "title": "길 막고 돈 걷는 절에 우영우의 한마디",
       "upload_year": "2026",
       "channel": "꿀잼드라마",
       "duration": 145
     },
     {
-      "views": 8503406,
+      "views": 8838876,
       "title": "또 봐도 역대급인 홍현희 레전드 방송사고 ㅋㅋ",
       "upload_year": "2026",
       "channel": "이것좀봐!",
       "duration": 18
-    },
-    {
-      "views": 8291955,
-      "title": "처형직전 900m 밖에서 벌어진 일",
-      "upload_year": "2026",
-      "channel": "무비하우스",
-      "duration": 51
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.07,
+    "top1_share": 0.08,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
     "#천천히강렬하게",
-    "역대급",
+    "반응",
     "레전드",
     "천재",
     "정체",
-    "가는",
-    "#영화",
+    "묻자",
+    "보인",
+    "#유연석",
+    "#SBS",
     "#예능",
     "#shorts",
     "#탁재훈",
     "탁재훈이",
     "날린",
-    "TOP5",
     "흔한",
     "알바생들이",
     "추는",
     "'NEON'",
-    "댄스ㅋㅋ",
-    "교장쌤도"
+    "댄스ㅋㅋ"
   ],
   "channel_distribution": [
     {
@@ -79,6 +79,10 @@
       "count": 1
     },
     {
+      "channel": "무비하우스",
+      "count": 1
+    },
+    {
       "channel": "꿀잼드라마",
       "count": 1
     },
@@ -87,15 +91,7 @@
       "count": 1
     },
     {
-      "channel": "무비하우스",
-      "count": 1
-    },
-    {
       "channel": "무비썬",
-      "count": 1
-    },
-    {
-      "channel": "멜로컷",
       "count": 1
     },
     {
@@ -103,11 +99,15 @@
       "count": 1
     },
     {
-      "channel": "아이돌스토링",
+      "channel": "결정적한번",
       "count": 1
     },
     {
       "channel": "웃기숏",
+      "count": 1
+    },
+    {
+      "channel": "편집자가 참지못함",
       "count": 1
     }
   ],
