@@ -3,42 +3,42 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #예능, #shorts, 생기는, 방법, TOP5, 미친",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #shorts, #예능, 생기는, 이유, 방법, 랭킹",
   "top_videos_summary": [
     {
-      "views": 8503532,
+      "views": 8839868,
       "title": "또 봐도 역대급인 홍현희 레전드 방송사고 ㅋㅋ",
       "upload_year": "2026",
       "channel": "이것좀봐!",
       "duration": 18
     },
     {
-      "views": 7549414,
+      "views": 8016339,
       "title": "인생역전 대박 나기 전 생기는 일",
       "upload_year": "2026",
       "channel": "골방극장",
       "duration": 155
     },
     {
-      "views": 6219846,
+      "views": 6404670,
       "title": "이선민 곽범 미친 펀치라인",
       "upload_year": "2026",
       "channel": "예능요정",
       "duration": 32
     },
     {
-      "views": 5551212,
+      "views": 6068154,
       "title": "듣고 보니 틀린 말은 아닌데..?",
       "upload_year": "2026",
       "channel": "유머한입컷",
       "duration": 18
     },
     {
-      "views": 5510122,
-      "title": "대머리 이용해서 상대방 웃게 만들기",
+      "views": 5718305,
+      "title": "상대를 잘못 골랐다?! 🤣｜길벗아카데미 #Shorts",
       "upload_year": "2026",
-      "channel": "케슛슛",
-      "duration": 39
+      "channel": "선생님도 매월 시험보는 학원 Since 2005",
+      "duration": 26
     }
   ],
   "outlier_adjusted": {
@@ -48,17 +48,14 @@
     "note": ""
   },
   "trend_keywords": [
-    "#예능",
     "#shorts",
+    "#예능",
     "생기는",
-    "방법",
-    "TOP5",
-    "미친",
-    "웃게",
-    "만난",
     "이유",
-    "#스케치코미디",
+    "방법",
     "랭킹",
+    "남자",
+    "찍는",
     "봐도",
     "역대급인",
     "홍현희",
@@ -67,7 +64,10 @@
     "인생역전",
     "대박",
     "나기",
-    "이선민"
+    "이선민",
+    "곽범",
+    "미친",
+    "펀치라인"
   ],
   "channel_distribution": [
     {
@@ -87,19 +87,15 @@
       "count": 1
     },
     {
-      "channel": "케슛슛",
-      "count": 1
-    },
-    {
-      "channel": "먹구리",
-      "count": 1
-    },
-    {
       "channel": "선생님도 매월 시험보는 학원 Since 2005",
       "count": 1
     },
     {
-      "channel": "레전드씬",
+      "channel": "케슛슛",
+      "count": 1
+    },
+    {
+      "channel": "별쇼츠",
       "count": 1
     },
     {
@@ -107,7 +103,11 @@
       "count": 1
     },
     {
-      "channel": "별쇼츠",
+      "channel": "후딱한톨",
+      "count": 1
+    },
+    {
+      "channel": "엠빅뉴스",
       "count": 1
     }
   ],
