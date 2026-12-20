@@ -3,56 +3,54 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 엄마는, 엄마, 생기는, 만들, 있을까, Cut",
+  "formula": "카테고리 인기 shorts(n=48)에서 두드러진 소재/키워드: 엄마, 생기는, 만들, Cut, Off, Her",
   "top_videos_summary": [
     {
-      "views": 148856797,
+      "views": 153541513,
       "title": "I Cut Off Her Stuck Bracelet and Turned It Into a Silver Chain!",
       "upload_year": "2026",
       "channel": "Crafter Duck GARAGE",
       "duration": 180
     },
     {
-      "views": 11735421,
+      "views": 12093167,
       "title": "전설의 손 떠는 팬을 다시 만난 태연",
       "upload_year": "2026",
       "channel": "이거 어떻노",
       "duration": 17
     },
     {
-      "views": 9203454,
-      "title": "이게 바로 수신료의 가치구나.. #kbs #투어스 #연애의조건",
-      "upload_year": "2026",
-      "channel": "밍숭생숭 밍튜브",
-      "duration": 10
-    },
-    {
-      "views": 6132332,
+      "views": 6249943,
       "title": "심란한 지예은을 웃겨버린 프로 댄서 하객들",
       "upload_year": "2026",
       "channel": "케이팝있쥬?",
       "duration": 13
     },
     {
-      "views": 4978879,
+      "views": 5131968,
       "title": "근위마가 반했는데 끝까지 안만진 소녀",
       "upload_year": "2026",
       "channel": "하위 포식자",
       "duration": 24
+    },
+    {
+      "views": 4107674,
+      "title": "피 한 방울 안 섞여도 엄마는 엄마",
+      "upload_year": "2026",
+      "channel": "조감동",
+      "duration": 18
     }
   ],
   "outlier_adjusted": {
     "has_outlier": true,
-    "top1_share": 0.61,
-    "avg_views_excluding_top1": 2001235,
-    "note": "1위가 전체 조회수의 61% 차지 — 평균 왜곡."
+    "top1_share": 0.63,
+    "avg_views_excluding_top1": 1920033,
+    "note": "1위가 전체 조회수의 63% 차지 — 평균 왜곡."
   },
   "trend_keywords": [
-    "엄마는",
     "엄마",
     "생기는",
     "만들",
-    "있을까",
     "Cut",
     "Off",
     "Her",
@@ -67,7 +65,9 @@
     "전설의",
     "떠는",
     "팬을",
-    "다시"
+    "다시",
+    "만난",
+    "태연"
   ],
   "channel_distribution": [
     {
@@ -79,10 +79,6 @@
       "count": 1
     },
     {
-      "channel": "밍숭생숭 밍튜브",
-      "count": 1
-    },
-    {
       "channel": "케이팝있쥬?",
       "count": 1
     },
@@ -91,15 +87,15 @@
       "count": 1
     },
     {
-      "channel": "톡톡 힐링자판기",
-      "count": 1
-    },
-    {
       "channel": "조감동",
       "count": 1
     },
     {
-      "channel": "Capuchino7899",
+      "channel": "공간 탐닉 Space Tamnik",
+      "count": 1
+    },
+    {
+      "channel": "본또보",
       "count": 1
     },
     {
@@ -108,6 +104,10 @@
     },
     {
       "channel": "윤미라",
+      "count": 1
+    },
+    {
+      "channel": "결말뭐지",
       "count": 1
     }
   ],
