@@ -3,63 +3,53 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 만들, Cut, Off, Her, Stuck, Bracelet",
+  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 진짜, 만들, 20, December, 2026, 전설의",
   "top_videos_summary": [
     {
-      "views": 157725053,
-      "title": "I Cut Off Her Stuck Bracelet and Turned It Into a Silver Chain!",
-      "upload_year": "2026",
-      "channel": "Crafter Duck GARAGE",
-      "duration": 180
-    },
-    {
-      "views": 19277125,
+      "views": 27473686,
       "title": "20 December 2026",
       "upload_year": "2026",
       "channel": "አንድ ለናቱ ",
       "duration": 98
     },
     {
-      "views": 12430604,
+      "views": 12595651,
       "title": "전설의 손 떠는 팬을 다시 만난 태연",
       "upload_year": "2026",
       "channel": "이거 어떻노",
       "duration": 17
     },
     {
-      "views": 6298211,
+      "views": 6326845,
       "title": "심란한 지예은을 웃겨버린 프로 댄서 하객들",
       "upload_year": "2026",
       "channel": "케이팝있쥬?",
       "duration": 13
     },
     {
-      "views": 5268956,
-      "title": "근위마가 반했는데 끝까지 안만진 소녀",
+      "views": 4441358,
+      "title": "피 한 방울 안 섞여도 엄마는 엄마",
       "upload_year": "2026",
-      "channel": "하위 포식자",
-      "duration": 24
+      "channel": "조감동",
+      "duration": 18
+    },
+    {
+      "views": 4213542,
+      "title": "제주도에서 센베를 주문하면 생기는 일",
+      "upload_year": "2026",
+      "channel": "공간 탐닉 Space Tamnik",
+      "duration": 41
     }
   ],
   "outlier_adjusted": {
-    "has_outlier": true,
-    "top1_share": 0.6,
-    "avg_views_excluding_top1": 2312503,
-    "note": "1위가 전체 조회수의 60% 차지 — 평균 왜곡."
+    "has_outlier": false,
+    "top1_share": 0.25,
+    "avg_views_excluding_top1": null,
+    "note": ""
   },
   "trend_keywords": [
+    "진짜",
     "만들",
-    "Cut",
-    "Off",
-    "Her",
-    "Stuck",
-    "Bracelet",
-    "and",
-    "Turned",
-    "It",
-    "Into",
-    "Silver",
-    "Chain",
     "20",
     "December",
     "2026",
@@ -67,13 +57,19 @@
     "떠는",
     "팬을",
     "다시",
-    "만난"
+    "만난",
+    "태연",
+    "심란한",
+    "지예은을",
+    "웃겨버린",
+    "프로",
+    "댄서",
+    "하객들",
+    "방울",
+    "섞여도",
+    "엄마는"
   ],
   "channel_distribution": [
-    {
-      "channel": "Crafter Duck GARAGE",
-      "count": 1
-    },
     {
       "channel": "አንድ ለናቱ ",
       "count": 1
@@ -84,10 +80,6 @@
     },
     {
       "channel": "케이팝있쥬?",
-      "count": 1
-    },
-    {
-      "channel": "하위 포식자",
       "count": 1
     },
     {
@@ -103,11 +95,19 @@
       "count": 1
     },
     {
+      "channel": "너에게",
+      "count": 1
+    },
+    {
       "channel": "이슈스푼",
       "count": 1
     },
     {
-      "channel": "너에게",
+      "channel": "펫스타일리스트 미누MINU",
+      "count": 1
+    },
+    {
+      "channel": "빵실베이킹 BBangsil",
       "count": 1
     }
   ],
