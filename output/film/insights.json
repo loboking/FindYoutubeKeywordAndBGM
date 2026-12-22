@@ -3,57 +3,56 @@
   "niche": "영화/애니",
   "slug": "film",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, 남자, 천재, 정체, 무시한",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, 정체, 남자, 천재, 최후",
   "top_videos_summary": [
     {
-      "views": 9240807,
+      "views": 9685233,
       "title": "처형직전 900m 밖에서 벌어진 일",
       "upload_year": "2026",
       "channel": "무비하우스",
       "duration": 51
     },
     {
-      "views": 8975240,
+      "views": 9146991,
       "title": "길 막고 돈 걷는 절에 우영우의 한마디",
       "upload_year": "2026",
       "channel": "꿀잼드라마",
       "duration": 145
     },
     {
-      "views": 7602204,
+      "views": 7708457,
       "title": "아내에게 숨긴 천재 아들의 정체",
       "upload_year": "2026",
       "channel": "무비썬",
       "duration": 104
     },
     {
-      "views": 6923680,
-      "title": "육성회비 안 내면 때리던 선생들의 진짜 속셈  #천천히강렬하게",
+      "views": 7328145,
+      "title": "반장 때린 중학생이 알게 된 그의 정체",
       "upload_year": "2026",
-      "channel": "멜로컷",
-      "duration": 55
+      "channel": "시네마",
+      "duration": 152
     },
     {
-      "views": 6404670,
-      "title": "이선민 곽범 미친 펀치라인",
+      "views": 6012161,
+      "title": "조선의 황제를 무시한 일본군 대좌의 최후 | #미스터션샤인 #김남희",
       "upload_year": "2026",
-      "channel": "예능요정",
-      "duration": 32
+      "channel": "편집자가 참지못함",
+      "duration": 124
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.06,
+    "top1_share": 0.07,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
     "#천천히강렬하게",
+    "정체",
     "남자",
     "천재",
-    "정체",
-    "무시한",
     "최후",
     "가는",
     "#영화",
@@ -62,12 +61,13 @@
     "닥터",
     "갑자기",
     "공유",
+    "차승원",
     "생긴",
+    "욕먹는",
     "처형직전",
     "900m",
     "밖에서",
-    "벌어진",
-    "막고"
+    "벌어진"
   ],
   "channel_distribution": [
     {
@@ -83,19 +83,7 @@
       "count": 1
     },
     {
-      "channel": "멜로컷",
-      "count": 1
-    },
-    {
-      "channel": "예능요정",
-      "count": 1
-    },
-    {
       "channel": "시네마",
-      "count": 1
-    },
-    {
-      "channel": "결정적한번",
       "count": 1
     },
     {
@@ -103,11 +91,23 @@
       "count": 1
     },
     {
-      "channel": "케슛슛",
+      "channel": "암기왕",
       "count": 1
     },
     {
-      "channel": "암기왕",
+      "channel": "아워무비",
+      "count": 1
+    },
+    {
+      "channel": "라마의드라마",
+      "count": 1
+    },
+    {
+      "channel": "따따무비",
+      "count": 1
+    },
+    {
+      "channel": "반전시네마",
       "count": 1
     }
   ],
