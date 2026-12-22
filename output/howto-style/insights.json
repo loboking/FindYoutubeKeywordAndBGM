@@ -3,53 +3,51 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=48)에서 두드러진 소재/키워드: 엄마, 생기는, 만들, Cut, Off, Her",
+  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 만들, Cut, Off, Her, Stuck, Bracelet",
   "top_videos_summary": [
     {
-      "views": 153541513,
+      "views": 157725053,
       "title": "I Cut Off Her Stuck Bracelet and Turned It Into a Silver Chain!",
       "upload_year": "2026",
       "channel": "Crafter Duck GARAGE",
       "duration": 180
     },
     {
-      "views": 12093167,
+      "views": 19277125,
+      "title": "20 December 2026",
+      "upload_year": "2026",
+      "channel": "አንድ ለናቱ ",
+      "duration": 98
+    },
+    {
+      "views": 12430604,
       "title": "전설의 손 떠는 팬을 다시 만난 태연",
       "upload_year": "2026",
       "channel": "이거 어떻노",
       "duration": 17
     },
     {
-      "views": 6249943,
+      "views": 6298211,
       "title": "심란한 지예은을 웃겨버린 프로 댄서 하객들",
       "upload_year": "2026",
       "channel": "케이팝있쥬?",
       "duration": 13
     },
     {
-      "views": 5131968,
+      "views": 5268956,
       "title": "근위마가 반했는데 끝까지 안만진 소녀",
       "upload_year": "2026",
       "channel": "하위 포식자",
       "duration": 24
-    },
-    {
-      "views": 4107674,
-      "title": "피 한 방울 안 섞여도 엄마는 엄마",
-      "upload_year": "2026",
-      "channel": "조감동",
-      "duration": 18
     }
   ],
   "outlier_adjusted": {
     "has_outlier": true,
-    "top1_share": 0.63,
-    "avg_views_excluding_top1": 1920033,
-    "note": "1위가 전체 조회수의 63% 차지 — 평균 왜곡."
+    "top1_share": 0.6,
+    "avg_views_excluding_top1": 2312503,
+    "note": "1위가 전체 조회수의 60% 차지 — 평균 왜곡."
   },
   "trend_keywords": [
-    "엄마",
-    "생기는",
     "만들",
     "Cut",
     "Off",
@@ -62,16 +60,22 @@
     "Into",
     "Silver",
     "Chain",
+    "20",
+    "December",
+    "2026",
     "전설의",
     "떠는",
     "팬을",
     "다시",
-    "만난",
-    "태연"
+    "만난"
   ],
   "channel_distribution": [
     {
       "channel": "Crafter Duck GARAGE",
+      "count": 1
+    },
+    {
+      "channel": "አንድ ለናቱ ",
       "count": 1
     },
     {
@@ -103,11 +107,7 @@
       "count": 1
     },
     {
-      "channel": "윤미라",
-      "count": 1
-    },
-    {
-      "channel": "결말뭐지",
+      "channel": "너에게",
       "count": 1
     }
   ],
