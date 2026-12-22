@@ -3,73 +3,77 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, #shorts, 레전드, 천재, 정체",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, 정체, #천천히강렬하게, #shorts, 천재, #유연석",
   "top_videos_summary": [
     {
-      "views": 16508155,
+      "views": 40123535,
+      "title": "#komedi 😳👏",
+      "upload_year": "2026",
+      "channel": "Cebrail Cengiz",
+      "duration": 16
+    },
+    {
+      "views": 17262307,
       "title": "흔한 알바생들이 추는 'NEON' 댄스ㅋㅋ",
       "upload_year": "2026",
       "channel": "플러티 [FLIRTY]",
       "duration": 14
     },
     {
-      "views": 10609664,
+      "views": 10865082,
       "title": "교장쌤도 극찬을 남겨버린 역대급 학급 부스ㅋㅋ",
       "upload_year": "2026",
       "channel": "제로부터백까지",
       "duration": 36
     },
     {
-      "views": 9684242,
+      "views": 9939480,
       "title": "처형직전 900m 밖에서 벌어진 일",
       "upload_year": "2026",
       "channel": "무비하우스",
       "duration": 51
     },
     {
-      "views": 9285840,
-      "title": "또 봐도 역대급인 홍현희 레전드 방송사고 ㅋㅋ",
+      "views": 8180617,
+      "title": "반장 때린 중학생이 알게 된 그의 정체",
       "upload_year": "2026",
-      "channel": "이것좀봐!",
-      "duration": 18
-    },
-    {
-      "views": 7708457,
-      "title": "아내에게 숨긴 천재 아들의 정체",
-      "upload_year": "2026",
-      "channel": "무비썬",
-      "duration": 104
+      "channel": "시네마",
+      "duration": 152
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.08,
+    "top1_share": 0.18,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
+    "정체",
     "#천천히강렬하게",
     "#shorts",
-    "레전드",
     "천재",
-    "정체",
     "#유연석",
-    "#SBS",
+    "절대",
     "#예능",
-    "반응",
-    "날린",
-    "무대",
-    "TOP5",
+    "vs",
+    "#아일릿",
     "생긴",
+    "#komedi",
     "흔한",
     "알바생들이",
     "추는",
     "'NEON'",
     "댄스ㅋㅋ",
-    "교장쌤도"
+    "교장쌤도",
+    "극찬을",
+    "남겨버린"
   ],
   "channel_distribution": [
+    {
+      "channel": "Cebrail Cengiz",
+      "count": 1
+    },
     {
       "channel": "플러티 [FLIRTY]",
       "count": 1
@@ -83,15 +87,11 @@
       "count": 1
     },
     {
-      "channel": "이것좀봐!",
+      "channel": "시네마",
       "count": 1
     },
     {
       "channel": "무비썬",
-      "count": 1
-    },
-    {
-      "channel": "시네마",
       "count": 1
     },
     {
@@ -103,11 +103,11 @@
       "count": 1
     },
     {
-      "channel": "아이돌스토링",
+      "channel": "아워무비",
       "count": 1
     },
     {
-      "channel": "아워무비",
+      "channel": "라마의드라마",
       "count": 1
     }
   ],
