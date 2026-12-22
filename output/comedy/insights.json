@@ -3,79 +3,79 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: TOP5, #shorts, 레전드, #예능, 너무, 이걸",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #shorts, TOP5, 레전드, #예능, 천재, 너무",
   "top_videos_summary": [
     {
-      "views": 9285840,
+      "views": 40123535,
+      "title": "#komedi 😳👏",
+      "upload_year": "2026",
+      "channel": "Cebrail Cengiz",
+      "duration": 16
+    },
+    {
+      "views": 9725944,
       "title": "또 봐도 역대급인 홍현희 레전드 방송사고 ㅋㅋ",
       "upload_year": "2026",
       "channel": "이것좀봐!",
       "duration": 18
     },
     {
-      "views": 6607617,
-      "title": "이선민 곽범 미친 펀치라인",
-      "upload_year": "2026",
-      "channel": "예능요정",
-      "duration": 32
-    },
-    {
-      "views": 6515858,
+      "views": 6845071,
       "title": "상대를 잘못 골랐다?! 🤣｜길벗아카데미 #Shorts",
       "upload_year": "2026",
       "channel": "선생님도 매월 시험보는 학원 Since 2005",
       "duration": 26
     },
     {
-      "views": 6334769,
+      "views": 6557921,
       "title": "듣고 보니 틀린 말은 아닌데..?",
       "upload_year": "2026",
       "channel": "유머한입컷",
       "duration": 18
     },
     {
-      "views": 5205972,
-      "title": "POV : 월급별 직원 실수 했을 때",
+      "views": 4924656,
+      "title": "옛날 사람 테스트에 꼼짝없이 털려버림ㅋㅋ",
       "upload_year": "2026",
-      "channel": "별쇼츠",
-      "duration": 16
+      "channel": "후딱한톨",
+      "duration": 23
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.07,
+    "top1_share": 0.24,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "TOP5",
     "#shorts",
+    "TOP5",
     "레전드",
     "#예능",
+    "천재",
     "너무",
-    "이걸",
     "방법",
-    "남자",
     "#스케치코미디",
     "이유",
+    "랭킹",
+    "#komedi",
     "봐도",
     "역대급인",
     "홍현희",
     "방송사고",
-    "이선민",
-    "곽범",
-    "미친",
-    "펀치라인",
     "#Shorts",
-    "상대를"
+    "상대를",
+    "잘못",
+    "골랐다",
+    "｜길벗아카데미"
   ],
   "channel_distribution": [
     {
-      "channel": "이것좀봐!",
+      "channel": "Cebrail Cengiz",
       "count": 1
     },
     {
-      "channel": "예능요정",
+      "channel": "이것좀봐!",
       "count": 1
     },
     {
@@ -84,10 +84,6 @@
     },
     {
       "channel": "유머한입컷",
-      "count": 1
-    },
-    {
-      "channel": "별쇼츠",
       "count": 1
     },
     {
@@ -99,7 +95,7 @@
       "count": 1
     },
     {
-      "channel": "반전시네마",
+      "channel": "모아모아",
       "count": 1
     },
     {
@@ -107,7 +103,11 @@
       "count": 1
     },
     {
-      "channel": "곰곰무비",
+      "channel": "KBS 한국방송",
+      "count": 1
+    },
+    {
+      "channel": "드라마보는 남자",
       "count": 1
     }
   ],
