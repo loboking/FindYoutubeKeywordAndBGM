@@ -3,42 +3,42 @@
   "niche": "영화/애니",
   "slug": "film",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, 정체, 남자, 천재, 최후",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, 정체, 최후, 생긴, 천재",
   "top_videos_summary": [
     {
-      "views": 9685233,
+      "views": 9939803,
       "title": "처형직전 900m 밖에서 벌어진 일",
       "upload_year": "2026",
       "channel": "무비하우스",
       "duration": 51
     },
     {
-      "views": 9146991,
-      "title": "길 막고 돈 걷는 절에 우영우의 한마디",
-      "upload_year": "2026",
-      "channel": "꿀잼드라마",
-      "duration": 145
-    },
-    {
-      "views": 7708457,
-      "title": "아내에게 숨긴 천재 아들의 정체",
-      "upload_year": "2026",
-      "channel": "무비썬",
-      "duration": 104
-    },
-    {
-      "views": 7328145,
+      "views": 8183477,
       "title": "반장 때린 중학생이 알게 된 그의 정체",
       "upload_year": "2026",
       "channel": "시네마",
       "duration": 152
     },
     {
-      "views": 6012161,
+      "views": 7765027,
+      "title": "아내에게 숨긴 천재 아들의 정체",
+      "upload_year": "2026",
+      "channel": "무비썬",
+      "duration": 104
+    },
+    {
+      "views": 6269415,
       "title": "조선의 황제를 무시한 일본군 대좌의 최후 | #미스터션샤인 #김남희",
       "upload_year": "2026",
       "channel": "편집자가 참지못함",
       "duration": 124
+    },
+    {
+      "views": 5715847,
+      "title": "아픈 여자친구 버리고 가는 찌질남의 마지막 모습 #낭만닥터김사부 #김사부 #한석규 #유연석 #서현진 #변우민",
+      "upload_year": "2026",
+      "channel": "아워무비",
+      "duration": 179
     }
   ],
   "outlier_adjusted": {
@@ -51,23 +51,23 @@
     "이유",
     "#천천히강렬하게",
     "정체",
-    "남자",
-    "천재",
     "최후",
-    "가는",
-    "#영화",
-    "#마블",
-    "#shorts",
-    "닥터",
-    "갑자기",
-    "공유",
-    "차승원",
     "생긴",
-    "욕먹는",
+    "천재",
+    "#영화",
+    "#shorts",
+    "#마블",
+    "vs",
+    "방법",
+    "공유",
+    "남자",
+    "#숏드라마",
+    "신이",
     "처형직전",
     "900m",
     "밖에서",
-    "벌어진"
+    "벌어진",
+    "반장"
   ],
   "channel_distribution": [
     {
@@ -75,7 +75,7 @@
       "count": 1
     },
     {
-      "channel": "꿀잼드라마",
+      "channel": "시네마",
       "count": 1
     },
     {
@@ -83,15 +83,7 @@
       "count": 1
     },
     {
-      "channel": "시네마",
-      "count": 1
-    },
-    {
       "channel": "편집자가 참지못함",
-      "count": 1
-    },
-    {
-      "channel": "암기왕",
       "count": 1
     },
     {
@@ -107,7 +99,15 @@
       "count": 1
     },
     {
-      "channel": "반전시네마",
+      "channel": "멜로컷",
+      "count": 1
+    },
+    {
+      "channel": "단골예능",
+      "count": 1
+    },
+    {
+      "channel": "행복영화관",
       "count": 1
     }
   ],
