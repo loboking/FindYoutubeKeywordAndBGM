@@ -3,47 +3,47 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=45)에서 두드러진 소재/키워드: 아이폰, 듀오, 삼성, AI, vs, 로봇",
+  "formula": "카테고리 인기 shorts(n=45)에서 두드러진 소재/키워드: 아이폰, 듀오, 삼성, AI, vs, RTX",
   "top_videos_summary": [
     {
-      "views": 21569946,
+      "views": 21752991,
       "title": "Samsung vs iPhone",
       "upload_year": "2026",
       "channel": "Marvin Blend 2",
       "duration": 30
     },
     {
-      "views": 7627729,
+      "views": 7672254,
       "title": "천재들이 개발한 휴대폰 꿀템 4가지 ㄷㄷ",
       "upload_year": "2026",
       "channel": "그래서리뷰",
       "duration": 40
     },
     {
-      "views": 4743921,
+      "views": 4837601,
       "title": "핸드폰별 배터리 닳는 체감속도ㄷㄷ",
       "upload_year": "2026",
       "channel": "고봉밥",
       "duration": 23
     },
     {
-      "views": 3469453,
+      "views": 3483138,
       "title": "아이폰 듀오 사태를 지켜보던 삼성",
       "upload_year": "2026",
       "channel": "흥미로운 30초",
       "duration": 28
     },
     {
-      "views": 1647652,
-      "title": "로봇 역사상 가장 낭만적인 서버종료..",
+      "views": 1798292,
+      "title": "ASUS Z790 AYW GAMING PC Build! Intel i5-14600KF + GALAX RTX 5070🔥 #gaming #pcbuild #intel",
       "upload_year": "2026",
-      "channel": "따봉햄찌",
-      "duration": 54
+      "channel": "PC BUILD~USA",
+      "duration": 178
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.37,
+    "top1_share": 0.36,
     "avg_views_excluding_top1": null,
     "note": ""
   },
@@ -53,21 +53,21 @@
     "삼성",
     "AI",
     "vs",
-    "로봇",
     "RTX",
+    "로봇",
     "몬스터겔",
     "갤럭시",
     "모르는",
     "기능",
     "진짜",
+    "할까",
     "Samsung",
     "iPhone",
     "천재들이",
     "개발한",
     "휴대폰",
     "꿀템",
-    "4가지",
-    "핸드폰별"
+    "4가지"
   ],
   "channel_distribution": [
     {
@@ -87,6 +87,10 @@
       "count": 1
     },
     {
+      "channel": "PC BUILD~USA",
+      "count": 1
+    },
+    {
       "channel": "따봉햄찌",
       "count": 1
     },
@@ -95,19 +99,15 @@
       "count": 1
     },
     {
-      "channel": "PC BUILD~USA",
-      "count": 1
-    },
-    {
       "channel": "둥근 지구볼",
       "count": 1
     },
     {
-      "channel": "국밥먹던도령",
+      "channel": "모든지식",
       "count": 1
     },
     {
-      "channel": "모든지식",
+      "channel": "국밥먹던도령",
       "count": 1
     }
   ],
