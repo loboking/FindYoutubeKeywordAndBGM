@@ -3,47 +3,47 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, 정체, #천천히강렬하게, #shorts, 천재, #유연석",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, 정체, #천천히강렬하게, vs, TOP5, #아일릿",
   "top_videos_summary": [
     {
-      "views": 40123535,
-      "title": "#komedi 😳👏",
+      "views": 28428086,
+      "title": "#funny ✌️🙏",
       "upload_year": "2026",
-      "channel": "Cebrail Cengiz",
+      "channel": "Mehmet Cula ",
       "duration": 16
     },
     {
-      "views": 17262307,
-      "title": "흔한 알바생들이 추는 'NEON' 댄스ㅋㅋ",
-      "upload_year": "2026",
-      "channel": "플러티 [FLIRTY]",
-      "duration": 14
-    },
-    {
-      "views": 10865082,
+      "views": 11142295,
       "title": "교장쌤도 극찬을 남겨버린 역대급 학급 부스ㅋㅋ",
       "upload_year": "2026",
       "channel": "제로부터백까지",
       "duration": 36
     },
     {
-      "views": 9939480,
+      "views": 10015602,
       "title": "처형직전 900m 밖에서 벌어진 일",
       "upload_year": "2026",
       "channel": "무비하우스",
       "duration": 51
     },
     {
-      "views": 8180617,
+      "views": 8514577,
       "title": "반장 때린 중학생이 알게 된 그의 정체",
       "upload_year": "2026",
       "channel": "시네마",
       "duration": 152
+    },
+    {
+      "views": 7877770,
+      "title": "아내에게 숨긴 천재 아들의 정체",
+      "upload_year": "2026",
+      "channel": "무비썬",
+      "duration": 104
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.18,
+    "top1_share": 0.15,
     "avg_views_excluding_top1": null,
     "note": ""
   },
@@ -51,31 +51,27 @@
     "이유",
     "정체",
     "#천천히강렬하게",
-    "#shorts",
-    "천재",
-    "#유연석",
-    "절대",
-    "#예능",
     "vs",
+    "TOP5",
     "#아일릿",
-    "생긴",
-    "#komedi",
-    "흔한",
-    "알바생들이",
-    "추는",
-    "'NEON'",
-    "댄스ㅋㅋ",
+    "고죠",
+    "#funny",
     "교장쌤도",
     "극찬을",
-    "남겨버린"
+    "남겨버린",
+    "역대급",
+    "학급",
+    "부스ㅋㅋ",
+    "처형직전",
+    "900m",
+    "밖에서",
+    "벌어진",
+    "반장",
+    "때린"
   ],
   "channel_distribution": [
     {
-      "channel": "Cebrail Cengiz",
-      "count": 1
-    },
-    {
-      "channel": "플러티 [FLIRTY]",
+      "channel": "Mehmet Cula ",
       "count": 1
     },
     {
@@ -95,11 +91,7 @@
       "count": 1
     },
     {
-      "channel": "편집자가 참지못함",
-      "count": 1
-    },
-    {
-      "channel": "웃기숏",
+      "channel": "대파민",
       "count": 1
     },
     {
@@ -107,7 +99,15 @@
       "count": 1
     },
     {
+      "channel": "멜로컷",
+      "count": 1
+    },
+    {
       "channel": "라마의드라마",
+      "count": 1
+    },
+    {
+      "channel": "모아모아",
       "count": 1
     }
   ],
