@@ -3,71 +3,71 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #shorts, TOP5, 레전드, #예능, 천재, 너무",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #예능, TOP5, #shorts, 개그, 이유, 레전드",
   "top_videos_summary": [
     {
-      "views": 40123535,
+      "views": 45319919,
       "title": "#komedi 😳👏",
       "upload_year": "2026",
       "channel": "Cebrail Cengiz",
       "duration": 16
     },
     {
-      "views": 9725944,
+      "views": 10067935,
       "title": "또 봐도 역대급인 홍현희 레전드 방송사고 ㅋㅋ",
       "upload_year": "2026",
       "channel": "이것좀봐!",
       "duration": 18
     },
     {
-      "views": 6845071,
-      "title": "상대를 잘못 골랐다?! 🤣｜길벗아카데미 #Shorts",
-      "upload_year": "2026",
-      "channel": "선생님도 매월 시험보는 학원 Since 2005",
-      "duration": 26
-    },
-    {
-      "views": 6557921,
+      "views": 6793981,
       "title": "듣고 보니 틀린 말은 아닌데..?",
       "upload_year": "2026",
       "channel": "유머한입컷",
       "duration": 18
     },
     {
-      "views": 4924656,
-      "title": "옛날 사람 테스트에 꼼짝없이 털려버림ㅋㅋ",
+      "views": 5223876,
+      "title": "황정민에 이은 광수의 2차 억제기",
       "upload_year": "2026",
-      "channel": "후딱한톨",
-      "duration": 23
+      "channel": "모아모아",
+      "duration": 158
+    },
+    {
+      "views": 4981901,
+      "title": "야구에 모든 능력치를 올인하면 생기는 일",
+      "upload_year": "2026",
+      "channel": "엠빅뉴스",
+      "duration": 42
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.24,
+    "top1_share": 0.27,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "#shorts",
-    "TOP5",
-    "레전드",
     "#예능",
-    "천재",
-    "너무",
-    "방법",
-    "#스케치코미디",
+    "TOP5",
+    "#shorts",
+    "개그",
     "이유",
-    "랭킹",
+    "레전드",
+    "생기는",
+    "너무",
+    "아버지가",
+    "만난",
+    "#스케치코미디",
     "#komedi",
     "봐도",
     "역대급인",
     "홍현희",
     "방송사고",
-    "#Shorts",
-    "상대를",
-    "잘못",
-    "골랐다",
-    "｜길벗아카데미"
+    "듣고",
+    "보니",
+    "틀린",
+    "말은"
   ],
   "channel_distribution": [
     {
@@ -79,19 +79,7 @@
       "count": 1
     },
     {
-      "channel": "선생님도 매월 시험보는 학원 Since 2005",
-      "count": 1
-    },
-    {
       "channel": "유머한입컷",
-      "count": 1
-    },
-    {
-      "channel": "후딱한톨",
-      "count": 1
-    },
-    {
-      "channel": "엠빅뉴스",
       "count": 1
     },
     {
@@ -99,15 +87,27 @@
       "count": 1
     },
     {
+      "channel": "엠빅뉴스",
+      "count": 1
+    },
+    {
       "channel": "단골예능",
       "count": 1
     },
     {
-      "channel": "KBS 한국방송",
+      "channel": "예짜르트",
       "count": 1
     },
     {
       "channel": "드라마보는 남자",
+      "count": 1
+    },
+    {
+      "channel": "명작 극장",
+      "count": 1
+    },
+    {
+      "channel": "돌발현장",
       "count": 1
     }
   ],
