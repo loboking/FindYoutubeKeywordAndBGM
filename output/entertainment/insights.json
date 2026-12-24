@@ -3,42 +3,42 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, 정체, #천천히강렬하게, vs, TOP5, #아일릿",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, #funny, 처형직전, 900m, 밖에서",
   "top_videos_summary": [
     {
-      "views": 28428086,
+      "views": 33621363,
       "title": "#funny ✌️🙏",
       "upload_year": "2026",
       "channel": "Mehmet Cula ",
       "duration": 16
     },
     {
-      "views": 11142295,
-      "title": "교장쌤도 극찬을 남겨버린 역대급 학급 부스ㅋㅋ",
+      "views": 29391030,
+      "title": "猫の上に着地したモモンガの運命は…!?🐱😱",
       "upload_year": "2026",
-      "channel": "제로부터백까지",
-      "duration": 36
+      "channel": "デスケバース",
+      "duration": 23
     },
     {
-      "views": 10015602,
+      "views": 10240369,
       "title": "처형직전 900m 밖에서 벌어진 일",
       "upload_year": "2026",
       "channel": "무비하우스",
       "duration": 51
     },
     {
-      "views": 8514577,
+      "views": 8648995,
       "title": "반장 때린 중학생이 알게 된 그의 정체",
       "upload_year": "2026",
       "channel": "시네마",
       "duration": 152
     },
     {
-      "views": 7877770,
-      "title": "아내에게 숨긴 천재 아들의 정체",
+      "views": 6685870,
+      "title": "갑자기나온 BAD춤에 난리난 아미들?!",
       "upload_year": "2026",
-      "channel": "무비썬",
-      "duration": 104
+      "channel": "대파민",
+      "duration": 15
     }
   ],
   "outlier_adjusted": {
@@ -49,25 +49,25 @@
   },
   "trend_keywords": [
     "이유",
-    "정체",
     "#천천히강렬하게",
-    "vs",
-    "TOP5",
-    "#아일릿",
-    "고죠",
     "#funny",
-    "교장쌤도",
-    "극찬을",
-    "남겨버린",
-    "역대급",
-    "학급",
-    "부스ㅋㅋ",
     "처형직전",
     "900m",
     "밖에서",
     "벌어진",
     "반장",
-    "때린"
+    "때린",
+    "중학생이",
+    "알게",
+    "그의",
+    "정체",
+    "갑자기나온",
+    "BAD춤에",
+    "난리난",
+    "아미들",
+    "#낭만닥터김사부",
+    "#김사부",
+    "#한석규"
   ],
   "channel_distribution": [
     {
@@ -75,7 +75,7 @@
       "count": 1
     },
     {
-      "channel": "제로부터백까지",
+      "channel": "デスケバース",
       "count": 1
     },
     {
@@ -84,10 +84,6 @@
     },
     {
       "channel": "시네마",
-      "count": 1
-    },
-    {
-      "channel": "무비썬",
       "count": 1
     },
     {
@@ -103,11 +99,15 @@
       "count": 1
     },
     {
+      "channel": "모아모아",
+      "count": 1
+    },
+    {
       "channel": "라마의드라마",
       "count": 1
     },
     {
-      "channel": "모아모아",
+      "channel": "예짜르트",
       "count": 1
     }
   ],
