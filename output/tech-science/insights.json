@@ -3,47 +3,47 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=45)에서 두드러진 소재/키워드: 아이폰, 듀오, 삼성, AI, vs, RTX",
+  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 아이폰, 듀오, 삼성, 갤럭시, vs, iPhone",
   "top_videos_summary": [
     {
-      "views": 21752991,
+      "views": 21883353,
       "title": "Samsung vs iPhone",
       "upload_year": "2026",
       "channel": "Marvin Blend 2",
       "duration": 30
     },
     {
-      "views": 7672254,
+      "views": 7769131,
+      "title": "Ranking Best iPhone Duo Screen Cracking Moments",
+      "upload_year": "2026",
+      "channel": "Joy Ranking ",
+      "duration": 49
+    },
+    {
+      "views": 7711672,
       "title": "천재들이 개발한 휴대폰 꿀템 4가지 ㄷㄷ",
       "upload_year": "2026",
       "channel": "그래서리뷰",
       "duration": 40
     },
     {
-      "views": 4837601,
+      "views": 4894979,
       "title": "핸드폰별 배터리 닳는 체감속도ㄷㄷ",
       "upload_year": "2026",
       "channel": "고봉밥",
       "duration": 23
     },
     {
-      "views": 3483138,
+      "views": 3494242,
       "title": "아이폰 듀오 사태를 지켜보던 삼성",
       "upload_year": "2026",
       "channel": "흥미로운 30초",
       "duration": 28
-    },
-    {
-      "views": 1798292,
-      "title": "ASUS Z790 AYW GAMING PC Build! Intel i5-14600KF + GALAX RTX 5070🔥 #gaming #pcbuild #intel",
-      "upload_year": "2026",
-      "channel": "PC BUILD~USA",
-      "duration": 178
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.36,
+    "top1_share": 0.32,
     "avg_views_excluding_top1": null,
     "note": ""
   },
@@ -51,27 +51,31 @@
     "아이폰",
     "듀오",
     "삼성",
-    "AI",
+    "갤럭시",
     "vs",
+    "iPhone",
     "RTX",
     "로봇",
+    "방법",
     "몬스터겔",
-    "갤럭시",
+    "AI",
     "모르는",
     "기능",
+    "3가지",
+    "이유",
     "진짜",
-    "할까",
+    "너무",
     "Samsung",
-    "iPhone",
-    "천재들이",
-    "개발한",
-    "휴대폰",
-    "꿀템",
-    "4가지"
+    "Ranking",
+    "Best"
   ],
   "channel_distribution": [
     {
       "channel": "Marvin Blend 2",
+      "count": 1
+    },
+    {
+      "channel": "Joy Ranking ",
       "count": 1
     },
     {
@@ -92,10 +96,6 @@
     },
     {
       "channel": "따봉햄찌",
-      "count": 1
-    },
-    {
-      "channel": "이강민의 잡지사",
       "count": 1
     },
     {
