@@ -3,47 +3,47 @@
   "niche": "영화/애니",
   "slug": "film",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, 정체, 천재, 무시한, 최후",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, 정체, 스포주의, vs, 레전드",
   "top_videos_summary": [
     {
-      "views": 15445875,
+      "views": 29391030,
       "title": "猫の上に着地したモモンガの運命は…!?🐱😱",
       "upload_year": "2026",
       "channel": "デスケバース",
       "duration": 23
     },
     {
-      "views": 10015602,
+      "views": 10240369,
       "title": "처형직전 900m 밖에서 벌어진 일",
       "upload_year": "2026",
       "channel": "무비하우스",
       "duration": 51
     },
     {
-      "views": 8514577,
+      "views": 8648995,
       "title": "반장 때린 중학생이 알게 된 그의 정체",
       "upload_year": "2026",
       "channel": "시네마",
       "duration": 152
     },
     {
-      "views": 7877770,
+      "views": 7988302,
       "title": "아내에게 숨긴 천재 아들의 정체",
       "upload_year": "2026",
       "channel": "무비썬",
       "duration": 104
     },
     {
-      "views": 6373374,
-      "title": "조선의 황제를 무시한 일본군 대좌의 최후 | #미스터션샤인 #김남희",
+      "views": 5908212,
+      "title": "아픈 여자친구 버리고 가는 찌질남의 마지막 모습 #낭만닥터김사부 #김사부 #한석규 #유연석 #서현진 #변우민",
       "upload_year": "2026",
-      "channel": "편집자가 참지못함",
-      "duration": 124
+      "channel": "아워무비",
+      "duration": 179
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.1,
+    "top1_share": 0.17,
     "avg_views_excluding_top1": null,
     "note": ""
   },
@@ -51,23 +51,23 @@
     "이유",
     "#천천히강렬하게",
     "정체",
-    "천재",
-    "무시한",
-    "최후",
-    "#예능",
-    "개그",
-    "#마블",
-    "닥터",
+    "스포주의",
     "vs",
-    "신이",
+    "레전드",
+    "#넷플릭스",
+    "고죠",
     "끝에",
     "TOP5",
-    "고죠",
-    "도둑으로",
+    "둠스데이",
     "처형직전",
     "900m",
     "밖에서",
-    "벌어진"
+    "벌어진",
+    "반장",
+    "때린",
+    "중학생이",
+    "알게",
+    "그의"
   ],
   "channel_distribution": [
     {
@@ -87,10 +87,6 @@
       "count": 1
     },
     {
-      "channel": "편집자가 참지못함",
-      "count": 1
-    },
-    {
       "channel": "아워무비",
       "count": 1
     },
@@ -103,11 +99,15 @@
       "count": 1
     },
     {
-      "channel": "단골예능",
+      "channel": "예짜르트",
       "count": 1
     },
     {
-      "channel": "예짜르트",
+      "channel": "최순간",
+      "count": 1
+    },
+    {
+      "channel": "행복영화관",
       "count": 1
     }
   ],
