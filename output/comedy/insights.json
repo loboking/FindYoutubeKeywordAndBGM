@@ -3,42 +3,42 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #예능, 이유, TOP5, 생기는, #shorts, 개그",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, #예능, #shorts, TOP5, 생기는, 레전드",
   "top_videos_summary": [
     {
-      "views": 33627908,
+      "views": 35123022,
       "title": "#funny ✌️🙏",
       "upload_year": "2026",
       "channel": "Mehmet Cula ",
       "duration": 16
     },
     {
-      "views": 5488967,
+      "views": 5689727,
       "title": "황정민에 이은 광수의 2차 억제기",
       "upload_year": "2026",
       "channel": "모아모아",
       "duration": 158
     },
     {
-      "views": 5139140,
+      "views": 5260478,
       "title": "야구에 모든 능력치를 올인하면 생기는 일",
       "upload_year": "2026",
       "channel": "엠빅뉴스",
       "duration": 42
     },
     {
-      "views": 4727041,
+      "views": 4826432,
+      "title": "중력도 포기한 개그맨 조영빈의 레전드 몸개그 TOP5ㅋㅋㅋ",
+      "upload_year": "2026",
+      "channel": "흥나는하루",
+      "duration": 59
+    },
+    {
+      "views": 4794565,
       "title": "이수지 얘길 꺼냈다가 더 당황한 김규원 #스마일클리닉",
       "upload_year": "2026",
       "channel": "예짜르트",
       "duration": 51
-    },
-    {
-      "views": 4610151,
-      "title": "장도연 천재 아니냐고 · 아 몰랑 개그 너무 조아 #예능 #장도연 #이준혁 #shorts",
-      "upload_year": "2026",
-      "channel": "단골예능",
-      "duration": 16
     }
   ],
   "outlier_adjusted": {
@@ -48,16 +48,17 @@
     "note": ""
   },
   "trend_keywords": [
-    "#예능",
     "이유",
+    "#예능",
+    "#shorts",
     "TOP5",
     "생기는",
-    "#shorts",
-    "개그",
-    "너무",
     "레전드",
-    "만난",
+    "개그",
+    "아들",
+    "#부부",
     "#스케치코미디",
+    "공연",
     "#funny",
     "황정민에",
     "이은",
@@ -66,8 +67,7 @@
     "억제기",
     "야구에",
     "모든",
-    "능력치를",
-    "올인하면"
+    "능력치를"
   ],
   "channel_distribution": [
     {
@@ -83,19 +83,15 @@
       "count": 1
     },
     {
+      "channel": "흥나는하루",
+      "count": 1
+    },
+    {
       "channel": "예짜르트",
       "count": 1
     },
     {
-      "channel": "단골예능",
-      "count": 1
-    },
-    {
-      "channel": "드라마보는 남자",
-      "count": 1
-    },
-    {
-      "channel": "흥나는하루",
+      "channel": "숏꺄르",
       "count": 1
     },
     {
@@ -103,11 +99,15 @@
       "count": 1
     },
     {
-      "channel": "돌발현장",
+      "channel": "명화관",
       "count": 1
     },
     {
-      "channel": "와글와글:classic",
+      "channel": "무한도전 쇼츠",
+      "count": 1
+    },
+    {
+      "channel": "팅숏",
       "count": 1
     }
   ],
