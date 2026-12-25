@@ -3,58 +3,60 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, #funny, 처형직전, 900m, 밖에서",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, #shorts, 하나로, 아들, TOP5",
   "top_videos_summary": [
     {
-      "views": 33621363,
-      "title": "#funny ✌️🙏",
-      "upload_year": "2026",
-      "channel": "Mehmet Cula ",
-      "duration": 16
-    },
-    {
-      "views": 29391030,
+      "views": 48636086,
       "title": "猫の上に着地したモモンガの運命は…!?🐱😱",
       "upload_year": "2026",
       "channel": "デスケバース",
       "duration": 23
     },
     {
-      "views": 10240369,
-      "title": "처형직전 900m 밖에서 벌어진 일",
+      "views": 35123022,
+      "title": "#funny ✌️🙏",
       "upload_year": "2026",
-      "channel": "무비하우스",
-      "duration": 51
+      "channel": "Mehmet Cula ",
+      "duration": 16
     },
     {
-      "views": 8648995,
+      "views": 8852145,
       "title": "반장 때린 중학생이 알게 된 그의 정체",
       "upload_year": "2026",
       "channel": "시네마",
       "duration": 152
     },
     {
-      "views": 6685870,
+      "views": 7295079,
       "title": "갑자기나온 BAD춤에 난리난 아미들?!",
       "upload_year": "2026",
       "channel": "대파민",
       "duration": 15
+    },
+    {
+      "views": 5818777,
+      "title": "첫 무대 앞둔 설현보다 더 바빴던 세 사람 #천천히강렬하게",
+      "upload_year": "2026",
+      "channel": "멜로컷",
+      "duration": 60
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.15,
+    "top1_share": 0.21,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
     "#천천히강렬하게",
+    "#shorts",
+    "하나로",
+    "아들",
+    "TOP5",
+    "놀라운",
+    "비밀",
     "#funny",
-    "처형직전",
-    "900m",
-    "밖에서",
-    "벌어진",
     "반장",
     "때린",
     "중학생이",
@@ -65,21 +67,15 @@
     "BAD춤에",
     "난리난",
     "아미들",
-    "#낭만닥터김사부",
-    "#김사부",
-    "#한석규"
+    "무대"
   ],
   "channel_distribution": [
-    {
-      "channel": "Mehmet Cula ",
-      "count": 1
-    },
     {
       "channel": "デスケバース",
       "count": 1
     },
     {
-      "channel": "무비하우스",
+      "channel": "Mehmet Cula ",
       "count": 1
     },
     {
@@ -88,10 +84,6 @@
     },
     {
       "channel": "대파민",
-      "count": 1
-    },
-    {
-      "channel": "아워무비",
       "count": 1
     },
     {
@@ -103,11 +95,19 @@
       "count": 1
     },
     {
-      "channel": "라마의드라마",
+      "channel": "흥나는하루",
       "count": 1
     },
     {
-      "channel": "예짜르트",
+      "channel": "패션탐정냥",
+      "count": 1
+    },
+    {
+      "channel": "케이팝있쥬?",
+      "count": 1
+    },
+    {
+      "channel": "숏꺄르",
       "count": 1
     }
   ],
