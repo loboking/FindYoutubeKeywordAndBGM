@@ -3,68 +3,68 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=44)에서 두드러진 소재/키워드: 아이폰, 듀오, 삼성, 갤럭시, AI, vs",
+  "formula": "카테고리 인기 shorts(n=44)에서 두드러진 소재/키워드: 아이폰, 듀오, 갤럭시, AI, iPhone, 로봇",
   "top_videos_summary": [
     {
-      "views": 22046410,
+      "views": 22184943,
       "title": "Samsung vs iPhone",
       "upload_year": "2026",
       "channel": "Marvin Blend 2",
       "duration": 30
     },
     {
-      "views": 9225539,
+      "views": 9283128,
       "title": "Ranking Best iPhone Duo Screen Cracking Moments",
       "upload_year": "2026",
       "channel": "Joy Ranking ",
       "duration": 49
     },
     {
-      "views": 5245844,
+      "views": 5391768,
       "title": "핸드폰별 배터리 닳는 체감속도ㄷㄷ",
       "upload_year": "2026",
       "channel": "고봉밥",
       "duration": 23
     },
     {
-      "views": 3509634,
+      "views": 3517605,
       "title": "아이폰 듀오 사태를 지켜보던 삼성",
       "upload_year": "2026",
       "channel": "흥미로운 30초",
       "duration": 28
     },
     {
-      "views": 2089421,
-      "title": "ASUS Z790 AYW GAMING PC Build! Intel i5-14600KF + GALAX RTX 5070🔥 #gaming #pcbuild #intel",
+      "views": 1929144,
+      "title": "로봇 역사상 가장 낭만적인 서버종료..",
       "upload_year": "2026",
-      "channel": "PC BUILD~USA",
-      "duration": 178
+      "channel": "따봉햄찌",
+      "duration": 54
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.34,
+    "top1_share": 0.35,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "아이폰",
     "듀오",
-    "삼성",
     "갤럭시",
     "AI",
-    "vs",
     "iPhone",
     "로봇",
-    "방법",
     "몬스터겔",
     "모르는",
     "기능",
     "3가지",
     "진짜",
-    "이유",
     "너무",
+    "공개했다는",
+    "관리",
+    "방법",
     "Samsung",
+    "vs",
     "Ranking",
     "Best",
     "Duo"
@@ -87,15 +87,11 @@
       "count": 1
     },
     {
-      "channel": "PC BUILD~USA",
-      "count": 1
-    },
-    {
       "channel": "따봉햄찌",
       "count": 1
     },
     {
-      "channel": "둥근 지구볼",
+      "channel": "PC BUILD~USA",
       "count": 1
     },
     {
@@ -103,11 +99,15 @@
       "count": 1
     },
     {
-      "channel": "국밥먹던도령",
+      "channel": "도리뱅뱅",
       "count": 1
     },
     {
       "channel": "리뷰하는 회사원",
+      "count": 1
+    },
+    {
+      "channel": "띠용띠용 엄띠용",
       "count": 1
     }
   ],
