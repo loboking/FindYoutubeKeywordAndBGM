@@ -3,71 +3,71 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: 이유, #천천히강렬하게, #shorts, 하나로, 아들, TOP5",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: #천천히강렬하게, 이유, #shorts, 토르를, 설현, TOP5",
   "top_videos_summary": [
     {
-      "views": 48636086,
+      "views": 59714940,
       "title": "猫の上に着地したモモンガの運命は…!?🐱😱",
       "upload_year": "2026",
       "channel": "デスケバース",
       "duration": 23
     },
     {
-      "views": 35123022,
-      "title": "#funny ✌️🙏",
-      "upload_year": "2026",
-      "channel": "Mehmet Cula ",
-      "duration": 16
-    },
-    {
-      "views": 8852145,
-      "title": "반장 때린 중학생이 알게 된 그의 정체",
-      "upload_year": "2026",
-      "channel": "시네마",
-      "duration": 152
-    },
-    {
-      "views": 7295079,
+      "views": 7682675,
       "title": "갑자기나온 BAD춤에 난리난 아미들?!",
       "upload_year": "2026",
       "channel": "대파민",
       "duration": 15
     },
     {
-      "views": 5818777,
-      "title": "첫 무대 앞둔 설현보다 더 바빴던 세 사람 #천천히강렬하게",
+      "views": 6684738,
+      "title": "토르를 당황하게 한 윈터와 피디니무의 전략",
       "upload_year": "2026",
-      "channel": "멜로컷",
-      "duration": 60
+      "channel": "케이팝있쥬?",
+      "duration": 29
+    },
+    {
+      "views": 5925308,
+      "title": "황정민에 이은 광수의 2차 억제기",
+      "upload_year": "2026",
+      "channel": "모아모아",
+      "duration": 158
+    },
+    {
+      "views": 5512627,
+      "title": "중력도 포기한 개그맨 조영빈의 레전드 몸개그 TOP5ㅋㅋㅋ",
+      "upload_year": "2026",
+      "channel": "흥나는하루",
+      "duration": 59
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.21,
+    "top1_share": 0.29,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "이유",
     "#천천히강렬하게",
+    "이유",
     "#shorts",
-    "하나로",
-    "아들",
+    "토르를",
+    "설현",
     "TOP5",
-    "놀라운",
+    "#드라마",
+    "제대로",
+    "나온",
     "비밀",
-    "#funny",
-    "반장",
-    "때린",
-    "중학생이",
-    "알게",
-    "그의",
-    "정체",
     "갑자기나온",
     "BAD춤에",
     "난리난",
     "아미들",
-    "무대"
+    "당황하게",
+    "윈터와",
+    "피디니무의",
+    "전략",
+    "황정민에",
+    "이은"
   ],
   "channel_distribution": [
     {
@@ -75,19 +75,11 @@
       "count": 1
     },
     {
-      "channel": "Mehmet Cula ",
-      "count": 1
-    },
-    {
-      "channel": "시네마",
-      "count": 1
-    },
-    {
       "channel": "대파민",
       "count": 1
     },
     {
-      "channel": "멜로컷",
+      "channel": "케이팝있쥬?",
       "count": 1
     },
     {
@@ -99,15 +91,23 @@
       "count": 1
     },
     {
-      "channel": "패션탐정냥",
+      "channel": "기가막히게",
       "count": 1
     },
     {
-      "channel": "케이팝있쥬?",
+      "channel": "명화관",
       "count": 1
     },
     {
       "channel": "숏꺄르",
+      "count": 1
+    },
+    {
+      "channel": "무한도전 쇼츠",
+      "count": 1
+    },
+    {
+      "channel": "이뀨욧",
       "count": 1
     }
   ],
