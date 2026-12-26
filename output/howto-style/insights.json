@@ -3,83 +3,79 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=47)에서 두드러진 소재/키워드: 진짜, 먹는, 이유, 그림, 명이, 심란한",
+  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 진짜, 이유, 그림, 명이, 먹는, 한국",
   "top_videos_summary": [
     {
-      "views": 6373784,
-      "title": "심란한 지예은을 웃겨버린 프로 댄서 하객들",
-      "upload_year": "2026",
-      "channel": "케이팝있쥬?",
-      "duration": 13
-    },
-    {
-      "views": 4852354,
+      "views": 5000054,
       "title": "제주도에서 센베를 주문하면 생기는 일",
       "upload_year": "2026",
       "channel": "공간 탐닉 Space Tamnik",
       "duration": 41
     },
     {
-      "views": 4658543,
-      "title": "피 한 방울 안 섞여도 엄마는 엄마",
+      "views": 4915297,
+      "title": "여성 라이더의 고민",
       "upload_year": "2026",
-      "channel": "조감동",
-      "duration": 18
+      "channel": "야 스튜디오",
+      "duration": 36
     },
     {
-      "views": 4546312,
+      "views": 4713011,
       "title": "뉴비들 사이로 실력 뽐내던 스키남",
       "upload_year": "2026",
       "channel": "본또보",
       "duration": 29
     },
     {
-      "views": 3588113,
-      "title": "40대 운동인들에게 한계를 느끼게 해 준 둠스데이 배우들",
+      "views": 4704833,
+      "title": "피 한 방울 안 섞여도 엄마는 엄마",
       "upload_year": "2026",
-      "channel": "너에게",
-      "duration": 36
+      "channel": "조감동",
+      "duration": 18
+    },
+    {
+      "views": 3346739,
+      "title": "마동석이 최홍만을 위해 준비한 특별한 선물",
+      "upload_year": "2026",
+      "channel": "격랭커",
+      "duration": 45
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.08,
+    "top1_share": 0.06,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "진짜",
-    "먹는",
     "이유",
     "그림",
     "명이",
-    "심란한",
-    "지예은을",
-    "웃겨버린",
-    "프로",
-    "댄서",
-    "하객들",
+    "먹는",
+    "한국",
+    "자전거",
+    "이렇게",
     "제주도에서",
     "센베를",
     "주문하면",
     "생기는",
+    "뉴비들",
+    "사이로",
+    "실력",
+    "뽐내던",
+    "스키남",
     "방울",
     "섞여도",
-    "엄마는",
-    "엄마",
-    "뉴비들"
+    "엄마는"
   ],
   "channel_distribution": [
-    {
-      "channel": "케이팝있쥬?",
-      "count": 1
-    },
     {
       "channel": "공간 탐닉 Space Tamnik",
       "count": 1
     },
     {
-      "channel": "조감동",
+      "channel": "야 스튜디오",
       "count": 1
     },
     {
@@ -87,7 +83,7 @@
       "count": 1
     },
     {
-      "channel": "너에게",
+      "channel": "조감동",
       "count": 1
     },
     {
@@ -99,15 +95,19 @@
       "count": 1
     },
     {
-      "channel": "야 스튜디오",
+      "channel": "ZENVIO13",
       "count": 1
     },
     {
-      "channel": "ז",
+      "channel": "지식줄고양",
       "count": 1
     },
     {
-      "channel": "살림팝",
+      "channel": "제로크림",
+      "count": 1
+    },
+    {
+      "channel": "쇼츠츄러스",
       "count": 1
     }
   ],
