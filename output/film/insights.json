@@ -3,71 +3,71 @@
   "niche": "영화/애니",
   "slug": "film",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: #천천히강렬하게, 이유, 스포주의, 닥터, #넷플릭스, #스케치코미디",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: #천천히강렬하게, 이유, 둠스데이, 설현, #드라마, #넷플릭스",
   "top_videos_summary": [
     {
-      "views": 48649107,
+      "views": 59714941,
       "title": "猫の上に着地したモモンガの運命は…!?🐱😱",
       "upload_year": "2026",
       "channel": "デスケバース",
       "duration": 23
     },
     {
-      "views": 10419273,
-      "title": "처형직전 900m 밖에서 벌어진 일",
+      "views": 5513153,
+      "title": "중력도 포기한 개그맨 조영빈의 레전드 몸개그 TOP5ㅋㅋㅋ",
       "upload_year": "2026",
-      "channel": "무비하우스",
-      "duration": 51
+      "channel": "흥나는하루",
+      "duration": 59
     },
     {
-      "views": 8852290,
-      "title": "반장 때린 중학생이 알게 된 그의 정체",
+      "views": 4810147,
+      "title": "K-드라마 ‘음소거 씬의 실체’",
       "upload_year": "2026",
-      "channel": "시네마",
-      "duration": 152
+      "channel": "패션탐정냥",
+      "duration": 24
     },
     {
-      "views": 5961338,
-      "title": "아픈 여자친구 버리고 가는 찌질남의 마지막 모습 #낭만닥터김사부 #김사부 #한석규 #유연석 #서현진 #변우민",
+      "views": 4557997,
+      "title": "끝까지 세 사람에게는 진짜 어른이었던 석길여",
       "upload_year": "2026",
-      "channel": "아워무비",
-      "duration": 179
+      "channel": "기가막히게",
+      "duration": 110
     },
     {
-      "views": 5818913,
-      "title": "첫 무대 앞둔 설현보다 더 바빴던 세 사람 #천천히강렬하게",
+      "views": 4519282,
+      "title": "누군가를 진심으로 사랑한다는 것의 의미",
       "upload_year": "2026",
-      "channel": "멜로컷",
-      "duration": 60
+      "channel": "명화관",
+      "duration": 180
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.25,
+    "top1_share": 0.33,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "#천천히강렬하게",
     "이유",
-    "스포주의",
-    "닥터",
+    "둠스데이",
+    "설현",
+    "#드라마",
     "#넷플릭스",
+    "찾아온",
+    "만에",
     "#스케치코미디",
-    "처형직전",
-    "900m",
-    "밖에서",
-    "벌어진",
-    "반장",
-    "때린",
-    "중학생이",
-    "알게",
-    "그의",
-    "정체",
-    "#낭만닥터김사부",
-    "#김사부",
-    "#한석규",
-    "#유연석"
+    "#마블",
+    "#유연석",
+    "스포주의",
+    "중력도",
+    "포기한",
+    "개그맨",
+    "조영빈의",
+    "레전드",
+    "몸개그",
+    "TOP5ㅋㅋㅋ",
+    "드라마"
   ],
   "channel_distribution": [
     {
@@ -75,39 +75,39 @@
       "count": 1
     },
     {
-      "channel": "무비하우스",
-      "count": 1
-    },
-    {
-      "channel": "시네마",
-      "count": 1
-    },
-    {
-      "channel": "아워무비",
-      "count": 1
-    },
-    {
-      "channel": "멜로컷",
-      "count": 1
-    },
-    {
       "channel": "흥나는하루",
       "count": 1
     },
     {
-      "channel": "예짜르트",
-      "count": 1
-    },
-    {
-      "channel": "행복영화관",
-      "count": 1
-    },
-    {
-      "channel": "최순간",
-      "count": 1
-    },
-    {
       "channel": "패션탐정냥",
+      "count": 1
+    },
+    {
+      "channel": "기가막히게",
+      "count": 1
+    },
+    {
+      "channel": "명화관",
+      "count": 1
+    },
+    {
+      "channel": "숏꺄르",
+      "count": 1
+    },
+    {
+      "channel": "무비나루",
+      "count": 1
+    },
+    {
+      "channel": "라마의드라마",
+      "count": 1
+    },
+    {
+      "channel": "뜨비",
+      "count": 1
+    },
+    {
+      "channel": "리센느 입덕저장소",
       "count": 1
     }
   ],
