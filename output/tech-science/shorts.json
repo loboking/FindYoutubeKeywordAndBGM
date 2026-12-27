@@ -3,26 +3,15 @@
   "slug": "tech-science",
   "source": "mostpopular_category",
   "category_id": "28",
-  "shorts_found": 44,
+  "shorts_found": 42,
   "target": 50,
   "max_video_duration": 180,
   "filter_version": 8,
   "videos": [
     {
-      "id": "KejTmSxnX3k",
-      "title": "Samsung vs iPhone",
-      "view_count": 22184943,
-      "duration": 30,
-      "upload_date": "20261216",
-      "category": "24",
-      "channel": "Marvin Blend 2",
-      "source_channel": "Marvin Blend 2",
-      "url": "https://www.youtube.com/watch?v=KejTmSxnX3k"
-    },
-    {
       "id": "nwrRTa90F7Y",
       "title": "Ranking Best iPhone Duo Screen Cracking Moments",
-      "view_count": 9283128,
+      "view_count": 9374359,
       "duration": 49,
       "upload_date": "20261218",
       "category": "24",
@@ -33,7 +22,7 @@
     {
       "id": "l42dRNxdP9s",
       "title": "핸드폰별 배터리 닳는 체감속도ㄷㄷ",
-      "view_count": 5391768,
+      "view_count": 5476195,
       "duration": 23,
       "upload_date": "20261207",
       "category": "22",
@@ -44,7 +33,7 @@
     {
       "id": "RXPcgfGERhk",
       "title": "아이폰 듀오 사태를 지켜보던 삼성",
-      "view_count": 3517605,
+      "view_count": 3525964,
       "duration": 28,
       "upload_date": "20261215",
       "category": "22",
@@ -55,7 +44,7 @@
     {
       "id": "Ue5CtfcYg9E",
       "title": "로봇 역사상 가장 낭만적인 서버종료..",
-      "view_count": 1929144,
+      "view_count": 1984008,
       "duration": 54,
       "upload_date": "20261215",
       "category": "27",
@@ -66,7 +55,7 @@
     {
       "id": "Lrew3LvO8Qs",
       "title": "GIGABYTE B850 EAGLE GAMING PC Build! AMD 9600X + RTX 5060 Ti🔥 #gaming #pcbuild #amd",
-      "view_count": 1591169,
+      "view_count": 1977164,
       "duration": 173,
       "upload_date": "20261221",
       "category": "28",
@@ -75,20 +64,9 @@
       "url": "https://www.youtube.com/watch?v=Lrew3LvO8Qs"
     },
     {
-      "id": "oGdS--eE_PM",
-      "title": "🤯 또 다시 사고쳐버린 LG전자 📺 #LG벽지TV #올레드TV #쇼츠",
-      "view_count": 1342751,
-      "duration": 29,
-      "upload_date": "20261214",
-      "category": "22",
-      "channel": "모든지식",
-      "source_channel": "모든지식",
-      "url": "https://www.youtube.com/watch?v=oGdS--eE_PM"
-    },
-    {
       "id": "pewwxpHqLrM",
       "title": "아이폰이 갤럭시한테 쌉발리는 이유ㄷㄷ",
-      "view_count": 1275792,
+      "view_count": 1643370,
       "duration": 41,
       "upload_date": "20261223",
       "category": "24",
@@ -97,20 +75,31 @@
       "url": "https://www.youtube.com/watch?v=pewwxpHqLrM"
     },
     {
-      "id": "oTkIsLZi-c8",
-      "title": "다이소 건전지 차이가있을까?",
-      "view_count": 1241672,
-      "duration": 70,
-      "upload_date": "20261219",
-      "category": "26",
-      "channel": "리뷰하는 회사원",
-      "source_channel": "리뷰하는 회사원",
-      "url": "https://www.youtube.com/watch?v=oTkIsLZi-c8"
+      "id": "2qylfATbKRY",
+      "title": "지리는 삼성 vs 아이폰 랭킹 TOP5",
+      "view_count": 1490768,
+      "duration": 47,
+      "upload_date": "20261208",
+      "category": "22",
+      "channel": "둥근 지구볼",
+      "source_channel": "둥근 지구볼",
+      "url": "https://www.youtube.com/watch?v=2qylfATbKRY"
+    },
+    {
+      "id": "oGdS--eE_PM",
+      "title": "🤯 또 다시 사고쳐버린 LG전자 📺 #LG벽지TV #올레드TV #쇼츠",
+      "view_count": 1402220,
+      "duration": 29,
+      "upload_date": "20261214",
+      "category": "22",
+      "channel": "모든지식",
+      "source_channel": "모든지식",
+      "url": "https://www.youtube.com/watch?v=oGdS--eE_PM"
     },
     {
       "id": "jX8Zi7W7Iyg",
       "title": "사과폰 케이스를 다 벗겨 봤더니",
-      "view_count": 1216571,
+      "view_count": 1331096,
       "duration": 19,
       "upload_date": "20261214",
       "category": "24",
@@ -119,9 +108,20 @@
       "url": "https://www.youtube.com/watch?v=jX8Zi7W7Iyg"
     },
     {
+      "id": "oTkIsLZi-c8",
+      "title": "다이소 건전지 차이가있을까?",
+      "view_count": 1327353,
+      "duration": 70,
+      "upload_date": "20261219",
+      "category": "26",
+      "channel": "리뷰하는 회사원",
+      "source_channel": "리뷰하는 회사원",
+      "url": "https://www.youtube.com/watch?v=oTkIsLZi-c8"
+    },
+    {
       "id": "aGznKXjIs2Y",
       "title": "갑자기 천만원 컴퓨터를 내놨다는 코스트코",
-      "view_count": 988532,
+      "view_count": 1018073,
       "duration": 45,
       "upload_date": "20261222",
       "category": "22",
@@ -132,7 +132,7 @@
     {
       "id": "UDj424hpVK0",
       "title": "절대 깨지지않는 액정 필름 특 몬스터겔 ㄹㅇ테스트",
-      "view_count": 920077,
+      "view_count": 933840,
       "duration": 58,
       "upload_date": "20261213",
       "category": "23",
@@ -143,7 +143,7 @@
     {
       "id": "_4155OpqKVU",
       "title": "갤럭시 10년차도 99% 모르는 갤럭시 홈버튼 숨은 기능 3가지",
-      "view_count": 836151,
+      "view_count": 875920,
       "duration": 49,
       "upload_date": "20261213",
       "category": "28",
@@ -152,20 +152,9 @@
       "url": "https://www.youtube.com/watch?v=_4155OpqKVU"
     },
     {
-      "id": "R4usTNX5G78",
-      "title": "스위치 3개로 전등 1개 켜고 끄는 배선법!",
-      "view_count": 798037,
-      "duration": 72,
-      "upload_date": "20261209",
-      "category": "22",
-      "channel": "꿀팁사냥꾼",
-      "source_channel": "꿀팁사냥꾼",
-      "url": "https://www.youtube.com/watch?v=R4usTNX5G78"
-    },
-    {
       "id": "ygQ_1EEuZlU",
       "title": "아이폰듀오를 진짜 문 경첩으로 달아봤습니다.",
-      "view_count": 797841,
+      "view_count": 846776,
       "duration": 53,
       "upload_date": "20261220",
       "category": "19",
@@ -174,20 +163,9 @@
       "url": "https://www.youtube.com/watch?v=ygQ_1EEuZlU"
     },
     {
-      "id": "JcUkDNk3c5k",
-      "title": "해외에서 난리난 미친 AI 속도",
-      "view_count": 795878,
-      "duration": 82,
-      "upload_date": "20261218",
-      "category": "28",
-      "channel": "JM",
-      "source_channel": "JM",
-      "url": "https://www.youtube.com/watch?v=JcUkDNk3c5k"
-    },
-    {
       "id": "yAhdzGu6ZV8",
       "title": "충격에도 끄떡없는 몬스터겔 보호필름",
-      "view_count": 787340,
+      "view_count": 811608,
       "duration": 145,
       "upload_date": "20261218",
       "category": "26",
@@ -196,9 +174,20 @@
       "url": "https://www.youtube.com/watch?v=yAhdzGu6ZV8"
     },
     {
+      "id": "JcUkDNk3c5k",
+      "title": "해외에서 난리난 미친 AI 속도",
+      "view_count": 802920,
+      "duration": 82,
+      "upload_date": "20261218",
+      "category": "28",
+      "channel": "JM",
+      "source_channel": "JM",
+      "url": "https://www.youtube.com/watch?v=JcUkDNk3c5k"
+    },
+    {
       "id": "De-g3DXaYrI",
       "title": "99％가 모르는 카카오톡의 숨겨진 기능 7가지",
-      "view_count": 759281,
+      "view_count": 795815,
       "duration": 106,
       "upload_date": "20261219",
       "category": "22",
@@ -209,7 +198,7 @@
     {
       "id": "b0TAbvaQjUE",
       "title": "인터넷 속도가 너무 느릴때",
-      "view_count": 718005,
+      "view_count": 755800,
       "duration": 84,
       "upload_date": "20261224",
       "category": "23",
@@ -218,31 +207,9 @@
       "url": "https://www.youtube.com/watch?v=b0TAbvaQjUE"
     },
     {
-      "id": "NchmIDs-9Ew",
-      "title": "아이폰 대 갤럭시! 둠스데이 개봉 기념 매치!",
-      "view_count": 632647,
-      "duration": 27,
-      "upload_date": "20261222",
-      "category": "22",
-      "channel": "대한성과보고서",
-      "source_channel": "대한성과보고서",
-      "url": "https://www.youtube.com/watch?v=NchmIDs-9Ew"
-    },
-    {
-      "id": "hPDTZ7D0iUE",
-      "title": "20만 원대 미닉스 신상 음처기 진짜 돈값 할까?",
-      "view_count": 623238,
-      "duration": 67,
-      "upload_date": "20261217",
-      "category": "24",
-      "channel": "리뷰야놀자",
-      "source_channel": "리뷰야놀자",
-      "url": "https://www.youtube.com/watch?v=hPDTZ7D0iUE"
-    },
-    {
       "id": "GWFvzCs-T5Y",
       "title": "애플스토어 직원 손에 실시간으로 화면파손되는 아이폰 듀오",
-      "view_count": 615781,
+      "view_count": 637781,
       "duration": 47,
       "upload_date": "20261216",
       "category": "24",
@@ -251,9 +218,31 @@
       "url": "https://www.youtube.com/watch?v=GWFvzCs-T5Y"
     },
     {
+      "id": "hPDTZ7D0iUE",
+      "title": "20만 원대 미닉스 신상 음처기 진짜 돈값 할까?",
+      "view_count": 634855,
+      "duration": 67,
+      "upload_date": "20261217",
+      "category": "24",
+      "channel": "리뷰야놀자",
+      "source_channel": "리뷰야놀자",
+      "url": "https://www.youtube.com/watch?v=hPDTZ7D0iUE"
+    },
+    {
+      "id": "NchmIDs-9Ew",
+      "title": "아이폰 대 갤럭시! 둠스데이 개봉 기념 매치!",
+      "view_count": 634658,
+      "duration": 27,
+      "upload_date": "20261222",
+      "category": "22",
+      "channel": "대한성과보고서",
+      "source_channel": "대한성과보고서",
+      "url": "https://www.youtube.com/watch?v=NchmIDs-9Ew"
+    },
+    {
       "id": "7F-fe0l7RfQ",
       "title": "일본에서 유행한다는 아이폰 키보드 비밀",
-      "view_count": 555576,
+      "view_count": 564249,
       "duration": 24,
       "upload_date": "20261219",
       "category": "22",
@@ -262,20 +251,9 @@
       "url": "https://www.youtube.com/watch?v=7F-fe0l7RfQ"
     },
     {
-      "id": "299DIZgnptE",
-      "title": "갤럭시탭 반품하길 잘한 이유ㅋㅋ",
-      "view_count": 461616,
-      "duration": 29,
-      "upload_date": "20261223",
-      "category": "24",
-      "channel": "롤롤라임팸[lollolraimfam]",
-      "source_channel": "롤롤라임팸[lollolraimfam]",
-      "url": "https://www.youtube.com/watch?v=299DIZgnptE"
-    },
-    {
       "id": "Ao7nQQ4A5kw",
       "title": "카카오톡 '이 2가지' 당장 해제하세요!",
-      "view_count": 454673,
+      "view_count": 526457,
       "duration": 36,
       "upload_date": "20261222",
       "category": "26",
@@ -284,53 +262,20 @@
       "url": "https://www.youtube.com/watch?v=Ao7nQQ4A5kw"
     },
     {
-      "id": "KcfVl6m-RBo",
-      "title": "시대를 너무 앞서 간 인간적인 로봇 청소기",
-      "view_count": 450603,
-      "duration": 40,
-      "upload_date": "20261219",
-      "category": "23",
-      "channel": "우왕좌왕",
-      "source_channel": "우왕좌왕",
-      "url": "https://www.youtube.com/watch?v=KcfVl6m-RBo"
-    },
-    {
-      "id": "n7PpeAN7h6s",
-      "title": "삼성vs아이폰",
-      "view_count": 410520,
-      "duration": 27,
-      "upload_date": "20261220",
-      "category": "1",
-      "channel": "무디브",
-      "source_channel": "무디브",
-      "url": "https://www.youtube.com/watch?v=n7PpeAN7h6s"
-    },
-    {
-      "id": "yBWYsTkg_xk",
-      "title": "모르면 돈만 날리는 컴퓨터 꿀팁 3가지",
-      "view_count": 392951,
-      "duration": 36,
-      "upload_date": "20261224",
-      "category": "26",
-      "channel": "짤컷",
-      "source_channel": "짤컷",
-      "url": "https://www.youtube.com/watch?v=yBWYsTkg_xk"
-    },
-    {
-      "id": "b-vc0cUeryg",
-      "title": "애플이 직접 공개했다는 아이폰 듀오 관리법",
-      "view_count": 391657,
-      "duration": 33,
-      "upload_date": "20261224",
-      "category": "22",
-      "channel": "제삐",
-      "source_channel": "제삐",
-      "url": "https://www.youtube.com/watch?v=b-vc0cUeryg"
+      "id": "299DIZgnptE",
+      "title": "갤럭시탭 반품하길 잘한 이유ㅋㅋ",
+      "view_count": 483440,
+      "duration": 29,
+      "upload_date": "20261223",
+      "category": "24",
+      "channel": "롤롤라임팸[lollolraimfam]",
+      "source_channel": "롤롤라임팸[lollolraimfam]",
+      "url": "https://www.youtube.com/watch?v=299DIZgnptE"
     },
     {
       "id": "zUIL4UUmoT8",
       "title": "최근 공개됐다는 아이폰 듀오 관리 지침",
-      "view_count": 388993,
+      "view_count": 464082,
       "duration": 41,
       "upload_date": "20261224",
       "category": "20",
@@ -339,9 +284,31 @@
       "url": "https://www.youtube.com/watch?v=zUIL4UUmoT8"
     },
     {
+      "id": "KcfVl6m-RBo",
+      "title": "시대를 너무 앞서 간 인간적인 로봇 청소기",
+      "view_count": 458289,
+      "duration": 40,
+      "upload_date": "20261219",
+      "category": "23",
+      "channel": "우왕좌왕",
+      "source_channel": "우왕좌왕",
+      "url": "https://www.youtube.com/watch?v=KcfVl6m-RBo"
+    },
+    {
+      "id": "yBWYsTkg_xk",
+      "title": "모르면 돈만 날리는 컴퓨터 꿀팁 3가지",
+      "view_count": 449206,
+      "duration": 36,
+      "upload_date": "20261224",
+      "category": "26",
+      "channel": "짤컷",
+      "source_channel": "짤컷",
+      "url": "https://www.youtube.com/watch?v=yBWYsTkg_xk"
+    },
+    {
       "id": "RJRw8ihhDbA",
       "title": "전 세계가 충격에 빠진 AI 기술",
-      "view_count": 378433,
+      "view_count": 390104,
       "duration": 25,
       "upload_date": "20261218",
       "category": "24",
@@ -350,31 +317,20 @@
       "url": "https://www.youtube.com/watch?v=RJRw8ihhDbA"
     },
     {
-      "id": "1XamshK1P_s",
-      "title": "QLC SSD를 고장 내려고 오븐에 넣고 구워봤습니다 #ssd #알리익스프레스",
-      "view_count": 276561,
-      "duration": 84,
-      "upload_date": "20261220",
-      "category": "28",
-      "channel": "민티저",
-      "source_channel": "민티저",
-      "url": "https://www.youtube.com/watch?v=1XamshK1P_s"
-    },
-    {
-      "id": "hJz4pAWTFSQ",
-      "title": "ChatGPT가 해결했다는 실질적인 문제",
-      "view_count": 201589,
-      "duration": 42,
-      "upload_date": "20261219",
+      "id": "UNKu1pE0XpA",
+      "title": "아내가 충격받았다는 남편의 컴퓨터 견적서",
+      "view_count": 379410,
+      "duration": 45,
+      "upload_date": "20261227",
       "category": "22",
-      "channel": "뇌전구",
-      "source_channel": "뇌전구",
-      "url": "https://www.youtube.com/watch?v=hJz4pAWTFSQ"
+      "channel": "제삐",
+      "source_channel": "제삐",
+      "url": "https://www.youtube.com/watch?v=UNKu1pE0XpA"
     },
     {
       "id": "7hMUs-bAEPA",
       "title": "99%는 탈락하는 화면 터치 안하기!!",
-      "view_count": 186550,
+      "view_count": 334487,
       "duration": 40,
       "upload_date": "20261226",
       "category": "20",
@@ -383,53 +339,20 @@
       "url": "https://www.youtube.com/watch?v=7hMUs-bAEPA"
     },
     {
-      "id": "MAyYS9JbAvw",
-      "title": "PC방 컴퓨터는 왜 SSD 없이도 켜질까?",
-      "view_count": 163503,
-      "duration": 90,
-      "upload_date": "20261225",
+      "id": "1XamshK1P_s",
+      "title": "QLC SSD를 고장 내려고 오븐에 넣고 구워봤습니다 #ssd #알리익스프레스",
+      "view_count": 280166,
+      "duration": 84,
+      "upload_date": "20261220",
       "category": "28",
-      "channel": "하드웨어 해부학",
-      "source_channel": "하드웨어 해부학",
-      "url": "https://www.youtube.com/watch?v=MAyYS9JbAvw"
-    },
-    {
-      "id": "nuH9ju75ddk",
-      "title": "인터넷에 차키 사진을 올리면 안 되는 이유",
-      "view_count": 159015,
-      "duration": 71,
-      "upload_date": "20261224",
-      "category": "26",
-      "channel": "발명킹밥테일",
-      "source_channel": "발명킹밥테일",
-      "url": "https://www.youtube.com/watch?v=nuH9ju75ddk"
-    },
-    {
-      "id": "ocFz8LGRykw",
-      "title": "품절된 아이폰 18프로 구하는법  #아이폰 #아이폰18프로 #아이폰18 #언박싱",
-      "view_count": 157440,
-      "duration": 64,
-      "upload_date": "20261225",
-      "category": "22",
-      "channel": "프리키🦊",
-      "source_channel": "프리키🦊",
-      "url": "https://www.youtube.com/watch?v=ocFz8LGRykw"
-    },
-    {
-      "id": "MlB0b0YMcsU",
-      "title": "핀 500개를 한 번에 납땜하는 방법",
-      "view_count": 137937,
-      "duration": 65,
-      "upload_date": "20261224",
-      "category": "27",
-      "channel": "인사이드 임베디드",
-      "source_channel": "인사이드 임베디드",
-      "url": "https://www.youtube.com/watch?v=MlB0b0YMcsU"
+      "channel": "민티저",
+      "source_channel": "민티저",
+      "url": "https://www.youtube.com/watch?v=1XamshK1P_s"
     },
     {
       "id": "3GRNoX9yuNs",
       "title": "AI 돌린 열로 샤워물을 데우는 그래픽카드 온수기",
-      "view_count": 135044,
+      "view_count": 191310,
       "duration": 76,
       "upload_date": "20261226",
       "category": "28",
@@ -438,20 +361,53 @@
       "url": "https://www.youtube.com/watch?v=3GRNoX9yuNs"
     },
     {
-      "id": "CfpovGe_4Lw",
-      "title": "에어팟 맥스 잡은 헤드폰 정체",
-      "view_count": 134321,
-      "duration": 34,
-      "upload_date": "20261223",
-      "category": "24",
-      "channel": "핫템리포트",
-      "source_channel": "핫템리포트",
-      "url": "https://www.youtube.com/watch?v=CfpovGe_4Lw"
+      "id": "ocFz8LGRykw",
+      "title": "품절된 아이폰 18프로 구하는법  #아이폰 #아이폰18프로 #아이폰18 #언박싱",
+      "view_count": 175117,
+      "duration": 64,
+      "upload_date": "20261225",
+      "category": "22",
+      "channel": "프리키🦊",
+      "source_channel": "프리키🦊",
+      "url": "https://www.youtube.com/watch?v=ocFz8LGRykw"
+    },
+    {
+      "id": "nuH9ju75ddk",
+      "title": "인터넷에 차키 사진을 올리면 안 되는 이유",
+      "view_count": 165962,
+      "duration": 71,
+      "upload_date": "20261224",
+      "category": "26",
+      "channel": "발명킹밥테일",
+      "source_channel": "발명킹밥테일",
+      "url": "https://www.youtube.com/watch?v=nuH9ju75ddk"
+    },
+    {
+      "id": "S6fpSN6yrDA",
+      "title": "매번 까이는 아이폰 듀오",
+      "view_count": 157828,
+      "duration": 33,
+      "upload_date": "20261226",
+      "category": "1",
+      "channel": "무디브",
+      "source_channel": "무디브",
+      "url": "https://www.youtube.com/watch?v=S6fpSN6yrDA"
+    },
+    {
+      "id": "MlB0b0YMcsU",
+      "title": "핀 500개를 한 번에 납땜하는 방법",
+      "view_count": 149422,
+      "duration": 65,
+      "upload_date": "20261224",
+      "category": "27",
+      "channel": "인사이드 임베디드",
+      "source_channel": "인사이드 임베디드",
+      "url": "https://www.youtube.com/watch?v=MlB0b0YMcsU"
     },
     {
       "id": "lukEvHmbDdw",
       "title": "여러분의 그래픽카드는 이제 온수기입니다",
-      "view_count": 104638,
+      "view_count": 140710,
       "duration": 18,
       "upload_date": "20261225",
       "category": "27",
@@ -460,9 +416,31 @@
       "url": "https://www.youtube.com/watch?v=lukEvHmbDdw"
     },
     {
+      "id": "CfpovGe_4Lw",
+      "title": "에어팟 맥스 잡은 헤드폰 정체",
+      "view_count": 138519,
+      "duration": 34,
+      "upload_date": "20261223",
+      "category": "24",
+      "channel": "핫템리포트",
+      "source_channel": "핫템리포트",
+      "url": "https://www.youtube.com/watch?v=CfpovGe_4Lw"
+    },
+    {
+      "id": "B886WTnkHOc",
+      "title": "속도가 열 배 넘게 차이 나는 SSD, 왜 똑같은 모양으로 만들었을까?",
+      "view_count": 132176,
+      "duration": 108,
+      "upload_date": "20261226",
+      "category": "28",
+      "channel": "하드웨어 해부학",
+      "source_channel": "하드웨어 해부학",
+      "url": "https://www.youtube.com/watch?v=B886WTnkHOc"
+    },
+    {
       "id": "u7JzSJZqGW0",
       "title": "애플에서 공개했다는 아이폰 듀오 관리 방법",
-      "view_count": 98552,
+      "view_count": 99226,
       "duration": 36,
       "upload_date": "20261223",
       "category": "23",
@@ -473,7 +451,7 @@
     {
       "id": "_Svh2f8LbQ4",
       "title": "페트병으로 스마트폰 빔프로젝터 만들기",
-      "view_count": 43897,
+      "view_count": 44798,
       "duration": 58,
       "upload_date": "20261225",
       "category": "27",
@@ -484,7 +462,7 @@
     {
       "id": "dTTr1IlgG2c",
       "title": "휴대폰은 하루인데, 이 시계 전지는 10년을 갑니다",
-      "view_count": 35347,
+      "view_count": 43389,
       "duration": 106,
       "upload_date": "20261226",
       "category": "22",
