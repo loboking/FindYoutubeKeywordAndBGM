@@ -3,47 +3,47 @@
   "niche": "영화/애니",
   "slug": "film",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: #천천히강렬하게, 이유, 둠스데이, 설현, #드라마, #넷플릭스",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: #천천히강렬하게, 이유, 둠스데이, 민희, 민자, 설현",
   "top_videos_summary": [
     {
-      "views": 59714941,
+      "views": 68353468,
       "title": "猫の上に着地したモモンガの運命は…!?🐱😱",
       "upload_year": "2026",
       "channel": "デスケバース",
       "duration": 23
     },
     {
-      "views": 5513153,
+      "views": 6120079,
       "title": "중력도 포기한 개그맨 조영빈의 레전드 몸개그 TOP5ㅋㅋㅋ",
       "upload_year": "2026",
       "channel": "흥나는하루",
       "duration": 59
     },
     {
-      "views": 4810147,
-      "title": "K-드라마 ‘음소거 씬의 실체’",
+      "views": 5131724,
+      "title": "이게 바로 빽이라는 거야#천천히강렬하게",
       "upload_year": "2026",
-      "channel": "패션탐정냥",
-      "duration": 24
+      "channel": "라마의드라마",
+      "duration": 52
     },
     {
-      "views": 4557997,
-      "title": "끝까지 세 사람에게는 진짜 어른이었던 석길여",
-      "upload_year": "2026",
-      "channel": "기가막히게",
-      "duration": 110
-    },
-    {
-      "views": 4519282,
+      "views": 4786460,
       "title": "누군가를 진심으로 사랑한다는 것의 의미",
       "upload_year": "2026",
       "channel": "명화관",
       "duration": 180
+    },
+    {
+      "views": 4626423,
+      "title": "[프나] 두 배? 세 배? 은행원의 박지원 연봉 추측",
+      "upload_year": "2026",
+      "channel": "숏꺄르",
+      "duration": 27
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.33,
+    "top1_share": 0.35,
     "avg_views_excluding_top1": null,
     "note": ""
   },
@@ -51,23 +51,23 @@
     "#천천히강렬하게",
     "이유",
     "둠스데이",
+    "민희",
+    "민자",
     "설현",
     "#드라마",
     "#넷플릭스",
-    "찾아온",
-    "만에",
-    "#스케치코미디",
-    "#마블",
+    "제대로",
     "#유연석",
-    "스포주의",
+    "만난",
+    "#마블",
+    "#스케치코미디",
+    "vs",
+    "올린",
+    "닥터",
     "중력도",
     "포기한",
     "개그맨",
-    "조영빈의",
-    "레전드",
-    "몸개그",
-    "TOP5ㅋㅋㅋ",
-    "드라마"
+    "조영빈의"
   ],
   "channel_distribution": [
     {
@@ -79,11 +79,7 @@
       "count": 1
     },
     {
-      "channel": "패션탐정냥",
-      "count": 1
-    },
-    {
-      "channel": "기가막히게",
+      "channel": "라마의드라마",
       "count": 1
     },
     {
@@ -95,11 +91,7 @@
       "count": 1
     },
     {
-      "channel": "무비나루",
-      "count": 1
-    },
-    {
-      "channel": "라마의드라마",
+      "channel": "지금",
       "count": 1
     },
     {
@@ -107,7 +99,15 @@
       "count": 1
     },
     {
+      "channel": "기가막히게",
+      "count": 1
+    },
+    {
       "channel": "리센느 입덕저장소",
+      "count": 1
+    },
+    {
+      "channel": "무비젤리",
       "count": 1
     }
   ],
