@@ -3,71 +3,71 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: #천천히강렬하게, #shorts, 제대로, #예능, 개그, 민희",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: #천천히강렬하게, #shorts, 이유, #예능, 설현, #드라마",
   "top_videos_summary": [
     {
-      "views": 68332795,
+      "views": 73316438,
       "title": "猫の上に着地したモモンガの運命は…!?🐱😱",
       "upload_year": "2026",
       "channel": "デスケバース",
       "duration": 23
     },
     {
-      "views": 8117753,
+      "views": 10018073,
+      "title": "이영지랑 찐친먹은 스피드ㅋㅋ",
+      "upload_year": "2026",
+      "channel": "아이돌",
+      "duration": 59
+    },
+    {
+      "views": 8303450,
       "title": "갑자기나온 BAD춤에 난리난 아미들?!",
       "upload_year": "2026",
       "channel": "대파민",
       "duration": 15
     },
     {
-      "views": 7987221,
-      "title": "토르를 당황하게 한 윈터와 피디니무의 전략",
+      "views": 7214677,
+      "title": "생방 몇초전 연준에게 신호를 보낸 유진",
       "upload_year": "2026",
       "channel": "케이팝있쥬?",
-      "duration": 29
+      "duration": 14
     },
     {
-      "views": 6173554,
-      "title": "황정민에 이은 광수의 2차 억제기",
+      "views": 6022608,
+      "title": "라떼는 누나가 인마 540도 회전축도 찼어",
       "upload_year": "2026",
-      "channel": "모아모아",
-      "duration": 158
-    },
-    {
-      "views": 6118258,
-      "title": "중력도 포기한 개그맨 조영빈의 레전드 몸개그 TOP5ㅋㅋㅋ",
-      "upload_year": "2026",
-      "channel": "흥나는하루",
-      "duration": 59
+      "channel": "달꿀쇼츠",
+      "duration": 24
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.29,
+    "top1_share": 0.3,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "#천천히강렬하게",
     "#shorts",
-    "제대로",
-    "#예능",
-    "개그",
-    "민희",
-    "민자",
-    "설현",
     "이유",
+    "#예능",
+    "설현",
     "#드라마",
     "#넷플릭스",
-    "둠스데이",
+    "제대로",
+    "역대급",
+    "레전드",
+    "있는",
+    "개그",
+    "웃긴",
+    "이영지랑",
+    "찐친먹은",
+    "스피드ㅋㅋ",
     "갑자기나온",
     "BAD춤에",
     "난리난",
-    "아미들",
-    "토르를",
-    "당황하게",
-    "윈터와",
-    "피디니무의"
+    "아미들"
   ],
   "channel_distribution": [
     {
@@ -75,6 +75,10 @@
       "count": 1
     },
     {
+      "channel": "아이돌",
+      "count": 1
+    },
+    {
       "channel": "대파민",
       "count": 1
     },
@@ -83,11 +87,7 @@
       "count": 1
     },
     {
-      "channel": "모아모아",
-      "count": 1
-    },
-    {
-      "channel": "흥나는하루",
+      "channel": "달꿀쇼츠",
       "count": 1
     },
     {
@@ -95,7 +95,7 @@
       "count": 1
     },
     {
-      "channel": "무한도전 쇼츠",
+      "channel": "지금",
       "count": 1
     },
     {
@@ -103,11 +103,11 @@
       "count": 1
     },
     {
-      "channel": "명화관",
+      "channel": "기가막히게",
       "count": 1
     },
     {
-      "channel": "팅숏",
+      "channel": "명화관",
       "count": 1
     }
   ],
