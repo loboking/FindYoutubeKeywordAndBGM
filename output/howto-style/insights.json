@@ -3,42 +3,42 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 진짜, 케이크, 이유, 그림, 명이, 먹는",
+  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 한국, 그림, 진짜, 명이, 먹는, 자전거",
   "top_videos_summary": [
     {
-      "views": 5489852,
+      "views": 5885023,
       "title": "여성 라이더의 고민",
       "upload_year": "2026",
       "channel": "야 스튜디오",
       "duration": 36
     },
     {
-      "views": 5117933,
+      "views": 5225475,
       "title": "제주도에서 센베를 주문하면 생기는 일",
       "upload_year": "2026",
       "channel": "공간 탐닉 Space Tamnik",
       "duration": 41
     },
     {
-      "views": 4884363,
+      "views": 5067859,
       "title": "뉴비들 사이로 실력 뽐내던 스키남",
       "upload_year": "2026",
       "channel": "본또보",
       "duration": 29
     },
     {
-      "views": 3643582,
+      "views": 4596270,
       "title": "KBS 아나운서 7억 빚, 마라탕집 아내의 한마디 #김선근 #인간극장 #가족",
       "upload_year": "2026",
       "channel": "꽃은핀다",
       "duration": 59
     },
     {
-      "views": 3377336,
-      "title": "마동석이 최홍만을 위해 준비한 특별한 선물",
+      "views": 3541491,
+      "title": "옛날 사람들도 모른다는 CD에 그림 그리기 (진짜 멋져요)",
       "upload_year": "2026",
-      "channel": "격랭커",
-      "duration": 45
+      "channel": "지식줄고양",
+      "duration": 61
     }
   ],
   "outlier_adjusted": {
@@ -48,15 +48,12 @@
     "note": ""
   },
   "trend_keywords": [
-    "진짜",
-    "케이크",
-    "이유",
+    "한국",
     "그림",
+    "진짜",
     "명이",
     "먹는",
-    "만든",
     "자전거",
-    "한국",
     "제주도에서",
     "센베를",
     "주문하면",
@@ -67,7 +64,10 @@
     "뽐내던",
     "스키남",
     "#김선근",
-    "#인간극장"
+    "#인간극장",
+    "#가족",
+    "KBS",
+    "아나운서"
   ],
   "channel_distribution": [
     {
@@ -87,19 +87,19 @@
       "count": 1
     },
     {
-      "channel": "격랭커",
-      "count": 1
-    },
-    {
-      "channel": "빵실베이킹 BBangsil",
-      "count": 1
-    },
-    {
       "channel": "지식줄고양",
       "count": 1
     },
     {
-      "channel": "쇼츠츄러스",
+      "channel": "이뀨욧",
+      "count": 1
+    },
+    {
+      "channel": "격랭커",
+      "count": 1
+    },
+    {
+      "channel": "좋아혜죠",
       "count": 1
     },
     {
@@ -107,7 +107,7 @@
       "count": 1
     },
     {
-      "channel": "골고루 bearwife",
+      "channel": "쇼츠츄러스",
       "count": 1
     }
   ],
