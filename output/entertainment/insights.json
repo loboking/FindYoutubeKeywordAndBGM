@@ -3,38 +3,38 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: #천천히강렬하게, #shorts, 이유, #예능, 설현, #드라마",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: #shorts, #천천히강렬하게, 이유, 레전드, 설현, #드라마",
   "top_videos_summary": [
     {
-      "views": 73316438,
+      "views": 76317160,
       "title": "猫の上に着地したモモンガの運命は…!?🐱😱",
       "upload_year": "2026",
       "channel": "デスケバース",
       "duration": 23
     },
     {
-      "views": 10018073,
+      "views": 11088281,
       "title": "이영지랑 찐친먹은 스피드ㅋㅋ",
       "upload_year": "2026",
       "channel": "아이돌",
       "duration": 59
     },
     {
-      "views": 8303450,
+      "views": 8479867,
       "title": "갑자기나온 BAD춤에 난리난 아미들?!",
       "upload_year": "2026",
       "channel": "대파민",
       "duration": 15
     },
     {
-      "views": 7214677,
+      "views": 7521623,
       "title": "생방 몇초전 연준에게 신호를 보낸 유진",
       "upload_year": "2026",
       "channel": "케이팝있쥬?",
       "duration": 14
     },
     {
-      "views": 6022608,
+      "views": 7078633,
       "title": "라떼는 누나가 인마 540도 회전축도 찼어",
       "upload_year": "2026",
       "channel": "달꿀쇼츠",
@@ -48,26 +48,26 @@
     "note": ""
   },
   "trend_keywords": [
-    "#천천히강렬하게",
     "#shorts",
+    "#천천히강렬하게",
     "이유",
-    "#예능",
+    "레전드",
     "설현",
     "#드라마",
+    "TOP5",
+    "냉장고",
     "#넷플릭스",
     "제대로",
-    "역대급",
-    "레전드",
-    "있는",
+    "#예능",
+    "#마블",
     "개그",
-    "웃긴",
+    "만난",
     "이영지랑",
     "찐친먹은",
     "스피드ㅋㅋ",
     "갑자기나온",
     "BAD춤에",
-    "난리난",
-    "아미들"
+    "난리난"
   ],
   "channel_distribution": [
     {
@@ -91,15 +91,7 @@
       "count": 1
     },
     {
-      "channel": "라마의드라마",
-      "count": 1
-    },
-    {
       "channel": "지금",
-      "count": 1
-    },
-    {
-      "channel": "이뀨욧",
       "count": 1
     },
     {
@@ -107,7 +99,15 @@
       "count": 1
     },
     {
-      "channel": "명화관",
+      "channel": "오늘의픽쳐",
+      "count": 1
+    },
+    {
+      "channel": "라마의드라마",
+      "count": 1
+    },
+    {
+      "channel": "이뀨욧",
       "count": 1
     }
   ],
