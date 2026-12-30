@@ -3,79 +3,75 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #shorts, #예능, TOP5, 개그, 생기는, 절대",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #예능, #shorts, 개그, 생기는, 레전드, TOP5",
   "top_videos_summary": [
     {
-      "views": 7903301,
+      "views": 7988902,
       "title": "유병재 뉘쇼 패러디한 개통령",
       "upload_year": "2026",
       "channel": "강형욱의 보듬TV",
       "duration": 33
     },
     {
-      "views": 6235151,
-      "title": "황정민에 이은 광수의 2차 억제기",
-      "upload_year": "2026",
-      "channel": "모아모아",
-      "duration": 158
-    },
-    {
-      "views": 5792681,
+      "views": 6005196,
       "title": "방송중 찐으로 당황한 장동민",
       "upload_year": "2026",
       "channel": "서바이벌 중독자",
       "duration": 24
     },
     {
-      "views": 5284246,
+      "views": 5446979,
       "title": "체급이 다른 누나들의 기 빨리는 개그 TOP6",
       "upload_year": "2026",
       "channel": "팅숏",
       "duration": 112
     },
     {
-      "views": 5264996,
+      "views": 5372323,
       "title": "얌체공 하나로 사기 치는 노홍철 레전드ㅋㅋㅋ #무도 #노홍철",
       "upload_year": "2026",
       "channel": "무한도전 쇼츠",
       "duration": 112
+    },
+    {
+      "views": 5185670,
+      "title": "세금신고를 완벽하게 잘하면 생기는 일",
+      "upload_year": "2026",
+      "channel": "명화상영관",
+      "duration": 168
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.05,
+    "top1_share": 0.06,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "#shorts",
     "#예능",
-    "TOP5",
+    "#shorts",
     "개그",
     "생기는",
-    "절대",
+    "레전드",
+    "TOP5",
     "이유",
-    "조영빈",
+    "#천천히강렬하게",
+    "웃긴",
     "#순자엄마",
-    "#스케치코미디",
     "아빠",
     "터진",
-    "방송",
-    "웃긴",
-    "TOP3",
-    "#시니어",
+    "인생",
+    "2회차",
     "유병재",
     "뉘쇼",
     "패러디한",
-    "개통령"
+    "개통령",
+    "방송중",
+    "찐으로"
   ],
   "channel_distribution": [
     {
       "channel": "강형욱의 보듬TV",
-      "count": 1
-    },
-    {
-      "channel": "모아모아",
       "count": 1
     },
     {
@@ -107,7 +103,11 @@
       "count": 1
     },
     {
-      "channel": "감동타임 ",
+      "channel": "흥나는하루",
+      "count": 1
+    },
+    {
+      "channel": "하루웃음",
       "count": 1
     }
   ],
