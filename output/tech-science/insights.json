@@ -3,77 +3,73 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=41)에서 두드러진 소재/키워드: 아이폰, 컴퓨터, 갤럭시, 진짜, AI, 듀오",
+  "formula": "카테고리 인기 shorts(n=42)에서 두드러진 소재/키워드: 컴퓨터, 아이폰, 갤럭시, 진짜, AI, 이유",
   "top_videos_summary": [
     {
-      "views": 9483374,
-      "title": "Ranking Best iPhone Duo Screen Cracking Moments",
-      "upload_year": "2026",
-      "channel": "Joy Ranking ",
-      "duration": 49
-    },
-    {
-      "views": 5538035,
+      "views": 5669038,
       "title": "핸드폰별 배터리 닳는 체감속도ㄷㄷ",
       "upload_year": "2026",
       "channel": "고봉밥",
       "duration": 23
     },
     {
-      "views": 2178304,
+      "views": 2254552,
       "title": "GIGABYTE B850 EAGLE GAMING PC Build! AMD 9600X + RTX 5060 Ti🔥 #gaming #pcbuild #amd",
       "upload_year": "2026",
       "channel": "PC BUILD~USA",
       "duration": 173
     },
     {
-      "views": 2004000,
+      "views": 2012687,
       "title": "로봇 역사상 가장 낭만적인 서버종료..",
       "upload_year": "2026",
       "channel": "따봉햄찌",
       "duration": 54
     },
     {
-      "views": 1813219,
+      "views": 1910719,
       "title": "아이폰이 갤럭시한테 쌉발리는 이유ㄷㄷ",
       "upload_year": "2026",
       "channel": "도리뱅뱅",
       "duration": 41
+    },
+    {
+      "views": 1519470,
+      "title": "🤯 또 다시 사고쳐버린 LG전자 📺 #LG벽지TV #올레드TV #쇼츠",
+      "upload_year": "2026",
+      "channel": "모든지식",
+      "duration": 29
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.23,
+    "top1_share": 0.18,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "아이폰",
     "컴퓨터",
+    "아이폰",
     "갤럭시",
     "진짜",
     "AI",
-    "듀오",
     "이유",
+    "되는",
+    "Build",
     "로봇",
-    "몬스터겔",
     "모르는",
     "기능",
     "3가지",
     "속도가",
     "너무",
-    "되는",
+    "듀오",
     "정체",
-    "Ranking",
-    "Best",
-    "iPhone",
-    "Duo"
+    "핸드폰별",
+    "배터리",
+    "닳는",
+    "체감속도ㄷㄷ"
   ],
   "channel_distribution": [
-    {
-      "channel": "Joy Ranking ",
-      "count": 1
-    },
     {
       "channel": "고봉밥",
       "count": 1
@@ -108,6 +104,10 @@
     },
     {
       "channel": "썰피자",
+      "count": 1
+    },
+    {
+      "channel": "리코it",
       "count": 1
     }
   ],
