@@ -3,38 +3,38 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=46)에서 두드러진 소재/키워드: 한국, 그림, 진짜, 명이, 먹는, 자전거",
+  "formula": "카테고리 인기 shorts(n=47)에서 두드러진 소재/키워드: 한국, 그림, 진짜, 먹는, 2026년, 국내",
   "top_videos_summary": [
     {
-      "views": 5885023,
+      "views": 10378168,
+      "title": "600만뷰 찍은 크리스마스 팽이 경기ㅋㅋ",
+      "upload_year": "2026",
+      "channel": "이뀨욧",
+      "duration": 12
+    },
+    {
+      "views": 6223304,
       "title": "여성 라이더의 고민",
       "upload_year": "2026",
       "channel": "야 스튜디오",
       "duration": 36
     },
     {
-      "views": 5225475,
-      "title": "제주도에서 센베를 주문하면 생기는 일",
-      "upload_year": "2026",
-      "channel": "공간 탐닉 Space Tamnik",
-      "duration": 41
-    },
-    {
-      "views": 5067859,
-      "title": "뉴비들 사이로 실력 뽐내던 스키남",
-      "upload_year": "2026",
-      "channel": "본또보",
-      "duration": 29
-    },
-    {
-      "views": 4596270,
+      "views": 5574962,
       "title": "KBS 아나운서 7억 빚, 마라탕집 아내의 한마디 #김선근 #인간극장 #가족",
       "upload_year": "2026",
       "channel": "꽃은핀다",
       "duration": 59
     },
     {
-      "views": 3541491,
+      "views": 5260967,
+      "title": "뉴비들 사이로 실력 뽐내던 스키남",
+      "upload_year": "2026",
+      "channel": "본또보",
+      "duration": 29
+    },
+    {
+      "views": 3833698,
       "title": "옛날 사람들도 모른다는 CD에 그림 그리기 (진짜 멋져요)",
       "upload_year": "2026",
       "channel": "지식줄고양",
@@ -43,7 +43,7 @@
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.07,
+    "top1_share": 0.11,
     "avg_views_excluding_top1": null,
     "note": ""
   },
@@ -51,35 +51,31 @@
     "한국",
     "그림",
     "진짜",
-    "명이",
     "먹는",
-    "자전거",
-    "제주도에서",
-    "센베를",
-    "주문하면",
+    "2026년",
+    "국내",
     "생기는",
-    "뉴비들",
-    "사이로",
-    "실력",
-    "뽐내던",
-    "스키남",
+    "600만뷰",
+    "찍은",
+    "크리스마스",
+    "팽이",
+    "경기ㅋㅋ",
     "#김선근",
     "#인간극장",
     "#가족",
     "KBS",
-    "아나운서"
+    "아나운서",
+    "7억",
+    "마라탕집",
+    "아내의"
   ],
   "channel_distribution": [
     {
+      "channel": "이뀨욧",
+      "count": 1
+    },
+    {
       "channel": "야 스튜디오",
-      "count": 1
-    },
-    {
-      "channel": "공간 탐닉 Space Tamnik",
-      "count": 1
-    },
-    {
-      "channel": "본또보",
       "count": 1
     },
     {
@@ -87,19 +83,11 @@
       "count": 1
     },
     {
+      "channel": "본또보",
+      "count": 1
+    },
+    {
       "channel": "지식줄고양",
-      "count": 1
-    },
-    {
-      "channel": "이뀨욧",
-      "count": 1
-    },
-    {
-      "channel": "격랭커",
-      "count": 1
-    },
-    {
-      "channel": "좋아혜죠",
       "count": 1
     },
     {
@@ -107,7 +95,19 @@
       "count": 1
     },
     {
+      "channel": "좋아혜죠",
+      "count": 1
+    },
+    {
       "channel": "쇼츠츄러스",
+      "count": 1
+    },
+    {
+      "channel": "골고루 bearwife",
+      "count": 1
+    },
+    {
+      "channel": "제로비",
       "count": 1
     }
   ],
