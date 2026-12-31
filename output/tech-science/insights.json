@@ -3,75 +3,79 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=42)에서 두드러진 소재/키워드: 컴퓨터, 아이폰, 갤럭시, 진짜, AI, 이유",
+  "formula": "카테고리 인기 shorts(n=44)에서 두드러진 소재/키워드: 컴퓨터, 진짜, AI, 아이폰, 이유, 되는",
   "top_videos_summary": [
     {
-      "views": 5669038,
+      "views": 5744208,
       "title": "핸드폰별 배터리 닳는 체감속도ㄷㄷ",
       "upload_year": "2026",
       "channel": "고봉밥",
       "duration": 23
     },
     {
-      "views": 2254552,
+      "views": 5293393,
+      "title": "인테리어 실측, 이제 줄자로 재고 받아적는 시대 끝났다 ㄷㄷ",
+      "upload_year": "2026",
+      "channel": "형,이거는",
+      "duration": 13
+    },
+    {
+      "views": 2318515,
       "title": "GIGABYTE B850 EAGLE GAMING PC Build! AMD 9600X + RTX 5060 Ti🔥 #gaming #pcbuild #amd",
       "upload_year": "2026",
       "channel": "PC BUILD~USA",
       "duration": 173
     },
     {
-      "views": 2012687,
+      "views": 2025364,
       "title": "로봇 역사상 가장 낭만적인 서버종료..",
       "upload_year": "2026",
       "channel": "따봉햄찌",
       "duration": 54
     },
     {
-      "views": 1910719,
+      "views": 2013939,
       "title": "아이폰이 갤럭시한테 쌉발리는 이유ㄷㄷ",
       "upload_year": "2026",
       "channel": "도리뱅뱅",
       "duration": 41
-    },
-    {
-      "views": 1519470,
-      "title": "🤯 또 다시 사고쳐버린 LG전자 📺 #LG벽지TV #올레드TV #쇼츠",
-      "upload_year": "2026",
-      "channel": "모든지식",
-      "duration": 29
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.18,
+    "top1_share": 0.15,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "컴퓨터",
-    "아이폰",
-    "갤럭시",
     "진짜",
     "AI",
+    "아이폰",
     "이유",
     "되는",
     "Build",
     "로봇",
-    "모르는",
-    "기능",
-    "3가지",
     "속도가",
     "너무",
-    "듀오",
-    "정체",
     "핸드폰별",
     "배터리",
     "닳는",
-    "체감속도ㄷㄷ"
+    "체감속도ㄷㄷ",
+    "인테리어",
+    "실측",
+    "이제",
+    "줄자로",
+    "재고",
+    "받아적는"
   ],
   "channel_distribution": [
     {
       "channel": "고봉밥",
+      "count": 1
+    },
+    {
+      "channel": "형,이거는",
       "count": 1
     },
     {
@@ -104,10 +108,6 @@
     },
     {
       "channel": "썰피자",
-      "count": 1
-    },
-    {
-      "channel": "리코it",
       "count": 1
     }
   ],
