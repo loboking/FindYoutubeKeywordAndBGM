@@ -3,42 +3,42 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #예능, #shorts, 개그, 생기는, 레전드, TOP5",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #shorts, #예능, 이유, 개그, 레전드, TOP5",
   "top_videos_summary": [
     {
-      "views": 7988902,
+      "views": 8056509,
       "title": "유병재 뉘쇼 패러디한 개통령",
       "upload_year": "2026",
       "channel": "강형욱의 보듬TV",
       "duration": 33
     },
     {
-      "views": 6005196,
-      "title": "방송중 찐으로 당황한 장동민",
-      "upload_year": "2026",
-      "channel": "서바이벌 중독자",
-      "duration": 24
-    },
-    {
-      "views": 5446979,
+      "views": 5660730,
       "title": "체급이 다른 누나들의 기 빨리는 개그 TOP6",
       "upload_year": "2026",
       "channel": "팅숏",
       "duration": 112
     },
     {
-      "views": 5372323,
-      "title": "얌체공 하나로 사기 치는 노홍철 레전드ㅋㅋㅋ #무도 #노홍철",
+      "views": 5216879,
+      "title": "누군가를 진심으로 사랑한다는 것의 의미",
       "upload_year": "2026",
-      "channel": "무한도전 쇼츠",
-      "duration": 112
+      "channel": "명화관",
+      "duration": 180
     },
     {
-      "views": 5185670,
-      "title": "세금신고를 완벽하게 잘하면 생기는 일",
+      "views": 5170824,
+      "title": "중력도 포기한 개그맨 김두영 조영빈 레전드 몸개그 TOP5",
       "upload_year": "2026",
-      "channel": "명화상영관",
-      "duration": 168
+      "channel": "흥나는하루",
+      "duration": 55
+    },
+    {
+      "views": 4969546,
+      "title": "한동훈 미러전",
+      "upload_year": "2026",
+      "channel": "뜨비",
+      "duration": 47
     }
   ],
   "outlier_adjusted": {
@@ -48,26 +48,26 @@
     "note": ""
   },
   "trend_keywords": [
-    "#예능",
     "#shorts",
+    "#예능",
+    "이유",
     "개그",
-    "생기는",
     "레전드",
     "TOP5",
-    "이유",
+    "최후ㅋㅋ",
     "#천천히강렬하게",
-    "웃긴",
-    "#순자엄마",
-    "아빠",
-    "터진",
-    "인생",
-    "2회차",
+    "남편",
+    "#시니어",
+    "둠스데이",
     "유병재",
     "뉘쇼",
     "패러디한",
     "개통령",
-    "방송중",
-    "찐으로"
+    "체급이",
+    "다른",
+    "누나들의",
+    "빨리는",
+    "TOP6"
   ],
   "channel_distribution": [
     {
@@ -75,19 +75,7 @@
       "count": 1
     },
     {
-      "channel": "서바이벌 중독자",
-      "count": 1
-    },
-    {
       "channel": "팅숏",
-      "count": 1
-    },
-    {
-      "channel": "무한도전 쇼츠",
-      "count": 1
-    },
-    {
-      "channel": "명화상영관",
       "count": 1
     },
     {
@@ -95,7 +83,7 @@
       "count": 1
     },
     {
-      "channel": "숏꺄르",
+      "channel": "흥나는하루",
       "count": 1
     },
     {
@@ -103,11 +91,23 @@
       "count": 1
     },
     {
-      "channel": "흥나는하루",
+      "channel": "먹구리",
+      "count": 1
+    },
+    {
+      "channel": "리쥬라이크 LIJULIKE",
       "count": 1
     },
     {
       "channel": "하루웃음",
+      "count": 1
+    },
+    {
+      "channel": "왜웃겨?",
+      "count": 1
+    },
+    {
+      "channel": "KBS 한국방송",
       "count": 1
     }
   ],
