@@ -3,58 +3,61 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=47)에서 두드러진 소재/키워드: 한국, 그림, 진짜, 먹는, 2026년, 국내",
+  "formula": "카테고리 인기 shorts(n=48)에서 두드러진 소재/키워드: 진짜, 한국, 이유, 그림, 이렇게, 2026년",
   "top_videos_summary": [
     {
-      "views": 10378168,
+      "views": 11759862,
       "title": "600만뷰 찍은 크리스마스 팽이 경기ㅋㅋ",
       "upload_year": "2026",
       "channel": "이뀨욧",
       "duration": 12
     },
     {
-      "views": 6223304,
+      "views": 6603607,
       "title": "여성 라이더의 고민",
       "upload_year": "2026",
       "channel": "야 스튜디오",
       "duration": 36
     },
     {
-      "views": 5574962,
+      "views": 6150374,
       "title": "KBS 아나운서 7억 빚, 마라탕집 아내의 한마디 #김선근 #인간극장 #가족",
       "upload_year": "2026",
       "channel": "꽃은핀다",
       "duration": 59
     },
     {
-      "views": 5260967,
-      "title": "뉴비들 사이로 실력 뽐내던 스키남",
-      "upload_year": "2026",
-      "channel": "본또보",
-      "duration": 29
-    },
-    {
-      "views": 3833698,
+      "views": 4071460,
       "title": "옛날 사람들도 모른다는 CD에 그림 그리기 (진짜 멋져요)",
       "upload_year": "2026",
       "channel": "지식줄고양",
       "duration": 61
+    },
+    {
+      "views": 3671749,
+      "title": "1000만 명이 배운 위스키 제대로 마시는 법",
+      "upload_year": "2026",
+      "channel": "해치웠나",
+      "duration": 48
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.11,
+    "top1_share": 0.13,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
-    "한국",
-    "그림",
     "진짜",
-    "먹는",
+    "한국",
+    "이유",
+    "그림",
+    "이렇게",
     "2026년",
     "국내",
+    "절대",
     "생기는",
+    "제주",
     "600만뷰",
     "찍은",
     "크리스마스",
@@ -64,10 +67,7 @@
     "#인간극장",
     "#가족",
     "KBS",
-    "아나운서",
-    "7억",
-    "마라탕집",
-    "아내의"
+    "아나운서"
   ],
   "channel_distribution": [
     {
@@ -83,10 +83,6 @@
       "count": 1
     },
     {
-      "channel": "본또보",
-      "count": 1
-    },
-    {
       "channel": "지식줄고양",
       "count": 1
     },
@@ -99,15 +95,19 @@
       "count": 1
     },
     {
-      "channel": "쇼츠츄러스",
-      "count": 1
-    },
-    {
       "channel": "골고루 bearwife",
       "count": 1
     },
     {
+      "channel": "쇼츠츄러스",
+      "count": 1
+    },
+    {
       "channel": "제로비",
+      "count": 1
+    },
+    {
+      "channel": "칙칙풉풉",
       "count": 1
     }
   ],
