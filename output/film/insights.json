@@ -3,47 +3,47 @@
   "niche": "영화/애니",
   "slug": "film",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: #천천히강렬하게, 이유, #shorts, 설현, #넷플릭스, 제대로",
+  "formula": "카테고리 인기 shorts(n=49)에서 두드러진 소재/키워드: #천천히강렬하게, 이유, #shorts, 설현, #마블, 방법",
   "top_videos_summary": [
     {
-      "views": 80139062,
+      "views": 83804166,
       "title": "猫の上に着地したモモンガの運命は…!?🐱😱",
       "upload_year": "2026",
       "channel": "デスケバース",
       "duration": 23
     },
     {
-      "views": 5994115,
+      "views": 6060730,
       "title": "앨범 대박나서 신난 민희 민자 동구, 송혜교 설현 공유 이하늬 차승원 \"지금명장면\" #shorts",
       "upload_year": "2026",
       "channel": "지금",
       "duration": 61
     },
     {
-      "views": 5858176,
+      "views": 6039458,
       "title": "자길 버리러 온 동구에게 석길여가 울컥한 이유",
       "upload_year": "2026",
       "channel": "기가막히게",
       "duration": 94
     },
     {
-      "views": 5608316,
+      "views": 5827703,
+      "title": "중력도 포기한 개그맨 김두영 조영빈 레전드 몸개그 TOP5",
+      "upload_year": "2026",
+      "channel": "흥나는하루",
+      "duration": 55
+    },
+    {
+      "views": 5706722,
       "title": "이게 바로 빽이라는 거야#천천히강렬하게",
       "upload_year": "2026",
       "channel": "라마의드라마",
       "duration": 52
-    },
-    {
-      "views": 5216879,
-      "title": "누군가를 진심으로 사랑한다는 것의 의미",
-      "upload_year": "2026",
-      "channel": "명화관",
-      "duration": 180
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.36,
+    "top1_share": 0.39,
     "avg_views_excluding_top1": null,
     "note": ""
   },
@@ -52,22 +52,22 @@
     "이유",
     "#shorts",
     "설현",
+    "#마블",
+    "방법",
     "#넷플릭스",
     "제대로",
     "뒤집어버린",
-    "#마블",
-    "있는",
-    "방법",
-    "#사연",
-    "#사연드라마",
-    "#사연극장",
-    "#참교육",
+    "정체",
     "둠스데이",
     "보고",
     "아빠",
-    "#시니어드라마",
     "생기는",
-    "앨범"
+    "vs",
+    "따라",
+    "앨범",
+    "대박나서",
+    "신난",
+    "민희"
   ],
   "channel_distribution": [
     {
@@ -83,19 +83,11 @@
       "count": 1
     },
     {
-      "channel": "라마의드라마",
-      "count": 1
-    },
-    {
-      "channel": "명화관",
-      "count": 1
-    },
-    {
       "channel": "흥나는하루",
       "count": 1
     },
     {
-      "channel": "뜨비",
+      "channel": "라마의드라마",
       "count": 1
     },
     {
@@ -103,11 +95,19 @@
       "count": 1
     },
     {
+      "channel": "숏팅스타 ",
+      "count": 1
+    },
+    {
       "channel": "무비젤리",
       "count": 1
     },
     {
-      "channel": "숏팅스타 ",
+      "channel": "왜웃겨?",
+      "count": 1
+    },
+    {
+      "channel": "기막힌영화",
       "count": 1
     }
   ],
