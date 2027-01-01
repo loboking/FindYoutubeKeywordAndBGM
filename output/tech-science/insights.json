@@ -3,42 +3,42 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=44)에서 두드러진 소재/키워드: 컴퓨터, 진짜, AI, 아이폰, 이유, 되는",
+  "formula": "카테고리 인기 shorts(n=44)에서 두드러진 소재/키워드: 컴퓨터, 진짜, 이유, 아이폰, 되는, AI",
   "top_videos_summary": [
     {
-      "views": 5744208,
+      "views": 5903802,
       "title": "핸드폰별 배터리 닳는 체감속도ㄷㄷ",
       "upload_year": "2026",
       "channel": "고봉밥",
       "duration": 23
     },
     {
-      "views": 5293393,
+      "views": 5312135,
       "title": "인테리어 실측, 이제 줄자로 재고 받아적는 시대 끝났다 ㄷㄷ",
       "upload_year": "2026",
       "channel": "형,이거는",
       "duration": 13
     },
     {
-      "views": 2318515,
+      "views": 2383845,
       "title": "GIGABYTE B850 EAGLE GAMING PC Build! AMD 9600X + RTX 5060 Ti🔥 #gaming #pcbuild #amd",
       "upload_year": "2026",
       "channel": "PC BUILD~USA",
       "duration": 173
     },
     {
-      "views": 2025364,
-      "title": "로봇 역사상 가장 낭만적인 서버종료..",
-      "upload_year": "2026",
-      "channel": "따봉햄찌",
-      "duration": 54
-    },
-    {
-      "views": 2013939,
+      "views": 2052387,
       "title": "아이폰이 갤럭시한테 쌉발리는 이유ㄷㄷ",
       "upload_year": "2026",
       "channel": "도리뱅뱅",
       "duration": 41
+    },
+    {
+      "views": 2033395,
+      "title": "로봇 역사상 가장 낭만적인 서버종료..",
+      "upload_year": "2026",
+      "channel": "따봉햄찌",
+      "duration": 54
     }
   ],
   "outlier_adjusted": {
@@ -50,24 +50,24 @@
   "trend_keywords": [
     "컴퓨터",
     "진짜",
-    "AI",
-    "아이폰",
     "이유",
+    "아이폰",
     "되는",
-    "Build",
-    "로봇",
-    "속도가",
-    "너무",
-    "핸드폰별",
+    "AI",
     "배터리",
+    "Build",
+    "중국",
+    "그래픽카드",
+    "컴퓨터를",
+    "기능",
+    "속도가",
+    "핸드폰별",
     "닳는",
     "체감속도ㄷㄷ",
     "인테리어",
     "실측",
     "이제",
-    "줄자로",
-    "재고",
-    "받아적는"
+    "줄자로"
   ],
   "channel_distribution": [
     {
@@ -83,11 +83,11 @@
       "count": 1
     },
     {
-      "channel": "따봉햄찌",
+      "channel": "도리뱅뱅",
       "count": 1
     },
     {
-      "channel": "도리뱅뱅",
+      "channel": "따봉햄찌",
       "count": 1
     },
     {
@@ -107,7 +107,7 @@
       "count": 1
     },
     {
-      "channel": "썰피자",
+      "channel": "짧주",
       "count": 1
     }
   ],
