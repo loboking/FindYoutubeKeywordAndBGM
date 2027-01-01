@@ -3,38 +3,38 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=48)에서 두드러진 소재/키워드: 진짜, 한국, 이유, 그림, 이렇게, 2026년",
+  "formula": "카테고리 인기 shorts(n=48)에서 두드러진 소재/키워드: 이유, 진짜, 먹방, 이렇게, 2026년, 음식",
   "top_videos_summary": [
     {
-      "views": 11759862,
+      "views": 12339609,
       "title": "600만뷰 찍은 크리스마스 팽이 경기ㅋㅋ",
       "upload_year": "2026",
       "channel": "이뀨욧",
       "duration": 12
     },
     {
-      "views": 6603607,
+      "views": 6828710,
       "title": "여성 라이더의 고민",
       "upload_year": "2026",
       "channel": "야 스튜디오",
       "duration": 36
     },
     {
-      "views": 6150374,
+      "views": 6483502,
       "title": "KBS 아나운서 7억 빚, 마라탕집 아내의 한마디 #김선근 #인간극장 #가족",
       "upload_year": "2026",
       "channel": "꽃은핀다",
       "duration": 59
     },
     {
-      "views": 4071460,
+      "views": 4356846,
       "title": "옛날 사람들도 모른다는 CD에 그림 그리기 (진짜 멋져요)",
       "upload_year": "2026",
       "channel": "지식줄고양",
       "duration": 61
     },
     {
-      "views": 3671749,
+      "views": 4085405,
       "title": "1000만 명이 배운 위스키 제대로 마시는 법",
       "upload_year": "2026",
       "channel": "해치웠나",
@@ -48,15 +48,12 @@
     "note": ""
   },
   "trend_keywords": [
-    "진짜",
-    "한국",
     "이유",
-    "그림",
+    "진짜",
+    "먹방",
     "이렇게",
     "2026년",
-    "국내",
-    "절대",
-    "생기는",
+    "음식",
     "제주",
     "600만뷰",
     "찍은",
@@ -67,7 +64,10 @@
     "#인간극장",
     "#가족",
     "KBS",
-    "아나운서"
+    "아나운서",
+    "7억",
+    "마라탕집",
+    "아내의"
   ],
   "channel_distribution": [
     {
@@ -99,15 +99,15 @@
       "count": 1
     },
     {
-      "channel": "쇼츠츄러스",
-      "count": 1
-    },
-    {
-      "channel": "제로비",
-      "count": 1
-    },
-    {
       "channel": "칙칙풉풉",
+      "count": 1
+    },
+    {
+      "channel": "13.1cm",
+      "count": 1
+    },
+    {
+      "channel": "요리고수",
       "count": 1
     }
   ],
