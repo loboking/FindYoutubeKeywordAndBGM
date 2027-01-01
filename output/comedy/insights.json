@@ -3,42 +3,42 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #shorts, #예능, 이유, 개그, 레전드, TOP5",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, TOP5, #예능, #shorts, 최후ㅋㅋ, 레전드",
   "top_videos_summary": [
     {
-      "views": 8056509,
+      "views": 8149823,
       "title": "유병재 뉘쇼 패러디한 개통령",
       "upload_year": "2026",
       "channel": "강형욱의 보듬TV",
       "duration": 33
     },
     {
-      "views": 5660730,
-      "title": "체급이 다른 누나들의 기 빨리는 개그 TOP6",
+      "views": 6859816,
+      "title": "김민경한테 두 손 다 써도 된다고 한 제작진의 최후ㅋㅋ #운동뚱",
       "upload_year": "2026",
-      "channel": "팅숏",
-      "duration": 112
+      "channel": "랭크줌",
+      "duration": 51
     },
     {
-      "views": 5216879,
-      "title": "누군가를 진심으로 사랑한다는 것의 의미",
-      "upload_year": "2026",
-      "channel": "명화관",
-      "duration": 180
-    },
-    {
-      "views": 5170824,
+      "views": 5826648,
       "title": "중력도 포기한 개그맨 김두영 조영빈 레전드 몸개그 TOP5",
       "upload_year": "2026",
       "channel": "흥나는하루",
       "duration": 55
     },
     {
-      "views": 4969546,
-      "title": "한동훈 미러전",
+      "views": 5309135,
+      "title": "먼저 화내면 지는 게임 대참사",
       "upload_year": "2026",
-      "channel": "뜨비",
-      "duration": 47
+      "channel": "먹구리",
+      "duration": 28
+    },
+    {
+      "views": 4923928,
+      "title": "진짜 BAD #2026연예대상 #김원훈 #이선민 #곽범",
+      "upload_year": "2026",
+      "channel": "숏파민",
+      "duration": 38
     }
   ],
   "outlier_adjusted": {
@@ -48,26 +48,26 @@
     "note": ""
   },
   "trend_keywords": [
-    "#shorts",
-    "#예능",
     "이유",
-    "개그",
-    "레전드",
     "TOP5",
+    "#예능",
+    "#shorts",
     "최후ㅋㅋ",
-    "#천천히강렬하게",
+    "레전드",
+    "1등",
     "남편",
-    "#시니어",
-    "둠스데이",
+    "이수지",
+    "실장",
+    "장동민도",
+    "슬픔",
+    "배틀",
+    "#오정세",
+    "따라",
     "유병재",
     "뉘쇼",
     "패러디한",
     "개통령",
-    "체급이",
-    "다른",
-    "누나들의",
-    "빨리는",
-    "TOP6"
+    "#운동뚱"
   ],
   "channel_distribution": [
     {
@@ -75,11 +75,7 @@
       "count": 1
     },
     {
-      "channel": "팅숏",
-      "count": 1
-    },
-    {
-      "channel": "명화관",
+      "channel": "랭크줌",
       "count": 1
     },
     {
@@ -87,11 +83,11 @@
       "count": 1
     },
     {
-      "channel": "뜨비",
+      "channel": "먹구리",
       "count": 1
     },
     {
-      "channel": "먹구리",
+      "channel": "숏파민",
       "count": 1
     },
     {
@@ -103,11 +99,15 @@
       "count": 1
     },
     {
+      "channel": "KBS 한국방송",
+      "count": 1
+    },
+    {
       "channel": "왜웃겨?",
       "count": 1
     },
     {
-      "channel": "KBS 한국방송",
+      "channel": "지구별",
       "count": 1
     }
   ],
