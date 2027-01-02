@@ -3,38 +3,38 @@
   "niche": "일상/스타일",
   "slug": "howto-style",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=48)에서 두드러진 소재/키워드: 이유, 진짜, 먹방, 이렇게, 2026년, 음식",
+  "formula": "카테고리 인기 shorts(n=48)에서 두드러진 소재/키워드: 이유, 진짜, 먹방, 이렇게, 몰래, 맛있는",
   "top_videos_summary": [
     {
-      "views": 12339609,
+      "views": 12723315,
       "title": "600만뷰 찍은 크리스마스 팽이 경기ㅋㅋ",
       "upload_year": "2026",
       "channel": "이뀨욧",
       "duration": 12
     },
     {
-      "views": 6828710,
+      "views": 7112294,
       "title": "여성 라이더의 고민",
       "upload_year": "2026",
       "channel": "야 스튜디오",
       "duration": 36
     },
     {
-      "views": 6483502,
+      "views": 6786437,
       "title": "KBS 아나운서 7억 빚, 마라탕집 아내의 한마디 #김선근 #인간극장 #가족",
       "upload_year": "2026",
       "channel": "꽃은핀다",
       "duration": 59
     },
     {
-      "views": 4356846,
+      "views": 4537727,
       "title": "옛날 사람들도 모른다는 CD에 그림 그리기 (진짜 멋져요)",
       "upload_year": "2026",
       "channel": "지식줄고양",
       "duration": 61
     },
     {
-      "views": 4085405,
+      "views": 4421442,
       "title": "1000만 명이 배운 위스키 제대로 마시는 법",
       "upload_year": "2026",
       "channel": "해치웠나",
@@ -52,9 +52,10 @@
     "진짜",
     "먹방",
     "이렇게",
-    "2026년",
-    "음식",
-    "제주",
+    "몰래",
+    "맛있는",
+    "#shorts",
+    "좋은",
     "600만뷰",
     "찍은",
     "크리스마스",
@@ -66,8 +67,7 @@
     "KBS",
     "아나운서",
     "7억",
-    "마라탕집",
-    "아내의"
+    "마라탕집"
   ],
   "channel_distribution": [
     {
@@ -107,7 +107,7 @@
       "count": 1
     },
     {
-      "channel": "요리고수",
+      "channel": "아이돌",
       "count": 1
     }
   ],
