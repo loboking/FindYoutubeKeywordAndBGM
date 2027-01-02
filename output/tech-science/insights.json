@@ -3,71 +3,71 @@
   "niche": "과학/기술",
   "slug": "tech-science",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=44)에서 두드러진 소재/키워드: 컴퓨터, 진짜, 이유, 아이폰, 되는, AI",
+  "formula": "카테고리 인기 shorts(n=44)에서 두드러진 소재/키워드: 컴퓨터, 진짜, 아이폰, AI, 배터리, Build",
   "top_videos_summary": [
     {
-      "views": 5903802,
+      "views": 5915517,
       "title": "핸드폰별 배터리 닳는 체감속도ㄷㄷ",
       "upload_year": "2026",
       "channel": "고봉밥",
       "duration": 23
     },
     {
-      "views": 5312135,
+      "views": 5329495,
       "title": "인테리어 실측, 이제 줄자로 재고 받아적는 시대 끝났다 ㄷㄷ",
       "upload_year": "2026",
       "channel": "형,이거는",
       "duration": 13
     },
     {
-      "views": 2383845,
+      "views": 4437269,
+      "title": "삼성이 버린 걸 주워 왔다는 20주년 아이폰",
+      "upload_year": "2026",
+      "channel": "슥픽",
+      "duration": 34
+    },
+    {
+      "views": 2437106,
       "title": "GIGABYTE B850 EAGLE GAMING PC Build! AMD 9600X + RTX 5060 Ti🔥 #gaming #pcbuild #amd",
       "upload_year": "2026",
       "channel": "PC BUILD~USA",
       "duration": 173
     },
     {
-      "views": 2052387,
+      "views": 2131819,
       "title": "아이폰이 갤럭시한테 쌉발리는 이유ㄷㄷ",
       "upload_year": "2026",
       "channel": "도리뱅뱅",
       "duration": 41
-    },
-    {
-      "views": 2033395,
-      "title": "로봇 역사상 가장 낭만적인 서버종료..",
-      "upload_year": "2026",
-      "channel": "따봉햄찌",
-      "duration": 54
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.15,
+    "top1_share": 0.13,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "컴퓨터",
     "진짜",
-    "이유",
     "아이폰",
-    "되는",
     "AI",
     "배터리",
     "Build",
     "중국",
     "그래픽카드",
     "컴퓨터를",
+    "윈도우가",
+    "이유",
     "기능",
     "속도가",
+    "꿀팁",
+    "누가",
     "핸드폰별",
     "닳는",
     "체감속도ㄷㄷ",
     "인테리어",
-    "실측",
-    "이제",
-    "줄자로"
+    "실측"
   ],
   "channel_distribution": [
     {
@@ -76,6 +76,10 @@
     },
     {
       "channel": "형,이거는",
+      "count": 1
+    },
+    {
+      "channel": "슥픽",
       "count": 1
     },
     {
@@ -95,19 +99,15 @@
       "count": 1
     },
     {
+      "channel": "짧주",
+      "count": 1
+    },
+    {
       "channel": "리뷰하는 회사원",
       "count": 1
     },
     {
       "channel": "띠용띠용 엄띠용",
-      "count": 1
-    },
-    {
-      "channel": "제삐",
-      "count": 1
-    },
-    {
-      "channel": "짧주",
       "count": 1
     }
   ],
