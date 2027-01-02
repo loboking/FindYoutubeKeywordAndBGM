@@ -3,75 +3,75 @@
   "niche": "코미디",
   "slug": "comedy",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, TOP5, #예능, #shorts, 최후ㅋㅋ, 레전드",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: 이유, TOP5, 대참사, #shorts, 레전드, #이선민",
   "top_videos_summary": [
     {
-      "views": 8149823,
-      "title": "유병재 뉘쇼 패러디한 개통령",
+      "views": 18405488,
+      "title": "엄마를 지키기 위해 나선 남매",
       "upload_year": "2026",
-      "channel": "강형욱의 보듬TV",
-      "duration": 33
+      "channel": "조슈아매거진",
+      "duration": 10
     },
     {
-      "views": 6859816,
+      "views": 8528407,
       "title": "김민경한테 두 손 다 써도 된다고 한 제작진의 최후ㅋㅋ #운동뚱",
       "upload_year": "2026",
       "channel": "랭크줌",
       "duration": 51
     },
     {
-      "views": 5826648,
+      "views": 6772377,
       "title": "중력도 포기한 개그맨 김두영 조영빈 레전드 몸개그 TOP5",
       "upload_year": "2026",
       "channel": "흥나는하루",
       "duration": 55
     },
     {
-      "views": 5309135,
+      "views": 5854392,
       "title": "먼저 화내면 지는 게임 대참사",
       "upload_year": "2026",
       "channel": "먹구리",
       "duration": 28
     },
     {
-      "views": 4923928,
-      "title": "진짜 BAD #2026연예대상 #김원훈 #이선민 #곽범",
+      "views": 5455224,
+      "title": "나만 몰랐던 불륜(?)",
       "upload_year": "2026",
-      "channel": "숏파민",
-      "duration": 38
+      "channel": "리쥬라이크 LIJULIKE",
+      "duration": 17
     }
   ],
   "outlier_adjusted": {
     "has_outlier": false,
-    "top1_share": 0.06,
+    "top1_share": 0.11,
     "avg_views_excluding_top1": null,
     "note": ""
   },
   "trend_keywords": [
     "이유",
     "TOP5",
-    "#예능",
+    "대참사",
     "#shorts",
-    "최후ㅋㅋ",
     "레전드",
+    "#이선민",
+    "#곽범",
+    "#예능",
     "1등",
-    "남편",
     "이수지",
-    "실장",
-    "장동민도",
-    "슬픔",
-    "배틀",
-    "#오정세",
     "따라",
-    "유병재",
-    "뉘쇼",
-    "패러디한",
-    "개통령",
-    "#운동뚱"
+    "생기는",
+    "이런",
+    "엄마를",
+    "지키기",
+    "위해",
+    "나선",
+    "남매",
+    "#운동뚱",
+    "김민경한테"
   ],
   "channel_distribution": [
     {
-      "channel": "강형욱의 보듬TV",
+      "channel": "조슈아매거진",
       "count": 1
     },
     {
@@ -84,10 +84,6 @@
     },
     {
       "channel": "먹구리",
-      "count": 1
-    },
-    {
-      "channel": "숏파민",
       "count": 1
     },
     {
@@ -95,19 +91,23 @@
       "count": 1
     },
     {
-      "channel": "하루웃음",
+      "channel": "숏파민",
       "count": 1
     },
     {
-      "channel": "KBS 한국방송",
+      "channel": "예능한바퀴",
       "count": 1
     },
     {
-      "channel": "왜웃겨?",
+      "channel": "감동타임 ",
       "count": 1
     },
     {
       "channel": "지구별",
+      "count": 1
+    },
+    {
+      "channel": "KBS 한국방송",
       "count": 1
     }
   ],
