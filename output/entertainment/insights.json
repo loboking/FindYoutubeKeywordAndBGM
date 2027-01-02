@@ -3,42 +3,42 @@
   "niche": "엔터테인먼트",
   "slug": "entertainment",
   "source_mode": "category",
-  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #shorts, #천천히강렬하게, 이유, 레전드, 설현, TOP5",
+  "formula": "카테고리 인기 shorts(n=50)에서 두드러진 소재/키워드: #shorts, 이유, 레전드, TOP5, 1등, 이수지",
   "top_videos_summary": [
     {
-      "views": 11828090,
+      "views": 12059822,
       "title": "이영지랑 찐친먹은 스피드ㅋㅋ",
       "upload_year": "2026",
       "channel": "아이돌",
       "duration": 59
     },
     {
-      "views": 8186189,
+      "views": 8923756,
       "title": "라떼는 누나가 인마 540도 회전축도 찼어",
       "upload_year": "2026",
       "channel": "달꿀쇼츠",
       "duration": 24
     },
     {
-      "views": 7923197,
-      "title": "생방 몇초전 연준에게 신호를 보낸 유진",
-      "upload_year": "2026",
-      "channel": "케이팝있쥬?",
-      "duration": 14
-    },
-    {
-      "views": 6850978,
+      "views": 8524070,
       "title": "김민경한테 두 손 다 써도 된다고 한 제작진의 최후ㅋㅋ #운동뚱",
       "upload_year": "2026",
       "channel": "랭크줌",
       "duration": 51
     },
     {
-      "views": 6060583,
-      "title": "앨범 대박나서 신난 민희 민자 동구, 송혜교 설현 공유 이하늬 차승원 \"지금명장면\" #shorts",
+      "views": 8176501,
+      "title": "생방 몇초전 연준에게 신호를 보낸 유진",
       "upload_year": "2026",
-      "channel": "지금",
-      "duration": 61
+      "channel": "케이팝있쥬?",
+      "duration": 14
+    },
+    {
+      "views": 6764525,
+      "title": "중력도 포기한 개그맨 김두영 조영빈 레전드 몸개그 TOP5",
+      "upload_year": "2026",
+      "channel": "흥나는하루",
+      "duration": 55
     }
   ],
   "outlier_adjusted": {
@@ -49,25 +49,25 @@
   },
   "trend_keywords": [
     "#shorts",
-    "#천천히강렬하게",
     "이유",
     "레전드",
-    "설현",
     "TOP5",
-    "이게",
-    "냉장고",
-    "겨울",
     "1등",
+    "이수지",
+    "따라",
+    "가경이",
+    "아빠",
     "같이",
-    "우영이",
+    "#천천히강렬하게",
+    "#쇼츠",
+    "때문에",
+    "노래",
+    "이런",
     "이영지랑",
     "찐친먹은",
     "스피드ㅋㅋ",
     "라떼는",
-    "누나가",
-    "인마",
-    "540도",
-    "회전축도"
+    "누나가"
   ],
   "channel_distribution": [
     {
@@ -79,19 +79,11 @@
       "count": 1
     },
     {
-      "channel": "케이팝있쥬?",
-      "count": 1
-    },
-    {
       "channel": "랭크줌",
       "count": 1
     },
     {
-      "channel": "지금",
-      "count": 1
-    },
-    {
-      "channel": "기가막히게",
+      "channel": "케이팝있쥬?",
       "count": 1
     },
     {
@@ -99,15 +91,23 @@
       "count": 1
     },
     {
-      "channel": "라마의드라마",
+      "channel": "기가막히게",
       "count": 1
     },
     {
-      "channel": "김재중사랑한다고.",
+      "channel": "지금",
       "count": 1
     },
     {
       "channel": "먹구리",
+      "count": 1
+    },
+    {
+      "channel": "대환장",
+      "count": 1
+    },
+    {
+      "channel": "김재중사랑한다고.",
       "count": 1
     }
   ],
